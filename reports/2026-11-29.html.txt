@@ -1,0 +1,39 @@
+🛡 <b>Cyber Watch · Sun 29 Nov 2026</b>
+<b>College Board confirms data breach after unauthorized password changes</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-133968</code> Project MONAI MONAI Label · on KEV · EPSS 63%
+   Project MONAI Label path traversal actively exploited; prioritize patching to stop file system abuse
+2. <code>CVE-2026-132165</code> Drupal Core · on KEV · EPSS 14%
+   Drupal Core remote code execution on KEV list; apply update immediately
+3. <code>CVE-2026-136716</code> Drupal Core · on KEV · EPSS 5%
+   Drupal Core unusual condition check flaw; patch to avoid potential denial or code exec
+
+<b>🚨 New on CISA KEV (7 days): 18</b>
+• <code>CVE-2026-133968</code> Project MONAI MONAI Label · added 23 Nov
+• <code>CVE-2026-103406</code> Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router · added 25 Nov ⭐
+• <code>CVE-2026-133469</code> Vates Xen Orchestra · added 25 Nov
+• <code>CVE-2026-132165</code> Drupal Core · added 24 Nov
+• <code>CVE-2026-133323</code> Mitel MiCollab · added 25 Nov
+  …and 13 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 14</b>
+• <code>CVE-2026-138004</code> A security vulnerability has been detected in TRENDnet TEW-751DR and… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-138005</code> A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-138223</code> A security vulnerability has been detected in David-Crty Databasement… · CVSS 10.0 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• College Board suffered a breach after attackers changed passwords, exposing student data.
+• Q-Dir and DesktopOK utilities were compromised to deliver a Python RAT, affecting Windows users.
+• Hackers accessed the Air Force cloud system, though critical components remained untouched.
+
+<b>🔗 Read</b>
+• <a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">College Board confirms data breach after unauthorized password changes</a> (BleepingComputer)
+• <a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/">Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</a> (BleepingComputer)
+• <a href="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/">Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</a> (SecurityWeek)
+• <a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html">pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</a> (The Hacker News)
+
+<i>For leadership:</i> Review and apply patches for the listed KEV vulnerabilities today to reduce exploitation risk.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.11.27, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
