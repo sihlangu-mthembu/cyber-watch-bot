@@ -4,7 +4,7 @@
 
 Python · GitHub Actions · Cloudflare Workers (JavaScript) · Telegram Bot API · Groq (free LLM) · **R0 a month to run**
 
-## ▶ Demo video (under 1 minute, captioned, no sound)
+## ▶ Demo video (under 1 minute, captioned, with original lo-fi R&B music)
 [![cyber-watch-bot demo video](docs/demo-poster.jpg)](docs/demo.mp4)
 
 Click the image to play it on GitHub, or [download it](https://github.com/sihlangu-mthembu/cyber-watch-bot/raw/main/docs/demo.mp4). Everything shown comes from real runs.
