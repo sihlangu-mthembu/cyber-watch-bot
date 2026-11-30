@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Mon 30 Nov 2026</b>
+<b>EasyEquities denies ransomware, Flight Centre probes massive data breach</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-133968</code> Project MONAI MONAI Label · on KEV · EPSS 63%
+   High EPSS 0.627 path traversal in Project MONAI Label
+2. <code>CVE-2026-132165</code> Drupal Core · on KEV · EPSS 14%
+   Drupal Core remote code execution, EPSS 0.140
+3. <code>CVE-2026-133469</code> Vates Xen Orchestra · on KEV · EPSS 33%
+   Xen Orchestra input validation flaw, EPSS 0.333
+
+<b>🚨 New on CISA KEV (7 days): 18</b>
+• <code>CVE-2026-133968</code> Project MONAI MONAI Label · added 23 Nov
+• <code>CVE-2026-103406</code> Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router · added 25 Nov ⭐
+• <code>CVE-2026-133469</code> Vates Xen Orchestra · added 25 Nov
+• <code>CVE-2026-132165</code> Drupal Core · added 24 Nov
+• <code>CVE-2026-133323</code> Mitel MiCollab · added 25 Nov
+  …and 13 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 31</b>
+• <code>CVE-2026-138082</code> A vulnerability has been found in Tenda AC10U… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-138090</code> A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-138165</code> A flaw has been found in D-Link R15 up to 1.22. Affected is an… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• EasyEquities outage attributed to non‑ransomware issue, funds remain safe.
+• Flight Centre is investigating a large‑scale data breach affecting customer records.
+• Buda.com breach exposed 190,000 user details, highlighting crypto exchange risk.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/">RuneScape dev discloses breach, warns players to change passwords</a> (BleepingComputer)
+• <a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/">Boston Scientific Data Breach Exposes 177,000 People</a> (SecurityWeek)
+• <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">easyDNS data breach exposes customer personal info, AWS keys</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• EasyEquities outage and denial of ransomware impact South African investors.
+• Flight Centre breach raises concerns for South African travel‑booking data security.
+• <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPRjFvcnU4aUVSQUlaaU5Wb0lvWE1iQXpRTWN3eEM1YVhJLTNacUhRZXBBa1V1c2prcXpqSmFLckM0NGNaVERUdWJkbHhtWkhHSFhmZzdEZEtTODN1LUVaQWNvRTNmTzlyTGt3bmNRbmZLNlBMS3lydGl6Vmc3UDBCQW9zODdVRWtGcDJPSzZVX0RwOEZBZFpsRk9FNVVtZw?oc=5">EasyEquities remains offline as it rules out ransomware attack</a> (Moneyweb)
+• <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBpTlBTYTUzeVVDLWt3Q09uc2FkTktZcDNNSGVVVTRnRkNpVFR2RWs0M3ptWTJRU2JnWHJWWTRMbEVuYzNkVWpHT1hGNEZkSWU1bFFHbkdIM05xdS1UT0NlSjFTQTJiZjh4ZDFSNFpwdzBXQQ?oc=5">EasyEquities cyberattack was not ransomware, client funds safe</a> (Bandwidth Blog)
+• <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmdlRDdaZ2NoNzJtYWxMazlRanh5MTZoUklYZThZWmc4R3NBX290aVc2Mm1tSEJ6Q0ZkWmF3Y2J0NkRVcXJDMmxWRnJhdFR1RU0yZjJwbkFnTENkQkpSVnIwOVhvbF9xakJtbm0xdFlELWwtcDVTYmE4b3U0SzJhbmh3eEtraElUN1Nj?oc=5">Online gaming company Jagex has confirmed a security breach affecting</a> (News of Bahrain)
+
+<i>For leadership:</i> Prioritize patching high‑risk software and review incident response plans for any data breach.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.11.27, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
