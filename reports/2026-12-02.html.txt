@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Wed 02 Dec 2026</b>
+<b>Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-129243</code> OSGeo GeoServer · on KEV · EPSS 71%
+   Critical GeoServer auth flaw, high EPSS; patch immediately to stop unauthorized access
+2. <code>CVE-2026-133469</code> Vates Xen Orchestra · on KEV · EPSS 33%
+   Xen Orchestra input validation issue, moderate risk; apply update promptly
+3. <code>CVE-2026-132165</code> Drupal Core · on KEV · EPSS 14%
+   Drupal Core RCE, urgent for web apps; install security release now
+
+<b>🚨 New on CISA KEV (7 days): 18</b>
+• <code>CVE-2026-129243</code> OSGeo GeoServer · added 27 Nov
+• <code>CVE-2026-103406</code> Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router · added 25 Nov ⭐
+• <code>CVE-2026-133469</code> Vates Xen Orchestra · added 25 Nov
+• <code>CVE-2026-120705</code> OSGeo GeoServer · added 27 Nov
+• <code>CVE-2026-132165</code> Drupal Core · added 24 Nov
+  …and 13 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 7</b>
+• <code>CVE-2026-138355</code> A vulnerability has been found in D-Link R95 1.04B04Beta. This… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-140094</code> A flaw was found in openshift-apiserver. Incomplete authorization… · CVSS 9.9 · EPSS <1%
+• <code>CVE-2026-138391</code> A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected… · CVSS 9.3 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Ransomware landscape evolves with AI, increasing attack sophistication across sectors.
+• EasyEquities suffered a cyberattack, but client funds remain safe after swift response.
+• Multiple South African schools faced data breaches, exposing parent and learner information.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html">Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</a> (The Hacker News)
+• <a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01">Nextgen Healthcare Mirth Connect</a> (CISA)
+• <a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02">OFFIS DCMTK (DICOM Toolkit)</a> (CISA)
+• <a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01">WAGO OS Linux</a> (CISA)
+
+<b>🇿🇦 South Africa</b>
+• EasyEquities cyberattack confirmed non‑ransomware, highlighting need for robust monitoring.
+• School platforms across South Africa experienced breaches, underscoring credential hygiene importance.
+• <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZFFIRTdhZnJVcUpzN0hIYUFWc1duQmltYjRCc3ZfUWxlWEltdi1XMkQwN1VKUDdMMVNTeDlyaE5LSEdWYVllcjRYYXhGcTdMcXQxTk5iZHFicjA?oc=5">Video: The State of Ransomware in the Age of AI</a> (ITWeb)
+• <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBpTlBTYTUzeVVDLWt3Q09uc2FkTktZcDNNSGVVVTRnRkNpVFR2RWs0M3ptWTJRU2JnWHJWWTRMbEVuYzNkVWpHT1hGNEZkSWU1bFFHbkdIM05xdS1UT0NlSjFTQTJiZjh4ZDFSNFpwdzBXQQ?oc=5">EasyEquities cyberattack was not ransomware, client funds safe</a> (Bandwidth Blog)
+• <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3B1SW1UXzhBdHRnMGZvZFNiN3hqTTJYZTZCb2tvNnNZc2Noal9sMFRLYnlNLTJMY3IySS1FMmxOMVA2QzJlS1NOTU03WjA5WHFkclEwaUhZS2wyek1XS05NaDJJRFhTY3dfVlVDcThsczJ4aUR6ekdQSnl2U3V1a0JBREVwMlZjNW12dHNLNGdGN3MzMkl0TmlJS3I1MTVxQjBVai1ESmlKbmNLejQzY0pGLXk5eVROS0h1aUs4NS0tS1JxYXVpZUg0cTRJS1ZPYWc?oc=5">One Email Away From A Data Breach: The Overlooked Risks Of Email Communication</a> (Legal 500)
+
+<i>For leadership:</i> Prioritize patching the listed vulnerabilities and review incident response plans for recent South African breaches.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.11.30, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
