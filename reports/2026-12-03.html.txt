@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Thu 03 Dec 2026</b>
+<b>South Africa faces over 33.8 million cyber attacks, ransomware and malware surge, warns Kaspersky</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-129243</code> OSGeo GeoServer · on KEV · EPSS 71%
+   Critical GeoServer auth flaw actively exploited; patch immediately
+2. <code>CVE-2026-120705</code> OSGeo GeoServer · on KEV · EPSS 23%
+   GeoServer XML injection in KEV list; apply update now
+3. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · on KEV · EPSS 6%
+   Weak PRNG in Rejetto HFS could aid attacks; update required
+
+<b>🚨 New on CISA KEV (7 days): 5</b>
+• <code>CVE-2026-129243</code> OSGeo GeoServer · added 27 Nov
+• <code>CVE-2026-120705</code> OSGeo GeoServer · added 27 Nov
+• <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · added 30 Nov
+• <code>CVE-2026-136716</code> Drupal Core · added 27 Nov
+• <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS · added 30 Nov
+
+<b>🆕 New critical CVEs (48h): 14</b>
+• <code>CVE-2026-104695</code> Improper neutralization of special elements used in an SQL command… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-119106</code> IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-121835</code> IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to… · CVSS 9.8 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Kazu Ransomware Group expands operations, targeting organizations globally including South Africa
+• Hackers breached a school system, exposing parents' personal data
+• Microsoft reports AI‑assisted ISP attack that compromised three peer servers in minutes
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html">Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/">Docker Sandboxes bug could leak AI API keys via malicious updates</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html">WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Kaspersky reports over 33.8 million cyber attacks on South Africa, highlighting ransomware surge
+• Hackers exposed parents' data in a South African school breach
+• <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1FdlZESjdqTW5MN0pWNWNyUEFBbFZKVnJEU3Blb3hsU0tYbFJPUTNBMGdXdEkzaVdKYUZvRDdtTkNmQzJqZnBwTF9MeWlQRnpwNHFmcWJ1dldONGI1RVNIMHBhek9oaG9mdFpqb2JyclUzZ05C?oc=5">Kazu Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5">South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports</a> (IOL)
+• <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmpkYlpIQmtNWXlVd2dQZGtzQkZmUGxjVk5KYkpaM1dBcGpRa1Q5Zlg2MVkwR0tFaVM4Ry1XNklNLXFlSGdSczgzdzhGbUk5VEh5eVNBcnkwT01SNkxibHZBai1QNlRFdWVIVHIxMk9DZkVIVklqd1l4VmdSZDV2VnNScXczTThZTnZjeGJ6V3YwaWpDeDhrUGxCOHJkN1M4cVNZTkh1WmFfQTQ?oc=5">Hackers target schools: Parents’ data exposed in D6 cyber breach</a> (The Citizen)
+
+<i>For leadership:</i> Prioritize patching GeoServer and Rejetto HFS, and review incident response plans for ransomware and data breach threats.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.11.30, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
