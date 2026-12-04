@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T06:06:29+02:00",
- "kev_version": "2026.11.30",
- "kev_count": 1810,
+ "generated": "2026-12-04T07:27:11+02:00",
+ "kev_version": "2026.12.03",
+ "kev_count": 1811,
  "kev_recent": [
   {
    "cve": "CVE-2026-129243",
@@ -15,6 +15,17 @@
    "priority": 68
   },
   {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-03",
+   "ransomware": false,
+   "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login r",
+   "priority": 64
+  },
+  {
    "cve": "CVE-2026-120705",
    "vendor": "OSGeo",
    "product": "GeoServer",
@@ -24,17 +35,6 @@
    "ransomware": false,
    "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a cra",
    "priority": 56
-  },
-  {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
-   "ransomware": false,
-   "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login r",
-   "priority": 52
   },
   {
    "cve": "CVE-2026-136716",
@@ -57,75 +57,20 @@
    "ransomware": false,
    "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, po",
    "priority": 50
+  },
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "priority": 50
   }
  ],
  "critical": [
-  {
-   "cve": "CVE-2026-104695",
-   "published": "2026-12-02",
-   "status": "Deferred",
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yaz\u0131l\u0131m ve Bili\u015fim Sistemleri Smart Mite Web Konsol allows SQL Injection.\n\nThis issue affects Smart Mite Web Konsol: before v1.1.0.",
-   "cvss": {
-    "score": 9.8,
-    "severity": "CRITICAL",
-    "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-89"
-   ],
-   "refs": [
-    "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1669"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
-  {
-   "cve": "CVE-2026-119106",
-   "published": "2026-12-03",
-   "status": "Awaiting Analysis",
-   "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
-   "cvss": {
-    "score": 9.8,
-    "severity": "CRITICAL",
-    "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-122"
-   ],
-   "refs": [
-    "https://www.ibm.com/support/pages/node/7298611"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
-  {
-   "cve": "CVE-2026-121835",
-   "published": "2026-12-03",
-   "status": "Awaiting Analysis",
-   "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary commands due to improper neutralization of special elements used in an OS command.",
-   "cvss": {
-    "score": 9.8,
-    "severity": "CRITICAL",
-    "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77"
-   ],
-   "refs": [
-    "https://www.ibm.com/support/pages/node/7298611"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
   {
    "cve": "CVE-2026-13136",
    "published": "2026-12-03",
@@ -149,10 +94,10 @@
    "priority": 15
   },
   {
-   "cve": "CVE-2026-75119",
+   "cve": "CVE-2026-141455",
    "published": "2026-12-03",
-   "status": "Awaiting Analysis",
-   "desc": "IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary CL commands due to improper authorization using user-supplied input.",
+   "status": "Deferred",
+   "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitization of the atts parameter, where sanitize_text_field() and esc_attr() fail to strip the ']' character, ",
    "cvss": {
     "score": 9.8,
     "severity": "CRITICAL",
@@ -162,19 +107,21 @@
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-287"
+    "CWE-94"
    ],
    "refs": [
-    "https://www.ibm.com/support/pages/node/7298833"
+    "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/includes/class-wp-event-aggregator-ajax.php#L26",
+    "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/includes/class-wp-event-aggregator-ajax.php#L64",
+    "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/includes/class-wp-event-aggregator-ajax.php#L82"
    ],
    "in_kev": false,
    "priority": 15
   },
   {
-   "cve": "CVE-2026-115550",
+   "cve": "CVE-2026-18919",
    "published": "2026-12-03",
    "status": "Awaiting Analysis",
-   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
    "cvss": {
     "score": 9.9,
     "severity": "CRITICAL",
@@ -184,19 +131,19 @@
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-94"
+    "CWE-89"
    ],
    "refs": [
-    "https://www.ibm.com/support/pages/node/7297616"
+    "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
    ],
    "in_kev": false,
    "priority": 15
   },
   {
-   "cve": "CVE-2026-115555",
+   "cve": "CVE-2026-19214",
    "published": "2026-12-03",
    "status": "Awaiting Analysis",
-   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
    "cvss": {
     "score": 9.9,
     "severity": "CRITICAL",
@@ -206,61 +153,79 @@
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-94"
+    "CWE-89"
    ],
    "refs": [
-    "https://www.ibm.com/support/pages/node/7297616"
+    "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
    ],
    "in_kev": false,
    "priority": 15
   },
   {
-   "cve": "CVE-2026-137330",
-   "published": "2026-12-02",
-   "status": "Deferred",
-   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
+   "cve": "CVE-2026-19215",
+   "published": "2026-12-03",
+   "status": "Awaiting Analysis",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
    "cvss": {
-    "score": 9.3,
+    "score": 9.9,
     "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-502"
+    "CWE-89"
    ],
    "refs": [
-    "https://duartecsantos.github.io/posts/vbulletin2shell/",
-    "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
-    "https://vbulletin2shell.com"
+    "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
    ],
    "in_kev": false,
-   "priority": 14
+   "priority": 15
   },
   {
-   "cve": "CVE-2026-142489",
-   "published": "2026-12-02",
-   "status": "Received",
-   "desc": "Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth.c that allows unauthenticated remote attackers to bypass the external authentication provider. Attackers can embed percent-encoded CRLF sequences in the request URI to forge the client IP, method, username and password fields, gaining WebDAV write access and potentially remote code execution.",
+   "cve": "CVE-2026-19216",
+   "published": "2026-12-03",
+   "status": "Awaiting Analysis",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
    "cvss": {
-    "score": 9.3,
+    "score": 9.9,
     "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-93"
+    "CWE-89"
    ],
    "refs": [
-    "https://codeberg.org/ltworf/weborf/commit/16f846e63468c11299f50f852594d06fcb6fd415",
-    "https://codeberg.org/ltworf/weborf/commit/de943f29af565ba820340d14dd5c9d5d4815679d",
-    "https://codeberg.org/ltworf/weborf/releases/tag/1.8"
+    "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
    ],
    "in_kev": false,
-   "priority": 14
+   "priority": 15
+  },
+  {
+   "cve": "CVE-2026-133300",
+   "published": "2026-12-04",
+   "status": "Awaiting Analysis",
+   "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "cvss": {
+    "score": 10.0,
+    "severity": "CRITICAL",
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "refs": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300"
+   ],
+   "in_kev": false,
+   "priority": 15
   },
   {
    "cve": "CVE-2025-15660",
@@ -285,56 +250,147 @@
    "priority": 14
   },
   {
-   "cve": "CVE-2026-119356",
+   "cve": "CVE-2026-13660",
    "published": "2026-12-03",
    "status": "Awaiting Analysis",
-   "desc": "IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restrictions due to improper verification of token signatures.",
+   "desc": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
    "cvss": {
-    "score": 9.1,
+    "score": 9.6,
     "severity": "CRITICAL",
     "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-345"
+    "CWE-862"
    ],
    "refs": [
-    "https://www.ibm.com/support/pages/node/7297667"
+    "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
    ],
    "in_kev": false,
    "priority": 14
   },
   {
-   "cve": "CVE-2026-140042",
-   "published": "2026-12-01",
+   "cve": "CVE-2026-142709",
+   "published": "2026-12-03",
    "status": "Deferred",
-   "desc": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this di",
+   "desc": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. The vendor was contacted early about",
    "cvss": {
-    "score": 8.6,
+    "score": 8.5,
     "severity": "HIGH",
     "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-119",
-    "CWE-121"
+    "CWE-77",
+    "CWE-78"
    ],
    "refs": [
-    "https://github.com/mminjun/wavlink-wn530be1a-advisory",
-    "https://vuldb.com/cve/CVE-2026-140042",
-    "https://vuldb.com/submit/1069533"
+    "https://github.com/yegeg/TEW-821DAP-cves/tree/main/04-config-encrypt-pass-injection",
+    "https://vuldb.com/cve/CVE-2026-142709",
+    "https://vuldb.com/submit/1074223"
    ],
    "in_kev": false,
-   "priority": 13
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-60051",
+   "published": "2026-12-03",
+   "status": "Received",
+   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+   "cvss": {
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-1391"
+   ],
+   "refs": [
+    "https://www.certvde.com/en/advisories/VDE-2026-080/",
+    "https://www.certvde.com/en/advisories/VDE-2026-142/"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-143966",
+   "published": "2026-12-03",
+   "status": "Received",
+   "desc": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing disabled type checks, then request it from wp-content/uploads to execute code as the web server user.",
+   "cvss": {
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-434"
+   ],
+   "refs": [
+    "https://plugins.svn.wordpress.org/nik-voice-ticketing-ai/tags/1.2.4/includes/class-nikvotia-api.php",
+    "https://plugins.trac.wordpress.org/changeset/3740426/nik-voice-ticketing-ai",
+    "https://wordpress.org/plugins/nik-voice-ticketing-ai/#developers"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-18155",
+   "published": "2026-12-03",
+   "status": "Awaiting Analysis",
+   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0,\u00a04.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1\u00a0and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+   "cvss": {
+    "score": 9.6,
+    "severity": "CRITICAL",
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-502"
+   ],
+   "refs": [
+    "https://www.ibm.com/support/pages/node/7299007"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-18160",
+   "published": "2026-12-03",
+   "status": "Awaiting Analysis",
+   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0,\u00a04.0.9.0, 4.0.10.0, and\u00a04.0.11.0 through 4.0.11.1\u00a0could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+   "cvss": {
+    "score": 9.6,
+    "severity": "CRITICAL",
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-306"
+   ],
+   "refs": [
+    "https://www.ibm.com/support/pages/node/7299007"
+   ],
+   "in_kev": false,
+   "priority": 14
   },
   {
    "cve": "CVE-2026-142097",
    "published": "2026-12-02",
-   "status": "Received",
+   "status": "Deferred",
    "desc": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization and Cookie headers or crashing the server.",
    "cvss": {
     "score": 8.8,
@@ -379,48 +435,176 @@
    ],
    "in_kev": false,
    "priority": 13
+  },
+  {
+   "cve": "CVE-2026-143883",
+   "published": "2026-12-03",
+   "status": "Deferred",
+   "desc": "A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/formAccept of the component Web-based Configuration Interface. This manipulation of the argument submit-url causes os command injection. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did ",
+   "cvss": {
+    "score": 8.5,
+    "severity": "HIGH",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "refs": [
+    "https://github.com/Zhaoyang-haha/BR-6208AC-cves/tree/main/02-formaccept-submit-url-cmdinj",
+    "https://vuldb.com/cve/CVE-2026-143883",
+    "https://vuldb.com/submit/1082758"
+   ],
+   "in_kev": false,
+   "priority": 13
+  },
+  {
+   "cve": "CVE-2026-143935",
+   "published": "2026-12-03",
+   "status": "Deferred",
+   "desc": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this discl",
+   "cvss": {
+    "score": 8.5,
+    "severity": "HIGH",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "refs": [
+    "https://github.com/Zhaoyang-haha/BR-6208AC-cves/tree/main/03-formwlbasic-rootapmac-cmdinj",
+    "https://vuldb.com/cve/CVE-2026-143935",
+    "https://vuldb.com/submit/1082759"
+   ],
+   "in_kev": false,
+   "priority": 13
   }
  ],
  "epss": {
   "CVE-2026-61500": {
-   "epss": 0.06452,
-   "percentile": 0.93883,
-   "date": "2026-12-02"
+   "epss": 0.5532,
+   "percentile": 0.9905,
+   "date": "2026-12-03"
   },
-  "CVE-2026-140042": {
-   "epss": 0.00811,
-   "percentile": 0.58139,
-   "date": "2026-12-02"
+  "CVE-2026-60051": {
+   "epss": 0.00616,
+   "percentile": 0.50981,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-19216": {
+   "epss": 0.00886,
+   "percentile": 0.60481,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-19215": {
+   "epss": 0.00886,
+   "percentile": 0.60482,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-19214": {
+   "epss": 0.00886,
+   "percentile": 0.60481,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-18919": {
+   "epss": 0.00779,
+   "percentile": 0.57225,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-142709": {
+   "epss": 0.03277,
+   "percentile": 0.88807,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-142475": {
+   "epss": 0.00445,
+   "percentile": 0.40476,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-142097": {
+   "epss": 0.00881,
+   "percentile": 0.60343,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-141455": {
+   "epss": 0.0169,
+   "percentile": 0.77842,
+   "date": "2026-12-03"
   },
   "CVE-2026-136716": {
    "epss": 0.05559,
-   "percentile": 0.93036,
-   "date": "2026-12-02"
+   "percentile": 0.93058,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-13660": {
+   "epss": 0.00647,
+   "percentile": 0.52421,
+   "date": "2026-12-03"
+  },
+  "CVE-2026-13136": {
+   "epss": 0.01637,
+   "percentile": 0.77142,
+   "date": "2026-12-03"
   },
   "CVE-2026-129243": {
    "epss": 0.71195,
-   "percentile": 0.99417,
-   "date": "2026-12-02"
+   "percentile": 0.99419,
+   "date": "2026-12-03"
   },
   "CVE-2026-125160": {
    "epss": 0.00857,
-   "percentile": 0.59551,
-   "date": "2026-12-02"
+   "percentile": 0.59651,
+   "date": "2026-12-03"
   },
   "CVE-2026-120705": {
    "epss": 0.22743,
-   "percentile": 0.97777,
-   "date": "2026-12-02"
+   "percentile": 0.97783,
+   "date": "2026-12-03"
+  },
+  "CVE-2025-15660": {
+   "epss": 0.00811,
+   "percentile": 0.5824,
+   "date": "2026-12-03"
   }
  },
  "news": [
   {
-   "title": "Kazu Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "source": "SOCRadar",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FdlZESjdqTW5MN0pWNWNyUEFBbFZKVnJEU3Blb3hsU0tYbFJPUTNBMGdXdEkzaVdKYUZvRDdtTkNmQzJqZnBwTF9MeWlQRnpwNHFmcWJ1dldONGI1RVNIMHBhek9oaG9mdFpqb2JyclUzZ05C?oc=5",
-   "published": "2026-12-02T09:16:25+00:00",
+   "title": "Ransomware cost in Africa: $368,000 per company, Kaspersky",
+   "source": "tech dot africa",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOcFV3bm45TnVlY2Z3dnVFMDk2UjFLQjRRQ0F2VVIzUVVPX1d5YzUyVEsxYlRnNGU5U0l5a284endKOE1lcmp1T21CMHctUXJPQUxRakJBX04tak9QT3FweWRuTQ?oc=5",
+   "published": "2026-12-03T16:30:00+00:00",
    "tags": [
     "Ransomware",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Data Theft, Ransomware and AI-Driven Threats: Kaspersky Highlights Evolving Cybersecurity Risks in South Africa",
+   "source": "Lifestyle & Tech",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa0JCNjFmdlpBaHNoVWVvSHFGVmFtMlNqTnYySkRDSnNJQThrRTZNUkxMMUdUUnhYSEdUTXR6SG93bzJQZzlNOG9BdmJ0eVNDWS00WWZyY2Nza2hWVXB5a2hlTVRMZHBEQXRPSnF4c05tbkVaNzNHY3Z0V093cGIxUkhFQV9Ba0xaa3prVF84ZFJfY3dFX0pHeGZoX2xPcno3Z0wySm9KUnZZS3pQQzM0SHRkUzNXc1ByWTduekxUUXkxLUdhMXVVQ3Z5TjdDMTBMRnBybFBzNUdkandpbTlWMkhmSUhVSFZ2OFFRUjk0eE9yODBKdVFvRTBPOFE?oc=5",
+   "published": "2026-12-03T08:51:18+00:00",
+   "tags": [
+    "Ransomware",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Information Regulator hits Shoprite with POPIA notice over data breach",
+   "source": "Bandwidth Blog",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DMGJKMFk4UGxHb0xSR2g0N1FLek4yUGJDVlp6M3RQZVEzN1QtRFJFM1VmQ2FZQ3ZiOWdBWFlNRlAzS20tNUw4T0hxdUpTd0VtYUtMOEhDMzF4eXFTWVFibkxsYU5sV0I1c1Rab1JTSFpXY0xV?oc=5",
+   "published": "2026-12-03T12:34:24+00:00",
+   "tags": [
     "Breach",
     "South Africa"
    ],
@@ -428,75 +612,145 @@
    "cves": []
   },
   {
-   "title": "Microsoft 365 and Google accounts taken over in South Africa",
+   "title": "South Africa\u2019s biggest retailer faces fines over data breach",
    "source": "MyBroadband",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTF9IT3lBWjdtdFNyWTItNFJURXZwTEtIUmQwZEx4bUNHMEwzbXB2Ql9ULXhlX2xILWM2aDdKY3I1LUlqUjRMdG8zUDdQSUlDOE9MU2ROa2dvOW9ydVFZNDZLUU5wX2xCTndxOHJ3SXA0dktsc0hQaTFDTmx3eHhfcVJmZ25iaV8yekdZZUVSbVNEZ1BfX1VwdXhmcHN1M1BIeHRJWF9HQXlrZU5IMVdrS2R3?oc=5",
-   "published": "2026-12-02T12:04:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOME9qRWp6eEtHSFR6Uld5WDVWTXlGVnhaMkdxYmVNSkI1VzkxNTU2XzBPRHBpdnppWXppRzVJenRZU2hwakZNazJIZDlpcGlVTnI1bkhzU0FqOFo2RThGRVVhLTE2YmE0bHJVaEhIOW95Y2JKcGxYbVpYeUowbkJLOGY2MHNuZlNraEtVTmVvV20tbjlzXzJMaHg3T1ExbGdOYzgta3ljcnpNZnpiWVI3MA?oc=5",
+   "published": "2026-12-03T11:08:01+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published": "2026-12-04T09:49:14+05:30",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": [
+    "CVE-2026-87887"
+   ]
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-03T12:00:00+00:00",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": [
+    "CVE-2026-87887"
+   ]
+  },
+  {
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "published": "2026-12-03T11:14:47+05:30",
+   "tags": [
+    "Nation-state"
+   ],
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "cves": []
+  },
+  {
+   "title": "Alam Hussain named cybersecurity lead for Accenture in UK and Ireland",
+   "source": "Consultancy.uk",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUcyUmxKNFctNHNzMnFYcTg0ZWtNd0I5SWxZQlhpbzgtVFYxWTJ3QlFob3FWZlg1cWJnTWF0ZTN3N2tQVEtFRkJPaThmczBLTGRvM3B5VUtMbXIxdnhXZEpxV09ydW9fdWhNZlFxZzNuT2NzLWd4U0hTNHpMTmR2TVF2OUx0ZHpSWmxEYXpFTVYwd3c0bUZrZzhDcDRNQ0lLNmp2SGxIZWNhSDjSAbABQVVfeXFMTUpZSWxDT3YtTnNqNUFCUEYxejZJR2N1YVJsS3VVcXpsRDRtRVpiVGRIM2hMc2FtaTItRFV1S2pqcFVxNmlFR0tQTzRHcGlpNHVZV0lDZHhkMm9lNXhSODY0cjBmUGd4V0czLXQ3TjRnb1gwWUJycHZfdXZLUDNoTWdvbDNnd0ZSMHdlcU5BSmhlYkV5Ui0xekFZdU1rSXV5Z1pqa3pkUlFwTFBnbDVtRzc?oc=5",
+   "published": "2026-12-04T04:09:58+00:00",
    "tags": [
     "South Africa"
    ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "published": "2026-12-03T16:51:28+00:00",
+   "tags": [
+    "Ransomware"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Why are Cloudflare, CrowdStrike and other cybersecurity stocks rallying?",
+   "source": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcWNXOEUtRzN3NzA4eUF1aGtSdmNEQldlQmJyTE1QVzd5akpfUHluMDB4NVBwYkJEUWppREVYY2VhQW5TZ3ZON09oTVEtUUg4b0Q3OS1ITWtUQm1pbElzcFdUbzhEVUxaR3pOVU5adDVudThCS1Q2dWUtTXpBdV9NX1lQNXUzX0RCLXNOajgyX2JDdnRHcnFXakcwcmFzUW1abXZIVURJWmpIUTg4aXc?oc=5",
+   "published": "2026-12-03T13:22:20+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "published": "2026-12-03T17:33:32+05:30",
+   "tags": [
+    "Breach",
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+   "published": "2026-12-03T12:01:49+00:00",
+   "tags": [
+    "Ransomware"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "published": "2026-12-03T06:33:14-05:00",
+   "tags": [
+    "Ransomware"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Android\u2019s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "published": "2026-12-03T10:32:11+00:00",
+   "tags": [
+    "Advisory"
+   ],
    "vendors": [
-    "Microsoft",
     "Google"
    ],
    "cves": []
   },
   {
-   "title": "South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5",
-   "published": "2026-12-02T13:27:43+00:00",
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "published": "2026-12-03T05:20:08-05:00",
    "tags": [
-    "Ransomware",
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Hackers install working iOS 26.2 on Xiaomi phones, bypassing Apple\u2019s ecosystem",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlp4ZnJraUlSUG1xd3JVdVpYaTdZWE5wNzV6NExxRS13ZHJvN3lCb2lrcFJhUHh4MkpzNXdYNHBkejhhMnlUd1g3YTBRNVZxZWs1RXgxdTZaNXp6THRsZTVpSVIyUU0tckl5dUxPeENtOTRtc2RFd2ZHVG9hbENaU1Y5b3NhZ3NzQmtOSFhacHplaU9qN04yblZZZ1FZRGVNY2o5UnljT091OHFoczZvUEpDbjJNV1k?oc=5",
-   "published": "2026-12-02T09:00:00+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [
-    "Apple"
-   ],
-   "cves": []
-  },
-  {
-   "title": "Hackers target schools: Parents\u2019 data exposed in D6 cyber breach",
-   "source": "The Citizen",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmpkYlpIQmtNWXlVd2dQZGtzQkZmUGxjVk5KYkpaM1dBcGpRa1Q5Zlg2MVkwR0tFaVM4Ry1XNklNLXFlSGdSczgzdzhGbUk5VEh5eVNBcnkwT01SNkxibHZBai1QNlRFdWVIVHIxMk9DZkVIVklqd1l4VmdSZDV2VnNScXczTThZTnZjeGJ6V3YwaWpDeDhrUGxCOHJkN1M4cVNZTkh1WmFfQTQ?oc=5",
-   "published": "2026-12-02T07:11:11+00:00",
-   "tags": [
-    "Breach",
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "One Email Away From A Data Breach: The Overlooked Risks Of Email Communication",
-   "source": "Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3B1SW1UXzhBdHRnMGZvZFNiN3hqTTJYZTZCb2tvNnNZc2Noal9sMFRLYnlNLTJMY3IySS1FMmxOMVA2QzJlS1NOTU03WjA5WHFkclEwaUhZS2wyek1XS05NaDJJRFhTY3dfVlVDcThsczJ4aUR6ekdQSnl2U3V1a0JBREVwMlZjNW12dHNLNGdGN3MzMkl0TmlJS3I1MTVxQjBVai1ESmlKbmNLejQzY0pGLXk5eVROS0h1aUs4NS0tS1JxYXVpZUg0cTRJS1ZPYWc?oc=5",
-   "published": "2026-12-01T18:32:35+00:00",
-   "tags": [
-    "Breach",
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "published": "2026-12-02T11:52:12+05:30",
-   "tags": [
-    "Breach"
+    "Advisory"
    ],
    "vendors": [
     "Microsoft"
@@ -504,10 +758,10 @@
    "cves": []
   },
   {
-   "title": "THE FINANCE GHOST: Cybersecurity is having a moment",
-   "source": "Financial Mail",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnFxYTdBU21KRFpUbE5LdUlPdXVpSnFjWXphMGlMMmZxQ1BlODhtOENiZE9nYkU1Q1BFUDljMXhmYkVteGJvU2pRRXVmUmVUTU1zaEhxMjV5a0U4Ykw3RDJZeTdUU1JXbGp4ZUdIaDJnSk5sSTd1endzNnp5eUxyMzVfNFBPMC1NRjNhYW1SQUw?oc=5",
-   "published": "2026-12-03T00:34:30+00:00",
+   "title": "Hackers launch 33 million cyberattacks against SA as AI threat grows",
+   "source": "The Citizen",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVMxYWZGVHZseEl4Qk5mbndtN0hoekJsUUVqd2plc0xCUURCYnRYZmtzMXBCUnBOSmZtZ1kzV3Zsc2x5Z1hmczIzOTM3bkRSQ3hfMG9fRnFEUFUtc2hHY1ZJSmJCaVVhYmdzb2tQeXVqc3FwaVlqczdoOXhDRmdBd0ctSWc2TUNSbzBJNTBYWFI4Qm9OMnhTaTFKRjRiWXFOY1F6U3drX0RmZw?oc=5",
+   "published": "2026-12-03T08:14:13+00:00",
    "tags": [
     "South Africa"
    ],
@@ -515,23 +769,10 @@
    "cves": []
   },
   {
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "published": "2026-12-02T21:00:43+05:30",
-   "tags": [
-    "Advisory"
-   ],
-   "vendors": [
-    "Google"
-   ],
-   "cves": []
-  },
-  {
-   "title": "Kaspersky Detects 33.8 Million Cyber Attacks in SA",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEdYZHYya010VWVfLU9BWEo1OTltRzhBa1UyRTI0SlltbDRBTVJyVU5rZFBIeXpndGZBWXRlNjI3bjZVMVJPdjJuNVkySzR6TGVINWZNM3hlMW1PNDlXd1pNUnd2RWVZSklHcnhMd2N1TjNFYmY5X2JZQW1DOXd2VnN0d0ZvT3BPQTBBMEh3THNUSzNUNmc?oc=5",
-   "published": "2026-12-02T13:44:58+00:00",
+   "title": "EXCLUSIVE: South Africa lags behind African peers in national cyber defence, warns Kaspersky's Chris Norton",
+   "source": "Pretoria News",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51MnR3Z1BFa2huajlxN29JY2hsTEdiNlhoR3pDRGdnaU9FZldmRDdCRU10b196RV9sZFp2cVN1TVYzY2o2Q05Jbmx0ZGdoZkI4U0FYTHJqdm5zNGNYaHowcEJvLTYwQQ?oc=5",
+   "published": "2026-12-03T07:42:29+00:00",
    "tags": [
     "South Africa"
    ],
@@ -539,121 +780,92 @@
    "cves": []
   },
   {
-   "title": "Cybersecurity in Africa: How AI Is Reshaping the Battle Between Attackers and Defenders",
-   "source": "We are Tech",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZFhONTRnVEt0SVctSGZFb3l3MmNiQWNvT1hFVW1tOGwyVW5kNHNEWW0wOXh2UHJaRkFvSDBqOEtxVE9MY1pCVWVNbDQ0NjBidDVxWVFmcnF3OTU1RmZoM0NaeU9uUEJRbTc5NXBhcTJ2SDNIVjZxcDBldEFnU3M5OFA0dHZ0NWp4cmw5eFBWbnp4anMyTDBGNERBWllGdHZNX3I2aFFXSFNJRVU0eDRtcGdIWEFlbEZSNmhhNk1uUENaYVBfTGVPN3FsdFBmcUZVbGc?oc=5",
-   "published": "2026-12-02T11:22:03+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Mastercard launches Africa Cybersecurity Center of Excellence",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1NtM1BPUjRIbC1VQUZ2Z2Y1cHlyUkJ6dmlDcVEtcjZtOUtJT0VkYjJKd0dITmVoZ0lWUFhSMTc5a21ESkwyNXdjLUJrcXZvZlFNdHRmeTRBcDZlbENBSkk2YlNHMDlaQ0ZweFdkeldremE3WFhBUEhfSTR6ZTRldlQyWjduLTlEYmV5UmxwUlB3aWJFY0pTdFBLZERlemNmd2E2T0YzWXdTQ0RtSE1uNUZzZG91R3NONlE?oc=5",
-   "published": "2026-12-02T08:43:47+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Anthropic\u2019s AI has poked new holes in global cyber security. How worried should we be?",
-   "source": "Stuff South Africa",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjFvRFhFSkZ3UF9ycXFuUUdpeWs1b3dXbjN5a1dGOW56THQzNkVVUmlXY2tPNnBPbl9FVFJ4QzZlcFVPbS1FT2hyS1BiZldfalZONURJWmNuX2ljZGFEZjljbkZvSVllZkhDSkNYNVlpQkJnTWxvMVJGM2xBUkVxSG1pb3UxMzd2MWpJ?oc=5",
-   "published": "2026-12-02T07:07:34+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "source": "Dark Reading",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2tQMGpKVi1VeFJRX01seml1RXdoMHM2dzk1ajF5ak1ubS1icjRiVnEtb2U4cm8tanAtYVlXSUlOWkNWQV9vanRlYndOaG5JbDVIS201YXBUcHRUc0dud1JWQVBCY3NmYnZ2amNQUkJlQ1EtSDV1ZGpJcTBjR21OTU1COUFPYVV3NUh6dmozb251enMyMi0yUUprdlRsM0FDLVJueDhOR01IVTdOWEF3bzdXYw?oc=5",
-   "published": "2026-12-02T07:01:46+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "This Small Group of Elsies Peak Hackers Are Fynbos Heroes!",
-   "source": "Good Things Guy",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tTk9pamFSTEduYnRoa05iU2x4bVAzWGdUS1g3VGhkSmx1SXZnUGt5aUVXTVNaODJDNWV5Wms0UTN1SjlQSkxzSXFaZ3p0dnhyOE5peWNTVnJuVGVEVlJXWDN3NnhpamdVN0E0aHkybzFwdw?oc=5",
-   "published": "2026-12-02T06:30:15+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "published": "2026-12-01T16:59:05-05:00",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "published": "2026-12-03T20:08:48-05:00",
    "tags": [
-    "Breach",
-    "Advisory"
+    "Breach"
    ],
    "vendors": [],
    "cves": []
   },
   {
-   "title": "Eye on Africa - Ghana banks hit by cyberattacks",
-   "source": "France 24",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMcmlkVHFGSzJqeWtOOTFsLXZURTE5ekpnZU1qaWMxNVNiWGpZb2dSZ29SNm5tTnpRb2ZHa0x3NkpOa2R4SlNPcFc1QV91Rll4LXB1OUhCMjlYblFNdDl6RldKdkhYNzcyRVZzNA?oc=5",
-   "published": "2026-12-01T21:28:49+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Department Foils R24 Million Cyber Theft Bid",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRk51R1pMdzNRczM0Wk5CYzZHT3kzbFNDb0NmcktRRTdCYnRaNXNTTUJxdUdmVDJILWxmNjJONFp1dnN3SzdXWFZQbFdaS0VpVXBpLUVaY3FyOWpWRTVrYUlCTVZmclV2Ym04ZURyM1AxbWUzLVdGMi1CbWZndkhzZ3R5Q0NrQnNmOWdacmgxUEp0dllzY0pPdjJadzA2RndDRjdCUg?oc=5",
-   "published": "2026-12-01T17:10:12+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "published": "2026-12-01T22:20:26+05:30",
-   "tags": [
-    "Advisory"
-   ],
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "published": "2026-12-03T17:14:03-05:00",
+   "tags": [],
    "vendors": [
     "Apple"
    ],
    "cves": []
   },
   {
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "published": "2026-12-01T22:01:45+05:30",
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "published": "2026-12-03T16:04:12+00:00",
    "tags": [
-    "Advisory"
+    "Nation-state"
    ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "published": "2026-12-03T09:14:17-05:00",
+   "tags": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": []
+  },
+  {
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "published": "2026-12-03T19:43:09+05:30",
+   "tags": [],
    "vendors": [
     "Google"
    ],
-   "cves": [
-    "CVE-2026-97631"
-   ]
+   "cves": []
+  },
+  {
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "published": "2026-12-03T08:30:00-05:00",
+   "tags": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": []
+  },
+  {
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "published": "2026-12-03T04:08:34-05:00",
+   "tags": [
+    "Breach"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "published": "2026-12-03T02:25:58-05:00",
+   "tags": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": []
   },
   {
    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
@@ -667,135 +879,82 @@
    "cves": []
   },
   {
-   "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "published": "2026-12-02T14:30:57-05:00",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "published": "2026-12-03T14:21:39-05:00",
    "tags": [
-    "Breach"
+    "Advisory"
    ],
    "vendors": [],
    "cves": []
   },
   {
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "published": "2026-12-02T14:28:48-05:00",
-   "tags": [
-    "Breach"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "published": "2026-12-02T13:11:38+00:00",
-   "tags": [
-    "Breach"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-   "published": "2026-12-02T11:33:56+00:00",
-   "tags": [
-    "Breach"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Google upgrades Android security and scam protection features",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-   "published": "2026-12-02T03:54:02-05:00",
-   "tags": [],
-   "vendors": [
-    "Google"
-   ],
-   "cves": []
-  },
-  {
-   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "published": "2026-12-02T08:15:56+00:00",
-   "tags": [
-    "Breach"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "published": "2026-12-01T15:35:25-05:00",
-   "tags": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "cves": []
-  },
-  {
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "published": "2026-12-01T14:59:41-05:00",
-   "tags": [
-    "Breach"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
    "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "published": "2026-12-02T20:27:04+05:30",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "published": "2026-12-03T23:53:43+05:30",
    "tags": [
     "Advisory"
    ],
    "vendors": [],
    "cves": [
-    "CVE-2026-137285"
+    "CVE-2026-139281"
+   ]
+  },
+  {
+   "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "published": "2026-12-03T12:13:50+00:00",
+   "tags": [
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "published": "2026-12-03T15:03:45+05:30",
+   "tags": [
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": [
+    "CVE-2026-137330"
    ]
   }
  ],
  "ai": {
-  "headline": "South Africa faces over 33.8 million cyber attacks, ransomware and malware surge, warns Kaspersky",
+  "headline": "Ransomware costs South African companies average $368,000 each, warns Kaspersky",
   "patch_first": [
    {
     "cve": "CVE-2026-129243",
-    "why": "Critical GeoServer auth flaw actively exploited; patch immediately"
-   },
-   {
-    "cve": "CVE-2026-120705",
-    "why": "GeoServer XML injection in KEV list; apply update now"
+    "why": "GeoServer incorrect authorization allows unauthorized access; active exploitation listed in CISA KEV"
    },
    {
     "cve": "CVE-2026-61500",
-    "why": "Weak PRNG in Rejetto HFS could aid attacks; update required"
+    "why": "Rejetto HFS uses weak PRNG, enabling predictable values; flagged as actively exploited"
+   },
+   {
+    "cve": "CVE-2026-120705",
+    "why": "GeoServer XML injection can lead to data manipulation; on CISA KEV"
    }
   ],
   "threats": [
-   "Kazu Ransomware Group expands operations, targeting organizations globally including South Africa",
-   "Hackers breached a school system, exposing parents' personal data",
-   "Microsoft reports AI\u2011assisted ISP attack that compromised three peer servers in minutes"
+   "Ransomware average loss per African firm hits $368k, highlighting financial risk.",
+   "Shoprite receives POPIA breach notice, underscoring data\u2011privacy enforcement in SA.",
+   "Hackers actively exploit Acronis Backup plugin for cPanel/WHM, per recent campaign report."
   ],
   "sa_angle": [
-   "Kaspersky reports over 33.8\u202fmillion cyber attacks on South Africa, highlighting ransomware surge",
-   "Hackers exposed parents' data in a South African school breach"
+   "Shoprite hit with POPIA breach notice; regulator action may lead to fines.",
+   "South Africa\u2019s biggest retailer faces fines over a data breach, increasing compliance pressure."
   ],
-  "exec_note": "Prioritize patching GeoServer and Rejetto HFS, and review incident response plans for ransomware and data breach threats.",
+  "exec_note": "Patch the critical KEV vulnerabilities immediately and audit South African data\u2011handling practices for compliance.",
   "fact_check_removed": 0
  },
  "errors": [],
- "digest_html": "\ud83d\udee1 <b>Cyber Watch \u00b7 Thu 03 Dec 2026</b>\n<b>South Africa faces over 33.8 million cyber attacks, ransomware and malware surge, warns Kaspersky</b>\n\n<b>\ud83d\udd27 Patch first</b>\n1. <code>CVE-2026-129243</code> OSGeo GeoServer \u00b7 on KEV \u00b7 EPSS 71%\n   Critical GeoServer auth flaw actively exploited; patch immediately\n2. <code>CVE-2026-120705</code> OSGeo GeoServer \u00b7 on KEV \u00b7 EPSS 23%\n   GeoServer XML injection in KEV list; apply update now\n3. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) \u00b7 on KEV \u00b7 EPSS 6%\n   Weak PRNG in Rejetto HFS could aid attacks; update required\n\n<b>\ud83d\udea8 New on CISA KEV (7 days): 5</b>\n\u2022 <code>CVE-2026-129243</code> OSGeo GeoServer \u00b7 added 27 Nov\n\u2022 <code>CVE-2026-120705</code> OSGeo GeoServer \u00b7 added 27 Nov\n\u2022 <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) \u00b7 added 30 Nov\n\u2022 <code>CVE-2026-136716</code> Drupal Core \u00b7 added 27 Nov\n\u2022 <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS \u00b7 added 30 Nov\n\n<b>\ud83c\udd95 New critical CVEs (48h): 14</b>\n\u2022 <code>CVE-2026-104695</code> Improper neutralization of special elements used in an SQL command\u2026 \u00b7 CVSS 9.8 \u00b7 EPSS <1%\n\u2022 <code>CVE-2026-119106</code> IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to\u2026 \u00b7 CVSS 9.8 \u00b7 EPSS <1%\n\u2022 <code>CVE-2026-121835</code> IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to\u2026 \u00b7 CVSS 9.8 \u00b7 EPSS <1%\n\n<b>\ud83d\udcf0 Threat picture</b>\n\u2022 Kazu Ransomware Group expands operations, targeting organizations globally including South Africa\n\u2022 Hackers breached a school system, exposing parents' personal data\n\u2022 Microsoft reports AI\u2011assisted ISP attack that compromised three peer servers in minutes\n\n<b>\ud83d\udd17 Read</b>\n\u2022 <a href=\"https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html\">Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes</a> (The Hacker News)\n\u2022 <a href=\"https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html\">Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</a> (The Hacker News)\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/\">Docker Sandboxes bug could leak AI API keys via malicious updates</a> (BleepingComputer)\n\u2022 <a href=\"https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html\">WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread</a> (The Hacker News)\n\n<b>\ud83c\uddff\ud83c\udde6 South Africa</b>\n\u2022 Kaspersky reports over 33.8\u202fmillion cyber attacks on South Africa, highlighting ransomware surge\n\u2022 Hackers exposed parents' data in a South African school breach\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1FdlZESjdqTW5MN0pWNWNyUEFBbFZKVnJEU3Blb3hsU0tYbFJPUTNBMGdXdEkzaVdKYUZvRDdtTkNmQzJqZnBwTF9MeWlQRnpwNHFmcWJ1dldONGI1RVNIMHBhek9oaG9mdFpqb2JyclUzZ05C?oc=5\">Kazu Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5\">South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports</a> (IOL)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmpkYlpIQmtNWXlVd2dQZGtzQkZmUGxjVk5KYkpaM1dBcGpRa1Q5Zlg2MVkwR0tFaVM4Ry1XNklNLXFlSGdSczgzdzhGbUk5VEh5eVNBcnkwT01SNkxibHZBai1QNlRFdWVIVHIxMk9DZkVIVklqd1l4VmdSZDV2VnNScXczTThZTnZjeGJ6V3YwaWpDeDhrUGxCOHJkN1M4cVNZTkh1WmFfQTQ?oc=5\">Hackers target schools: Parents\u2019 data exposed in D6 cyber breach</a> (The Citizen)\n\n<i>For leadership:</i> Prioritize patching GeoServer and Rejetto HFS, and review incident response plans for ransomware and data breach threats.\n\n<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.11.30, NVD, FIRST EPSS, security news. \u2b50 = on your vendor watchlist.</i>\nAsk me: /cve CVE-ID \u00b7 /vendor fortinet \u00b7 /kev \u00b7 /news, or any question."
+ "digest_html": "\ud83d\udee1 <b>Cyber Watch \u00b7 Fri 04 Dec 2026</b>\n<b>Ransomware costs South African companies average $368,000 each, warns Kaspersky</b>\n\n<b>\ud83d\udd27 Patch first</b>\n1. <code>CVE-2026-129243</code> OSGeo GeoServer \u00b7 on KEV \u00b7 EPSS 71%\n   GeoServer incorrect authorization allows unauthorized access; active exploitation listed in CISA KEV\n2. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) \u00b7 on KEV \u00b7 EPSS 55%\n   Rejetto HFS uses weak PRNG, enabling predictable values; flagged as actively exploited\n3. <code>CVE-2026-120705</code> OSGeo GeoServer \u00b7 on KEV \u00b7 EPSS 23%\n   GeoServer XML injection can lead to data manipulation; on CISA KEV\n\n<b>\ud83d\udea8 New on CISA KEV (7 days): 6</b>\n\u2022 <code>CVE-2026-129243</code> OSGeo GeoServer \u00b7 added 27 Nov\n\u2022 <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) \u00b7 added 30 Nov\n\u2022 <code>CVE-2026-120705</code> OSGeo GeoServer \u00b7 added 27 Nov\n\u2022 <code>CVE-2026-136716</code> Drupal Core \u00b7 added 27 Nov\n\u2022 <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS \u00b7 added 30 Nov\n  \u2026and 1 more (/kev)\n\n<b>\ud83c\udd95 New critical CVEs (48h): 18</b>\n\u2022 <code>CVE-2026-13136</code> An incorrect authorization in the remote service of Synology MailPlus\u2026 \u00b7 CVSS 10.0 \u00b7 EPSS 2%\n\u2022 <code>CVE-2026-141455</code> The WP Event Aggregator: Import Eventbrite events, Meetup events,\u2026 \u00b7 CVSS 9.8 \u00b7 EPSS 2%\n\u2022 <code>CVE-2026-18919</code> An improper neutralization of special elements used in an SQL command\u2026 \u00b7 CVSS 9.9 \u00b7 EPSS <1%\n\n<b>\ud83d\udcf0 Threat picture</b>\n\u2022 Ransomware average loss per African firm hits $368k, highlighting financial risk.\n\u2022 Shoprite receives POPIA breach notice, underscoring data\u2011privacy enforcement in SA.\n\u2022 Hackers actively exploit Acronis Backup plugin for cPanel/WHM, per recent campaign report.\n\n<b>\ud83d\udd17 Read</b>\n\u2022 <a href=\"https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html\">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a> (The Hacker News)\n\u2022 <a href=\"https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog\">CISA Adds One Known Exploited Vulnerability to Catalog</a> (CISA)\n\u2022 <a href=\"https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html\">Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</a> (The Hacker News)\n\u2022 <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> (SecurityWeek)\n\n<b>\ud83c\uddff\ud83c\udde6 South Africa</b>\n\u2022 Shoprite hit with POPIA breach notice; regulator action may lead to fines.\n\u2022 South Africa\u2019s biggest retailer faces fines over a data breach, increasing compliance pressure.\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOcFV3bm45TnVlY2Z3dnVFMDk2UjFLQjRRQ0F2VVIzUVVPX1d5YzUyVEsxYlRnNGU5U0l5a284endKOE1lcmp1T21CMHctUXJPQUxRakJBX04tak9QT3FweWRuTQ?oc=5\">Ransomware cost in Africa: $368,000 per company, Kaspersky</a> (tech dot africa)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa0JCNjFmdlpBaHNoVWVvSHFGVmFtMlNqTnYySkRDSnNJQThrRTZNUkxMMUdUUnhYSEdUTXR6SG93bzJQZzlNOG9BdmJ0eVNDWS00WWZyY2Nza2hWVXB5a2hlTVRMZHBEQXRPSnF4c05tbkVaNzNHY3Z0V093cGIxUkhFQV9Ba0xaa3prVF84ZFJfY3dFX0pHeGZoX2xPcno3Z0wySm9KUnZZS3pQQzM0SHRkUzNXc1ByWTduekxUUXkxLUdhMXVVQ3Z5TjdDMTBMRnBybFBzNUdkandpbTlWMkhmSUhVSFZ2OFFRUjk0eE9yODBKdVFvRTBPOFE?oc=5\">Data Theft, Ransomware and AI-Driven Threats: Kaspersky Highlights Evolving Cybersecurity Risks in South Africa</a> (Lifestyle &amp; Tech)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1DMGJKMFk4UGxHb0xSR2g0N1FLek4yUGJDVlp6M3RQZVEzN1QtRFJFM1VmQ2FZQ3ZiOWdBWFlNRlAzS20tNUw4T0hxdUpTd0VtYUtMOEhDMzF4eXFTWVFibkxsYU5sV0I1c1Rab1JTSFpXY0xV?oc=5\">Information Regulator hits Shoprite with POPIA notice over data breach</a> (Bandwidth Blog)\n\n<i>For leadership:</i> Patch the critical KEV vulnerabilities immediately and audit South African data\u2011handling practices for compliance.\n\n<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.03, NVD, FIRST EPSS, security news. \u2b50 = on your vendor watchlist.</i>\nAsk me: /cve CVE-ID \u00b7 /vendor fortinet \u00b7 /kev \u00b7 /news, or any question."
 }

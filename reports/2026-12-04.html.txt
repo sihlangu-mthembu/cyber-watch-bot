@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Fri 04 Dec 2026</b>
+<b>Ransomware costs South African companies average $368,000 each, warns Kaspersky</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-129243</code> OSGeo GeoServer · on KEV · EPSS 71%
+   GeoServer incorrect authorization allows unauthorized access; active exploitation listed in CISA KEV
+2. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · on KEV · EPSS 55%
+   Rejetto HFS uses weak PRNG, enabling predictable values; flagged as actively exploited
+3. <code>CVE-2026-120705</code> OSGeo GeoServer · on KEV · EPSS 23%
+   GeoServer XML injection can lead to data manipulation; on CISA KEV
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-129243</code> OSGeo GeoServer · added 27 Nov
+• <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · added 30 Nov
+• <code>CVE-2026-120705</code> OSGeo GeoServer · added 27 Nov
+• <code>CVE-2026-136716</code> Drupal Core · added 27 Nov
+• <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS · added 30 Nov
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 18</b>
+• <code>CVE-2026-13136</code> An incorrect authorization in the remote service of Synology MailPlus… · CVSS 10.0 · EPSS 2%
+• <code>CVE-2026-141455</code> The WP Event Aggregator: Import Eventbrite events, Meetup events,… · CVSS 9.8 · EPSS 2%
+• <code>CVE-2026-18919</code> An improper neutralization of special elements used in an SQL command… · CVSS 9.9 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Ransomware average loss per African firm hits $368k, highlighting financial risk.
+• Shoprite receives POPIA breach notice, underscoring data‑privacy enforcement in SA.
+• Hackers actively exploit Acronis Backup plugin for cPanel/WHM, per recent campaign report.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a> (The Hacker News)
+• <a href="https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog">CISA Adds One Known Exploited Vulnerability to Catalog</a> (CISA)
+• <a href="https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html">Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</a> (The Hacker News)
+• <a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> (SecurityWeek)
+
+<b>🇿🇦 South Africa</b>
+• Shoprite hit with POPIA breach notice; regulator action may lead to fines.
+• South Africa’s biggest retailer faces fines over a data breach, increasing compliance pressure.
+• <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOcFV3bm45TnVlY2Z3dnVFMDk2UjFLQjRRQ0F2VVIzUVVPX1d5YzUyVEsxYlRnNGU5U0l5a284endKOE1lcmp1T21CMHctUXJPQUxRakJBX04tak9QT3FweWRuTQ?oc=5">Ransomware cost in Africa: $368,000 per company, Kaspersky</a> (tech dot africa)
+• <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa0JCNjFmdlpBaHNoVWVvSHFGVmFtMlNqTnYySkRDSnNJQThrRTZNUkxMMUdUUnhYSEdUTXR6SG93bzJQZzlNOG9BdmJ0eVNDWS00WWZyY2Nza2hWVXB5a2hlTVRMZHBEQXRPSnF4c05tbkVaNzNHY3Z0V093cGIxUkhFQV9Ba0xaa3prVF84ZFJfY3dFX0pHeGZoX2xPcno3Z0wySm9KUnZZS3pQQzM0SHRkUzNXc1ByWTduekxUUXkxLUdhMXVVQ3Z5TjdDMTBMRnBybFBzNUdkandpbTlWMkhmSUhVSFZ2OFFRUjk0eE9yODBKdVFvRTBPOFE?oc=5">Data Theft, Ransomware and AI-Driven Threats: Kaspersky Highlights Evolving Cybersecurity Risks in South Africa</a> (Lifestyle &amp; Tech)
+• <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1DMGJKMFk4UGxHb0xSR2g0N1FLek4yUGJDVlp6M3RQZVEzN1QtRFJFM1VmQ2FZQ3ZiOWdBWFlNRlAzS20tNUw4T0hxdUpTd0VtYUtMOEhDMzF4eXFTWVFibkxsYU5sV0I1c1Rab1JTSFpXY0xV?oc=5">Information Regulator hits Shoprite with POPIA notice over data breach</a> (Bandwidth Blog)
+
+<i>For leadership:</i> Patch the critical KEV vulnerabilities immediately and audit South African data‑handling practices for compliance.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.03, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
