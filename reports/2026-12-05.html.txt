@@ -1,0 +1,44 @@
+🛡 <b>Cyber Watch · Sat 05 Dec 2026</b>
+<b>CISA warns active exploitation of critical PingIDM and Azure API Management vulnerabilities</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · on KEV · EPSS 55%
+   Weak PRNG in Rejetto HFS actively exploited; patch immediately to stop ransomware use
+2. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · on KEV · EPSS 1%
+   Azure API Management authorization flaw now exploited; apply Microsoft fix without delay
+3. <code>CVE-2026-87887</code> Acronis Acronis Backup · on KEV · EPSS 2%
+   Acronis Backup authorization issue seen in wild; update to latest version promptly
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · added 30 Nov
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS · added 30 Nov
+• <code>CVE-2026-87887</code> Acronis Acronis Backup · added 03 Dec
+• <code>CVE-2026-80325</code> Ping Identity PingIDM · added 04 Dec
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 11</b>
+• <code>CVE-2026-142640</code> The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-142685</code> The Essential Widgets plugin for WordPress is vulnerable to Privilege… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-143883</code> A flaw has been found in Edimax BR-6208AC 1.03. The impacted element… · CVSS 8.5 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• Hackers are exploiting multiple Veeam vulnerabilities in active attacks, targeting backup infrastructure worldwide.
+• Acronis Backup plugin for cPanel/WHM is being leveraged in live exploitation campaigns.
+• China-linked actors reportedly breached US agencies using AI‑assisted techniques, raising nation‑state threat concerns.
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> (SecurityWeek)
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html">Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html">CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">Hackers now exploiting critical Veeam flaws patched in August</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• School software provider d6 in South Africa rejected a ransom demand after a data breach, highlighting local ransomware impact.
+• <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQVVdtNjNoMkw3alZrbzFZUkg2Y29PSWdOX283OGNkN0MzZjFXdjNBOUNyeHZ1M01hYzZoZVVkTkxlUDRCZFhLOGo3OTFLQ0ZVVXhqd3ZBblNOWmNyOFh3ejNna3djajFKeHZzRURYaUl1VGY1TjZvTVUyS3cwU1hPcUowemdCZ204S3NxVk41MFFnRGJsSks5WENaMER2MUtJZm9scEhkdmxkYUFsMEN3?oc=5">China-linked hackers likely breached US agencies like FBI and CIA, using AI: Report</a> (Public TV English)
+• <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNd29rRDNLdWJMSVpmeDhBeFBEUlpMdnZKbjhFc1B2WDNVNXRldy1vVGhJUDNTbDlZT09SQXZYNGhFNWdsMHdoMDYxLXBOeU5BZHJqcXJnTER6QkU5RmdGWG9RWHNxcGJNSzJRbm9CWldHODNDYTc3REJWdFhFQW9CZGl5ZXRDUjVDYzNnQw?oc=5">School software provider d6 rejects ransom after data breach</a> (https://novanews.co.za/)
+
+<i>For leadership:</i> Prioritize applying patches for the listed KEV vulnerabilities and review any Veeam or Acronis products in use.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.04, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
