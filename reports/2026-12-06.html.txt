@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Sun 06 Dec 2026</b>
+<b>CISA flags multiple actively exploited flaws, urgent patching required</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · on KEV · EPSS 55%
+   Weak PRNG in Rejetto HFS actively exploited; high EPSS indicates strong likelihood of attack
+2. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · on KEV · EPSS 1%
+   Azure API Management auth flaw now under active exploitation per CISA advisory
+3. <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS · on KEV · EPSS <1%
+   TYPO3 CMS info‑disclosure added to KEV list, attackers may harvest site data
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · added 30 Nov
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS · added 30 Nov
+• <code>CVE-2026-87887</code> Acronis Acronis Backup · added 03 Dec
+• <code>CVE-2026-80325</code> Ping Identity PingIDM · added 04 Dec
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 17</b>
+• <code>CVE-2026-142640</code> The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-142685</code> The Essential Widgets plugin for WordPress is vulnerable to Privilege… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-145650</code> pnpm from 12.0.0 before 12.10.0 contains a path traversal… · CVSS 10.0 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Global Secret Group ransomware targets South African entities, leaking data and demanding payment
+• Hackers are actively exploiting ten Veeam and OpenEMR vulnerabilities in live attacks
+• CISA warns of active exploitation of PingIDM and Azure API Management critical flaws
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html">Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html">CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/">Mixpanel discloses new security breach impacting customers</a> (BleepingComputer)
+• <a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/">GL.iNet admits using reverse shells on routers during breach response</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• Ransomware group specifically mentions South African victims in recent breach report
+• China‑linked actors reportedly breached US agencies, with intelligence noting potential impact on South African interests
+• <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEI3YzlabFY2VmVWbGxJdzAtNVBEdXU0WGRTSjRvZ1l6MGE5X3JDaE5KYnZyZHA3ZWhyVTRlLXEwYnZQQWtpa1RTYzQ1ZHlTSUN4NjFfVmFUNkJNZUc3RUlIWVhseFUwNkZjQWgwaXNXQ1U3UEFEWTdmYnJaeFlzOFRJRnFubXNE?oc=5">Global Secret Group Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQVVdtNjNoMkw3alZrbzFZUkg2Y29PSWdOX283OGNkN0MzZjFXdjNBOUNyeHZ1M01hYzZoZVVkTkxlUDRCZFhLOGo3OTFLQ0ZVVXhqd3ZBblNOWmNyOFh3ejNna3djajFKeHZzRURYaUl1VGY1TjZvTVUyS3cwU1hPcUowemdCZ204S3NxVk41MFFnRGJsSks5WENaMER2MUtJZm9scEhkdmxkYUFsMEN3?oc=5">China-linked hackers likely breached US agencies like FBI and CIA, using AI: Report</a> (Public TV English)
+
+<i>For leadership:</i> Prioritize immediate patching of the listed KEV vulnerabilities and review any exposure to the highlighted ransomware activity.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.04, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
