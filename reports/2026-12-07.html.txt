@@ -1,0 +1,43 @@
+🛡 <b>Cyber Watch · Mon 07 Dec 2026</b>
+<b>CISA warns Azure API Management vulnerability is actively exploited, adding urgency for immediate patching.</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · on KEV · EPSS 3%
+   Azure API Management flaw is on CISA KEV and actively exploited; patch immediately.
+2. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · on KEV · EPSS 55%
+   Rejetto HFS uses weak PRNG, listed in KEV as actively exploited; update now.
+3. <code>CVE-2026-80325</code> Ping Identity PingIDM · on KEV · EPSS 3%
+   PingIDM incorrect permission assignment is KEV‑listed and being exploited; apply fix promptly.
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) · added 30 Nov
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-80325</code> Ping Identity PingIDM · added 04 Dec
+• <code>CVE-2026-80326</code> Ping Identity PingIDM · added 04 Dec
+• <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS · added 30 Nov
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 27</b>
+• <code>CVE-2026-144990</code> A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326.… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-144994</code> A security flaw has been discovered in TOTOLINK CA1200-PoE… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-145650</code> pnpm from 12.0.0 before 12.10.0 contains a path traversal… · CVSS 10.0 · EPSS 1%
+
+<b>📰 Threat picture</b>
+• CISA alerts that Microsoft Azure API Management is under active exploitation, demanding urgent remediation.
+• Microsoft Exchange zero‑day (CVE‑2026‑145693) is being weaponized with no patch available yet.
+• Transnet reports a cybersecurity breach disrupting five ports, triggering a force‑majeure declaration.
+
+<b>🔗 Read</b>
+• <a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/">CISA warns of actively exploited Microsoft Azure vulnerability</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/">Microsoft warns of Exchange Server zero-day exploited in attacks</a> (BleepingComputer)
+• <a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/">Microsoft Warns of Exploited Exchange Zero-Day</a> (SecurityWeek)
+
+<b>🇿🇦 South Africa</b>
+• Transnet breach highlights critical infrastructure vulnerability in South Africa.
+• <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk1hQ21XeEQwMnJIeFk5MjVzMXZaZFFxUEppOXJ1QXA5ZW03c1RkVEZWbFd3M2xmVDVvTGtja1pZQnJFbEhQYlBUNTAyQkIxOGFJN2s2NW94SXNiekpSVkpCRXB2aGF6ckd6WV9lYXA3MHdfSXN6bmxnY0RrYjV5LTRadGNZMlVYN040OHRybkFHU18zUkQwcHNBeW0teXNEbU92Mzk0cVBCLTA?oc=5">Transnet Cybersecurity Breach Disrupts Five Ports as Company Declares Force Majeure</a> (newsnote)
+
+<i>For leadership:</i> Prioritize patching Azure, Rejetto HFS, and PingIDM vulnerabilities and review Transnet incident response.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.04, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
