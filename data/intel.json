@@ -1,19 +1,8 @@
 {
- "generated": "2026-12-07T17:56:11+02:00",
- "kev_version": "2026.12.04",
- "kev_count": 1814,
+ "generated": "2026-12-08T17:46:31+02:00",
+ "kev_version": "2026.12.07",
+ "kev_count": 1815,
  "kev_recent": [
-  {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
-   "ransomware": false,
-   "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login r",
-   "priority": 64
-  },
   {
    "cve": "CVE-2026-139934",
    "vendor": "Microsoft",
@@ -26,6 +15,17 @@
    "priority": 61
   },
   {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can ex",
+   "priority": 61
+  },
+  {
    "cve": "CVE-2026-80325",
    "vendor": "Ping Identity",
    "product": "PingIDM",
@@ -34,7 +34,7 @@
    "due": "2026-12-07",
    "ransomware": false,
    "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user ",
-   "priority": 51
+   "priority": 58
   },
   {
    "cve": "CVE-2026-80326",
@@ -46,17 +46,6 @@
    "ransomware": false,
    "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privil",
    "priority": 51
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, po",
-   "priority": 50
   },
   {
    "cve": "CVE-2026-87887",
@@ -71,79 +60,6 @@
   }
  ],
  "critical": [
-  {
-   "cve": "CVE-2026-144990",
-   "published": "2026-12-05",
-   "status": "Deferred",
-   "desc": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://vuldb.com/cve/CVE-2026-144990",
-    "https://vuldb.com/submit/1097352",
-    "https://vuldb.com/vuln/449767"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
-  {
-   "cve": "CVE-2026-144994",
-   "published": "2026-12-05",
-   "status": "Deferred",
-   "desc": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://vuldb.com/cve/CVE-2026-144994",
-    "https://vuldb.com/submit/1097371",
-    "https://vuldb.com/vuln/449770"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
-  {
-   "cve": "CVE-2026-145650",
-   "published": "2026-12-06",
-   "status": "Received",
-   "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.",
-   "cvss": {
-    "score": 10.0,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-22"
-   ],
-   "refs": [
-    "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph",
-    "https://www.vulncheck.com/advisories/pnpm-from-12.0.0-before-12.10.0-path-traversal-via-global-virtual-store-version"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
   {
    "cve": "CVE-2026-145767",
    "published": "2026-12-07",
@@ -170,31 +86,6 @@
    "priority": 15
   },
   {
-   "cve": "CVE-2026-145768",
-   "published": "2026-12-07",
-   "status": "Deferred",
-   "desc": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formAutoFWupgrade",
-    "https://vuldb.com/cve/CVE-2026-145768",
-    "https://vuldb.com/submit/1090061"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
-  {
    "cve": "CVE-2026-145769",
    "published": "2026-12-07",
    "status": "Deferred",
@@ -215,31 +106,6 @@
     "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlanMP",
     "https://vuldb.com/cve/CVE-2026-145769",
     "https://vuldb.com/submit/1090062"
-   ],
-   "in_kev": false,
-   "priority": 15
-  },
-  {
-   "cve": "CVE-2026-145770",
-   "published": "2026-12-07",
-   "status": "Deferred",
-   "desc": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. The exploit is publicly available and might be used.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-74",
-    "CWE-77"
-   ],
-   "refs": [
-    "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlbasic",
-    "https://vuldb.com/cve/CVE-2026-145770",
-    "https://vuldb.com/submit/1090063"
    ],
    "in_kev": false,
    "priority": 15
@@ -295,195 +161,27 @@
    "priority": 15
   },
   {
-   "cve": "CVE-2026-144988",
-   "published": "2026-12-05",
-   "status": "Deferred",
-   "desc": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-287"
-   ],
-   "refs": [
-    "https://vuldb.com/cve/CVE-2026-144988",
-    "https://vuldb.com/submit/1097351",
-    "https://vuldb.com/vuln/449766"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-144993",
-   "published": "2026-12-05",
-   "status": "Deferred",
-   "desc": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used.",
-   "cvss": {
-    "score": 8.6,
-    "severity": "HIGH",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://vuldb.com/cve/CVE-2026-144993",
-    "https://vuldb.com/submit/1097365",
-    "https://vuldb.com/vuln/449769"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-145654",
-   "published": "2026-12-06",
-   "status": "Deferred",
-   "desc": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-863"
-   ],
-   "refs": [
-    "https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
-    "https://www.vulncheck.com/advisories/obot-0.21.1-before-0.28.2-authorization-bypass-via-anonymous-username-rename"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-145659",
-   "published": "2026-12-06",
+   "cve": "CVE-2026-120171",
+   "published": "2026-12-08",
    "status": "Received",
-   "desc": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach unapproved addresses.",
+   "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
    "cvss": {
-    "score": 9.3,
+    "score": 10.0,
     "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-918"
+    "CWE-494"
    ],
    "refs": [
-    "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9v26-q86m-gcj3",
-    "https://www.vulncheck.com/advisories/artex-from-0.6.0-before-0.7.0-target-gate-ip-pinning-bypass-via-proxies"
+    "https://me.sap.com/notes/3847861",
+    "https://url.sap/sapsecuritypatchday"
    ],
    "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-145810",
-   "published": "2026-12-06",
-   "status": "Received",
-   "desc": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create accounts, grant GOD roles, and reset passwords to take full control of all graph spaces.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-306"
-   ],
-   "refs": [
-    "https://github.com/vesoft-inc/nebula/blob/v3.8.0/src/meta/processors/user/AuthenticationProcessor.cpp#L130-L160",
-    "https://github.com/vesoft-inc/nebula/blob/v3.8.0/src/meta/processors/user/AuthenticationProcessor.cpp#L15-L44",
-    "https://github.com/vesoft-inc/nebula/blob/v3.8.0/src/meta/processors/user/AuthenticationProcessor.cpp#L262-L287"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-145825",
-   "published": "2026-12-06",
-   "status": "Received",
-   "desc": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password to control users, tenants, stations, and broker data.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-1392"
-   ],
-   "refs": [
-    "https://github.com/memphisdev/memphis-docker",
-    "https://github.com/superstreamlabs/memphis/blob/v1.4.4/conf/config.go#L81-L83",
-    "https://github.com/superstreamlabs/memphis/blob/v1.4.4/server/memphis_cloud.go#L160-L168"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-145875",
-   "published": "2026-12-07",
-   "status": "Deferred",
-   "desc": "A vulnerability was detected in TOTOLINK LR350 9.3.5u. The impacted element is the function setModemImei of the file /www/cgi-bin/cstecgi.cgi. Performing a manipulation of the argument imei results in os command injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.",
-   "cvss": {
-    "score": 8.6,
-    "severity": "HIGH",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://github.com/Chauncy-lab/my_cve/blob/main/02_TOTOLINK-LR350_setModemImei-injection.md",
-    "https://vuldb.com/cve/CVE-2026-145875",
-    "https://vuldb.com/submit/1094227"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-146463",
-   "published": "2026-12-07",
-   "status": "Received",
-   "desc": "The Electronic Bulletin Board System developed by Excellent Infotek has an Arbitrary File Upload vulnerability. Unauthenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-434"
-   ],
-   "refs": [
-    "https://www.twcert.org.tw/en/cp-139-11516-3856d-2.html",
-    "https://www.twcert.org.tw/tw/cp-132-11515-6de3d-1.html"
-   ],
-   "in_kev": false,
-   "priority": 14
+   "priority": 15
   },
   {
    "cve": "CVE-2026-145892",
@@ -536,40 +234,112 @@
    "priority": 14
   },
   {
-   "cve": "CVE-2026-145894",
-   "published": "2026-12-07",
-   "status": "Deferred",
-   "desc": "A flaw has been found in D-Link DCS-6501LH 3.03.02. This issue affects the function GetContentlen of the file aoni_ipc of the component mydlink StreamProxy. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
+   "cve": "CVE-2026-120172",
+   "published": "2026-12-08",
+   "status": "Received",
+   "desc": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the network receive buffer causing high impact on confidentiality and availability. Integrity is not imp",
    "cvss": {
-    "score": 9.3,
+    "score": 9.1,
     "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-119",
-    "CWE-121"
+    "CWE-94"
    ],
    "refs": [
-    "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/05-streamproxy-content-length-header-overflow",
-    "https://vuldb.com/cve/CVE-2026-145894",
-    "https://vuldb.com/submit/1096287"
+    "https://me.sap.com/notes/3804938",
+    "https://url.sap/sapsecuritypatchday"
    ],
    "in_kev": false,
    "priority": 14
   },
   {
-   "cve": "CVE-2026-145811",
-   "published": "2026-12-06",
+   "cve": "CVE-2026-146462",
+   "published": "2026-12-08",
    "status": "Received",
-   "desc": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, and terminate_daemon to switch physical relays, alter control loops, and stop the root daemon.",
+   "desc": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
    "cvss": {
-    "score": 8.8,
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-89"
+   ],
+   "refs": [
+    "https://www.chtsecurity.com/news/26fb9a03-2aaf-4a20-9312-b0b123c6a4f7",
+    "https://www.chtsecurity.com/news/cb3bbbee-3a6e-41d9-a55a-017d7e5c1d08",
+    "https://www.twcert.org.tw/en/cp-139-11516-3856d-2.html"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-146729",
+   "published": "2026-12-08",
+   "status": "Deferred",
+   "desc": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks. This vulnerability only affects produc",
+   "cvss": {
+    "score": 8.6,
     "severity": "HIGH",
     "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "refs": [
+    "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_177/177.md",
+    "https://vuldb.com/cve/CVE-2026-146729",
+    "https://vuldb.com/submit/1096650"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-146733",
+   "published": "2026-12-08",
+   "status": "Deferred",
+   "desc": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This vulnerability only affects products that are no longer supported",
+   "cvss": {
+    "score": 8.5,
+    "severity": "HIGH",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "refs": [
+    "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_182/182.md",
+    "https://vuldb.com/cve/CVE-2026-146733",
+    "https://vuldb.com/submit/1096655"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-137830",
+   "published": "2026-12-08",
+   "status": "Received",
+   "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+   "cvss": {
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
@@ -577,36 +347,56 @@
     "CWE-306"
    ],
    "refs": [
-    "https://github.com/kizniche/Mycodo/blob/v8.17.0/mycodo/mycodo_daemon.py#L1087-L1088",
-    "https://github.com/kizniche/Mycodo/blob/v8.17.0/mycodo/mycodo_daemon.py#L1300-L1310",
-    "https://github.com/kizniche/Mycodo/commit/1467e0020417de2b12499cbcf91cd1c9deef4502"
+    "https://www.certvde.com/en/advisories/VDE-2026-194/"
    ],
    "in_kev": false,
-   "priority": 13
+   "priority": 14
   },
   {
-   "cve": "CVE-2026-145831",
-   "published": "2026-12-06",
-   "status": "Deferred",
-   "desc": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and a matching usersOrigin header to delete any file writable by the application.",
+   "cve": "CVE-2026-143944",
+   "published": "2026-12-08",
+   "status": "Received",
+   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
    "cvss": {
-    "score": 8.8,
-    "severity": "HIGH",
+    "score": 9.3,
+    "severity": "CRITICAL",
     "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-22"
+    "CWE-347"
    ],
    "refs": [
-    "https://github.com/Hello-hao/Tbed/blob/f157a90a74fde483d59f7eb2654bb48e79ff5eda/src/main/java/cn/hellohao/utils/SetFiles.java#L54-L67",
-    "https://github.com/carfeii/oss/blob/main/Tbed.md",
-    "https://www.vulncheck.com/advisories/tbed-through-20240319-path-traversal-file-deletion-via-upload-filename"
+    "https://www.certvde.com/en/advisories/VDE-2026-194/"
    ],
    "in_kev": false,
-   "priority": 13
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-147374",
+   "published": "2026-12-08",
+   "status": "Received",
+   "desc": "tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/iscsi/iscsid.c that allows logged-in initiators to overwrite heap memory. Attackers can send Logout, Task Management, or zero-length SCSI Command PDUs with oversized data segments to crash tgtd, alter served disk data, or hijack control flow as root.",
+   "cvss": {
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-787"
+   ],
+   "refs": [
+    "https://github.com/fujita/tgt",
+    "https://github.com/fujita/tgt/blob/v1.0.99/usr/iscsi/iscsid.c#L2185-L2195",
+    "https://github.com/fujita/tgt/commit/0aaf045cfabdfaa056b924bf3b459ec76095f3e3"
+   ],
+   "in_kev": false,
+   "priority": 14
   },
   {
    "cve": "CVE-2026-145860",
@@ -629,31 +419,6 @@
     "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/BufferOverflow_formWlSiteSurvey",
     "https://vuldb.com/cve/CVE-2026-145860",
     "https://vuldb.com/submit/1090071"
-   ],
-   "in_kev": false,
-   "priority": 13
-  },
-  {
-   "cve": "CVE-2026-145861",
-   "published": "2026-12-07",
-   "status": "Deferred",
-   "desc": "A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown processing of the file /goform/formWlSiteSurvey5G. This manipulation of the argument ifname causes buffer overflow. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
-   "cvss": {
-    "score": 8.6,
-    "severity": "HIGH",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-119",
-    "CWE-120"
-   ],
-   "refs": [
-    "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/BufferOverflow_formWlSiteSurvey5G",
-    "https://vuldb.com/cve/CVE-2026-145861",
-    "https://vuldb.com/submit/1090079"
    ],
    "in_kev": false,
    "priority": 13
@@ -709,26 +474,76 @@
    "priority": 13
   },
   {
-   "cve": "CVE-2026-145890",
-   "published": "2026-12-07",
+   "cve": "CVE-2026-146728",
+   "published": "2026-12-08",
    "status": "Deferred",
-   "desc": "A security flaw has been discovered in D-Link DCS-6501LH 3.03.02. Affected by this vulnerability is the function RTSPServerParseMessage of the file /mnt/mtd/aoni_ipc of the component RTSP Server. The manipulation results in out-of-bounds write. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
+   "desc": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no",
    "cvss": {
-    "score": 8.9,
+    "score": 8.6,
     "severity": "HIGH",
     "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "refs": [
+    "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_176/176.md",
+    "https://vuldb.com/cve/CVE-2026-146728",
+    "https://vuldb.com/submit/1096649"
+   ],
+   "in_kev": false,
+   "priority": 13
+  },
+  {
+   "cve": "CVE-2026-146730",
+   "published": "2026-12-08",
+   "status": "Deferred",
+   "desc": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer s",
+   "cvss": {
+    "score": 8.6,
+    "severity": "HIGH",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
    "cwe": [
     "CWE-119",
-    "CWE-787"
+    "CWE-121"
    ],
    "refs": [
-    "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/01-rtsp-parser-heap-overflow",
-    "https://vuldb.com/cve/CVE-2026-145890",
-    "https://vuldb.com/submit/1096283"
+    "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_179/179.md",
+    "https://vuldb.com/cve/CVE-2026-146730",
+    "https://vuldb.com/submit/1096652"
+   ],
+   "in_kev": false,
+   "priority": 13
+  },
+  {
+   "cve": "CVE-2026-146732",
+   "published": "2026-12-08",
+   "status": "Deferred",
+   "desc": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been published and may be used. This vulnerability only affects products that are no longer supported by the main",
+   "cvss": {
+    "score": 8.6,
+    "severity": "HIGH",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-74",
+    "CWE-77"
+   ],
+   "refs": [
+    "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_181/181.md",
+    "https://vuldb.com/cve/CVE-2026-146732",
+    "https://vuldb.com/submit/1096654"
    ],
    "in_kev": false,
    "priority": 13
@@ -737,146 +552,121 @@
  "epss": {
   "CVE-2026-87887": {
    "epss": 0.01841,
-   "percentile": 0.79794,
-   "date": "2026-12-07"
+   "percentile": 0.79811,
+   "date": "2026-12-08"
   },
   "CVE-2026-80326": {
    "epss": 0.02527,
-   "percentile": 0.85461,
-   "date": "2026-12-07"
+   "percentile": 0.85474,
+   "date": "2026-12-08"
   },
   "CVE-2026-80325": {
-   "epss": 0.03063,
-   "percentile": 0.88074,
-   "date": "2026-12-07"
+   "epss": 0.32436,
+   "percentile": 0.9838,
+   "date": "2026-12-08"
   },
-  "CVE-2026-61500": {
-   "epss": 0.5532,
-   "percentile": 0.99055,
-   "date": "2026-12-07"
+  "CVE-2026-146733": {
+   "epss": 0.03018,
+   "percentile": 0.87918,
+   "date": "2026-12-08"
   },
-  "CVE-2026-146463": {
-   "epss": 0.00875,
-   "percentile": 0.60319,
-   "date": "2026-12-07"
+  "CVE-2026-146732": {
+   "epss": 0.01836,
+   "percentile": 0.79749,
+   "date": "2026-12-08"
   },
-  "CVE-2026-145875": {
-   "epss": 0.02125,
-   "percentile": 0.82586,
-   "date": "2026-12-07"
+  "CVE-2026-146730": {
+   "epss": 0.006,
+   "percentile": 0.50229,
+   "date": "2026-12-08"
   },
-  "CVE-2026-145861": {
-   "epss": 0.00856,
-   "percentile": 0.59756,
-   "date": "2026-12-07"
+  "CVE-2026-146729": {
+   "epss": 0.02381,
+   "percentile": 0.84508,
+   "date": "2026-12-08"
+  },
+  "CVE-2026-146728": {
+   "epss": 0.01801,
+   "percentile": 0.79336,
+   "date": "2026-12-08"
+  },
+  "CVE-2026-146462": {
+   "epss": 0.00643,
+   "percentile": 0.52323,
+   "date": "2026-12-08"
+  },
+  "CVE-2026-145893": {
+   "epss": 0.01002,
+   "percentile": 0.64123,
+   "date": "2026-12-08"
+  },
+  "CVE-2026-145892": {
+   "epss": 0.01271,
+   "percentile": 0.70938,
+   "date": "2026-12-08"
+  },
+  "CVE-2026-145883": {
+   "epss": 0.00868,
+   "percentile": 0.60118,
+   "date": "2026-12-08"
   },
   "CVE-2026-145860": {
    "epss": 0.00729,
-   "percentile": 0.55703,
-   "date": "2026-12-07"
+   "percentile": 0.55716,
+   "date": "2026-12-08"
   },
   "CVE-2026-145858": {
    "epss": 0.02101,
-   "percentile": 0.824,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145831": {
-   "epss": 0.00771,
-   "percentile": 0.57137,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145825": {
-   "epss": 0.00611,
-   "percentile": 0.50782,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145811": {
-   "epss": 0.00841,
-   "percentile": 0.59271,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145810": {
-   "epss": 0.00665,
-   "percentile": 0.53263,
-   "date": "2026-12-07"
+   "percentile": 0.82414,
+   "date": "2026-12-08"
   },
   "CVE-2026-145771": {
    "epss": 0.02616,
-   "percentile": 0.85996,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145770": {
-   "epss": 0.02616,
-   "percentile": 0.85996,
-   "date": "2026-12-07"
+   "percentile": 0.86008,
+   "date": "2026-12-08"
   },
   "CVE-2026-145769": {
    "epss": 0.02563,
-   "percentile": 0.85682,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145768": {
-   "epss": 0.02142,
-   "percentile": 0.82728,
-   "date": "2026-12-07"
+   "percentile": 0.85695,
+   "date": "2026-12-08"
   },
   "CVE-2026-145767": {
    "epss": 0.02101,
-   "percentile": 0.824,
-   "date": "2026-12-07"
+   "percentile": 0.82414,
+   "date": "2026-12-08"
   },
-  "CVE-2026-145659": {
-   "epss": 0.00531,
-   "percentile": 0.46448,
-   "date": "2026-12-07"
+  "CVE-2026-145693": {
+   "epss": 0.03058,
+   "percentile": 0.88066,
+   "date": "2026-12-08"
   },
-  "CVE-2026-145654": {
-   "epss": 0.00398,
-   "percentile": 0.3611,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-145650": {
-   "epss": 0.01164,
-   "percentile": 0.68417,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-144994": {
-   "epss": 0.026,
-   "percentile": 0.85905,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-144993": {
-   "epss": 0.02678,
-   "percentile": 0.86354,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-144990": {
-   "epss": 0.026,
-   "percentile": 0.85905,
-   "date": "2026-12-07"
-  },
-  "CVE-2026-144988": {
-   "epss": 0.01112,
-   "percentile": 0.67155,
-   "date": "2026-12-07"
+  "CVE-2026-144940": {
+   "epss": 0.00632,
+   "percentile": 0.51818,
+   "date": "2026-12-08"
   },
   "CVE-2026-139934": {
-   "epss": 0.02827,
-   "percentile": 0.87091,
-   "date": "2026-12-07"
+   "epss": 0.04036,
+   "percentile": 0.90948,
+   "date": "2026-12-08"
   },
-  "CVE-2026-125160": {
-   "epss": 0.0092,
-   "percentile": 0.61593,
-   "date": "2026-12-07"
+  "CVE-2026-120172": {
+   "epss": 0.0108,
+   "percentile": 0.66377,
+   "date": "2026-12-08"
+  },
+  "CVE-2026-120171": {
+   "epss": 0.00402,
+   "percentile": 0.36506,
+   "date": "2026-12-08"
   }
  },
  "news": [
   {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "published": "2026-12-07T04:34:17-05:00",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "published": "2026-12-08T11:40:57+05:30",
    "tags": [
     "Exploited",
     "Advisory"
@@ -885,7 +675,23 @@
     "Microsoft"
    ],
    "cves": [
-    "CVE-2026-139934"
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-07T12:00:00+00:00",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-145693"
    ]
   },
   {
@@ -905,68 +711,197 @@
    ]
   },
   {
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "published": "2026-12-07T03:30:41-05:00",
+   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "published": "2026-12-08T10:01:11-05:00",
    "tags": [
-    "Exploited"
+    "Exploited",
+    "Advisory"
    ],
-   "vendors": [
-    "Microsoft"
-   ],
+   "vendors": [],
    "cves": []
   },
   {
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
    "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-   "published": "2026-12-07T07:48:45+00:00",
+   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "published": "2026-12-08T15:02:56+00:00",
    "tags": [
-    "Exploited"
+    "Advisory"
    ],
    "vendors": [
-    "Microsoft"
+    "SAP"
    ],
    "cves": []
   },
   {
-   "title": "Transnet Cybersecurity Breach Disrupts Five Ports as Company Declares Force Majeure",
-   "source": "newsnote",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk1hQ21XeEQwMnJIeFk5MjVzMXZaZFFxUEppOXJ1QXA5ZW03c1RkVEZWbFd3M2xmVDVvTGtja1pZQnJFbEhQYlBUNTAyQkIxOGFJN2s2NW94SXNiekpSVkpCRXB2aGF6ckd6WV9lYXA3MHdfSXN6bmxnY0RrYjV5LTRadGNZMlVYN040OHRybkFHU18zUkQwcHNBeW0teXNEbU92Mzk0cVBCLTA?oc=5",
-   "published": "2026-12-06T21:03:41+00:00",
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "source": "The Record from Recorded Future News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb1BmRVU5eUFXbXczTmFEbGtkYnppUXRMMEVhbVlJblo5R1lJZzY1ZnZ3WlBva2dVOXJkM05Rb1pWbUQ2NHZ0NWVWS2doVnFWWk92U2E5cGxaR0wySTdueDJuZjQzRjhtYVppOHZ6SnhMeUwzd0tlMmhGWUtZR0VEeVBoanUyVmk5LU4tbUt3?oc=5",
+   "published": "2026-12-08T14:52:33+00:00",
    "tags": [
-    "Breach",
     "South Africa"
    ],
    "vendors": [],
    "cves": []
   },
   {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "published": "2026-12-06T16:01:30-05:00",
+   "title": "South Africa\u2019s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "published": "2026-12-08T12:00:00+00:00",
    "tags": [
-    "Ransomware",
-    "Breach"
+    "South Africa"
    ],
    "vendors": [],
    "cves": []
   },
   {
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "published": "2026-12-07T11:03:36+00:00",
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "published": "2026-12-08T06:35:20-05:00",
    "tags": [
-    "Exploited",
+    "Exploited"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "source": "SecurityWeek",
+   "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "published": "2026-12-08T10:40:24+00:00",
+   "tags": [
+    "Advisory"
+   ],
+   "vendors": [
+    "Google"
+   ],
+   "cves": []
+  },
+  {
+   "title": "Transnet restores port systems following cyberattack affecting five South African container terminals",
+   "source": "Intelligent CISO",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHAyZFRsMVlKOXphWEI1Uk10ZmdtTE5ockIyYl9DSW54aEMyc1JVNEZnUzk2a2l4Yk1yY00zR1Q4bG8wd29zcWhWa1NxaXBPN20wSi1GRXl4YXhLZk45cUw3NFdBWkx6bC1PTkZKemZTY0k5bjg1VFAtc3RnU292ejlWSEYzb0dqZ0dMUWVvc1ZqVjFGRTBLN29heFJjRThNREdoRTctTDI1ME1wS0JXMGxZeDdQbG5jWUZvTGctbWc1S1F2ekhuUmd3V0Ytd21zWmVBTEM0TkUzZ0dmUkE?oc=5",
+   "published": "2026-12-08T09:15:20+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "South Africa's Transnet says container operations are at 70% capacity after cyberattack",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjRnb1hhel96SDdPWUtOb3MyeXdRUXhtdTM4UkFNTVNfeEdEb3dBOEo2QktzRG9pQjNuRHZGbDI4dXJONlpaTExJUFUwc1hicDhVLXI3QWoxT21tWnVuZjF3eDhrSmgtTG1idmRlNDBEa2ZUMDhOUlBBZmJsM1lVVldZcVFNNlJESGI3MjZxZWlyaERkZmFuQVdFTmRaVFUtaFFjNmZpaDRac2FmN3pjbzQ5cDZBbTFMMlZBcWtHVE1TQQ?oc=5",
+   "published": "2026-12-08T09:09:47+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Transnet restarts South Africa port terminals in phases after Navis cyberattack",
+   "source": "3News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IVnNDLTlnUUxrZzUxZFM2SkkwdXBETVZ4RDZkOGN2VF9ISVNLek14MEI0c0gweDQzUTdYT2d6VG1JQWd3RHk3NFZ5RTVueEd6U0lrTFJZNTRhNlJpYTR5UlRWQkFTVVR0ZjBtZ1kwWUNIZWZ0RXlteA?oc=5",
+   "published": "2026-12-08T06:08:25+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+   "source": "Fox News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVpfZXVienpmM3owTGQzdDE4WnM1d0RxckpabDVmLVNsNW5nVnVBcnNiX0h3NTNHcWFkTnZ0cDNTYW9DV191S2FQTzRDN2xPRzllWFY0MnVHQXFwT3Z1emFIdFhXNUVEMlBfWHRLVnFsZEc5el8tdVlRRWotQllhRFFtTGMzV2RnWWcyUGs1OEd2bTZTNkdnQkxCTWFScDJMdTliRE9OZ9IBrAFBVV95cUxPakFVaXRFLVRHbG1mbElIMW5oMHVRd3owTEwtZW9aM2o5WWRUcXpMS211YXJGeG1jWVJfaUVDT2tHUFBfYnNsVFRjVi1fUnFqbkt4bUxJQUdVcHBGUzhCa2pvQmE2NFRrZ3ktMGdvcktwODQxQ3ZPNDZMSEdEQ1JqeUxqQVZ5UVhjekhDUDY0a1lpcWRLX1R5dWtDZ1FVMWx4NFFiRUhRSExicllH?oc=5",
+   "published": "2026-12-08T02:26:11+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "published": "2026-12-07T17:15:18-05:00",
+   "tags": [
+    "Breach",
     "Advisory"
    ],
    "vendors": [],
-   "cves": [
-    "CVE-2026-139934"
-   ]
+   "cves": []
+  },
+  {
+   "title": "South Africa\u2019s Transnet Reports Quick Recovery After Cyberattack",
+   "source": "The Maritime Executive",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGpZZDBFak1VNTJjbV9XZThRUjRueTJCUEhyMGZ3VjdUZXVuNVlRTzgxTzloR296YmFsU2hWaG5YWnpoQWgyNW9iOTYzempudGUxOXlrclNhMldTSVZjZ05IYUl4ZWFlem5xOXBLQXRoQW9nbWo0MlBLeFpmY2JRY0hkVVNHaGR6TzBvQTBOaEJYdzNueTNZTHNmLWNLQ3BLV3VYWUJn?oc=5",
+   "published": "2026-12-07T20:24:01+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Cyberattacks disrupt businesses from South Korea to South Africa",
+   "source": "Business Day",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGJ1ZkljODRSOWo0bDNhdGpGdTE5SnZybWJOT0dxOVVrQTA3OVVDUTZucjl5RDhVa0dFNXNTb1FrQWxNWFV5WFltd1Vvdzl0QnlwYVFUY1BfM21JMVNOLS1SN1JDOGh2MnVtTVhieTI1d2tsRnB3MkRYUk1DQWdLdjRSaVhUYTF6VWcycjdWTV9IRHdyd1dKaGFwVVFnZVhRb2lCbXRhVEZIVjhsOHJ4WWJXMFE2b2V2Rm9DZnJPNTdzSWFUT3ZDOFpnNkpLRFhYR1E?oc=5",
+   "published": "2026-12-07T18:03:28+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "South Africa: Threat level High",
+   "source": "MyBroadband",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTVJ3dnlzOXNvZ2o0MVE3QVB6aFlhaU9iVXpkQlF0ZkNDYnBhREUtblluRWh2eTdNN0hWbEVHc1Z2OUtGbUt4ckZZRXI0VDRqZUY0S21JX3hoV3lRa1hKWXlTYkJNMWtDRTBVNk1vQ04zYTJ2UC1FWE1fYzIwOTdzUXZfM2hQd2NPUnc?oc=5",
+   "published": "2026-12-07T16:37:18+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "published": "2026-12-07T21:42:42+05:30",
+   "tags": [
+    "Exploited"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "South Africa\u2019s biggest transport company under attack",
+   "source": "TopAuto.co.za",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWVXZlU0QXpyZUJHbGlnSTNmM0NrVVZvRFl3dlR1Y3FfQ1hldm96clVzRmVQNm1JbmJ0NGllcmQ1MUl2TXdoRExEcXFFRUhLX05uYnNLRmJjTldMcTlib001N3lRdlpWSWRRa0RTOVZkc2VZVlF5N01wbS1ZdGhTdlhLVlJkM3NLWFRMWWt5Njc?oc=5",
+   "published": "2026-12-07T15:00:00+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "South Africa: Transnet cyberattack disrupts container operations nationwide",
+   "source": "Digital Watch Observatory",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HYnREZldEdFg1QzZlYzBqUGxHa2d4Nlc1Q3NCWktBV2pXNzF3ZE9sZEJRbnoyeExoT3gxR05SalAzeHlsM1JQd0g1ck5lRllEckFURjdiUFBwOFktdHdJamlrMkpZZ0R3QUZwYjNjRWJKa1Qtand4WEJCZw?oc=5",
+   "published": "2026-12-07T14:20:25+00:00",
+   "tags": [
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
   },
   {
    "title": "View / Africa faces up to growing cybersecurity threat",
@@ -975,28 +910,6 @@
    "published": "2026-12-07T14:00:00+00:00",
    "tags": [
     "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "South Africa\u2019s Transnet expects full port terminal operations to resume after cyberattack",
-   "source": "CNBC Africa",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaVZ5dUJQTFRTVUhGNkNUQmNZOFN0bjd2TjUxZ2ZnMWRFYXZ4Y0FvalVoZ2NFdHNoUXpJYlhNY3JrWFFQdDEzaGZlaTJKUmxvaDlUMDl1X1JiRmlZOXdIRWtBVnhKRXYydXJZSXg0N1BXWWhEUXVzN3Z5MEV4b2hFQU5aaEVvNE8xbktGcFNfWldUUktkcDV0a1h4Y0xINzB4Umk2Z2ZoeW5jVUFZdjdaU2pvUFpnX3V4VzdTbDd2NEI3S1k?oc=5",
-   "published": "2026-12-07T13:16:25+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "published": "2026-12-07T12:49:10+00:00",
-   "tags": [
-    "Ransomware"
    ],
    "vendors": [],
    "cves": []
@@ -1013,32 +926,10 @@
    "cves": []
   },
   {
-   "title": "South African ports overcome the repercussions of a cyberattack and gradually resume operations",
-   "source": "\u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazJWYk5iLTRJWHpXM2hNT0VWOC0tdF9zOWNfQTIySTVDQnJjckJoQTZvbTkwcDY4OTFMeHd3MFpkTzd5UzZCbVByRklTVVJDR09OM0N3UHBJaWx3eGNGbTJyOG1ydndYTlhRdlNHZVFiRGhYaEIxbnFyS2IzRTljT3FFRzNVNDJ3dWJEUUxlQmlMcTZaaU0weFlsZVZLeWt6RzNwX3N5ZDJ0eU5BdHNpMWVHNjkyX3B5N3ZySXVjeVJxaTFHaGNBby10Sk9BemVOc1kzczBONlY3eEU0Uk9tRA?oc=5",
-   "published": "2026-12-07T12:06:08+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "South Africa targets full recovery at five container terminals following cyberattack",
-   "source": "Kuehne+Nagel",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVQxNjZCWmNReHFOSV9TTzkxOWFEeXFqUWhKRk1aQUNtTGdRblEtS1NjeUVtc2VzX0hzUVRFdWxoM1pDLUVyb3I2YzdKeE9sSG5hSjJKSFIxdXdCbVNGMGRjVVBmZVF4cTJ5NDFkc0hRcTVsWXc4dmFGMHpzamRianpYWFFleE5O?oc=5",
-   "published": "2026-12-07T11:55:00+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "South Africa: Port terminals resume operations after cyberattack",
-   "source": "B\u00e9nin Web TV",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDBJcEs4LTl0VmxucjFXb1hPV0ltd216UFdGeE9Hd1oyd3BHMHNqVllCR3puWjRKRGRTcl8yMUxjZ25qOTBXZkR6WGk5OENkZFFVT3lXWndES1ktVjBOYUs3WmIxQnFtUnVnQnpwUXN3WWdJckRXYnJWWHZsMXdfWHNpU0UwNi1kMmc2VUw0RFRlekU?oc=5",
-   "published": "2026-12-07T11:48:20+00:00",
+   "title": "\ud835\udc12\ud835\udc2d\ud835\udc1a\ud835\udc27\ud835\udc1d\ud835\udc1a\ud835\udc2b\ud835\udc1d \ud835\udc02\ud835\udc21\ud835\udc1a\ud835\udc2b\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc1e\ud835\udc1d \ud835\udc2e\ud835\udc29\ud835\udc20\ud835\udc2b\ud835\udc1a\ud835\udc1d\ud835\udc1e\ud835\udc2c \ud835\udc1d\ud835\udc22\ud835\udc20\ud835\udc22\ud835\udc2d\ud835\udc1a\ud835\udc25 \ud835\udc1b\ud835\udc1a\ud835\udc27\ud835\udc24\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc2c\ud835\udc1e\ud835\udc1c\ud835\udc2e\ud835\udc2b\ud835\udc22\ud835\udc2d\ud835\udc32 \ud835\udc1a\ud835\udc1f\ud835\udc2d\ud835\udc1e\ud835\udc2b \ud835\udc1c\ud835\udc32\ud835\udc1b\ud835\udc1e\ud835\udc2b\ud835\udc1a\ud835\udc2d\ud835\udc2d\ud835\udc1a\ud835\udc1c\ud835\udc24 \ud835\udc22\ud835\udc27\ud835\udc1c\ud835\udc22\ud835\udc1d\ud835\udc1e\ud835\udc27\ud835\udc2d\ud835\udc2c \ud835\udc1a\ud835\udc1c\ud835\udc2b\ud835\udc28\ud835\udc2c\ud835\udc2c \ud835\udc1b\ud835\udc1a\ud835\udc27\ud835\udc24\ud835\udc22\ud835\udc27\ud835\udc20 South Africa\u2019s EasyEquities took its investment platform offline on 25 November after detecting an intruder. It be",
+   "source": "LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxOZDR4dDlxbHU1SHFERVNIQVFJbF8zZ1NtSDlBcHhZdHlncVllVXRYOEljT1h6czdxRlFhZVlKU245VXZoVXpSWXNQZXVtMml2LVNCUkh6VjM5RmFBUENEbjRvUjZHclFSMG9OWlp5X3pMNVI5b3d2NE14dzBwQlp4VDkyQjBZOTRiNkxQd2pKTllGQzBINTN1S0wtUUtJQW5zSlNYaW5ab0RVR3k1U2dRS0dNdHRhTVJZTFVRZTdSOUtUTHZWcVpyOENvRVZpVmVSeFdqR1pWM3l4QlNZYktSamRBbWNrTHM0NE9fRWllUGNVOC04eWx1R1pyclVKRlVWbWJ1RTR5MUtuSzE4aDNuTnpMcURCR3pQcjRZUVFPRUhCUi14anFwUThrVk5qUGkwbE9rU1RzUTQ3VDdYNXJRQy1hMlFsR1JEbmZHaS1ObnJpM1UycS00ei1aOElBNjg5aE1YdUtHUkpicFVyLVRjUS1SZ0x3YXBvZlVBYlV0S1dJVTF0SVRyc3NkNm54bnJqRlhpczhCNHNhWUhFLUV1bE8zLWI1SVBTdndHTGpQMDE4RjhRWlZVQXlqaVFBTml6a00tX3VIa0FFQmZuejRtOUtaWlNtdWg1U2tSTDUtQzJ6MGVody0tdWUxWm50VXM0YVlBOFNmWTV1M0pza1A3OEdLRWhYUjB1S2NuaTNuUlFHajB4V0k2bkhpZ0VWdDlMeDFEaFB0QmZNSVhh?oc=5",
+   "published": "2026-12-07T12:10:42+00:00",
    "tags": [
     "South Africa"
    ],
@@ -1049,7 +940,7 @@
    "title": "Transport Minister responds to Transnet force majuere following cybersecurity attack",
    "source": "IOL",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHFkcVBhZjJUS1BWOVlXX0U1RUUweFJvajJSOEczS0t5c3RvUGlKWHRJdlYyWE04UVZCOXRmb0UxUGZrWGFxMFQ3RnF0TFZWaHozRjZ6QUd1bG1VaVlHM2NnWUlGekZhbjhxdHNtNy1xV01VbVo0TDFfaXZNVURBR2dHbVV4S2dnQzd4N3FXeW1XV1VPdE1SWlhTZTN0eWRRNm8xVFl0Zjl4dmpLbHNrQ01JUGNERHFRZXJXQUxBaEI1OFBZM1hxd0c3Q20?oc=5",
-   "published": "2026-12-07T11:45:28+00:00",
+   "published": "2026-12-07T11:46:18+00:00",
    "tags": [
     "South Africa"
    ],
@@ -1090,10 +981,10 @@
    "cves": []
   },
   {
-   "title": "LG Energy Solution Halts Global Production After Cyberattack",
-   "source": "Dawan Africa",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVTBjZ1VWODlXZk4zbnJhM3ZVeVo5SWlaU0RVR1o3THg5a3FlbEVRWjhHanIybF9tYkVMR3hXMUxEVndGemhWR1NTZXUtX0U1bGhzSEtLdklNSDRWU1ZtcDhPeGN0NDVLQW5wOGduZE5mRDdKQkEwa2xoX1FST1VNdFFJZXJUa0xGMFJHZjd2dEtfcTVY?oc=5",
-   "published": "2026-12-07T10:41:25+00:00",
+   "title": "Transnet Declares Force Majeure in South Africa Following Cyberattack on Its Terminals",
+   "source": "Data Portuaria",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEEwY0NZVnBNTUJ5OTZkZElHSmVsUElqNlR2Nlh0M0Qxamg1MnNnV2EwN1JMWU5Sd011LUR2WXppVnE2N19fNGJoNVh4UC1VVWFITUZJV0Q0b1pLcjV0TlVtNVBNLW5PVHVBNVNGV0dJcGVSRkxqamxoSUc5cUplY0x0d3owajFTRXFsVEkzUVFDQmhhMWk5Wk8yYWdFN2RzWGRLZDB3aHBXR3dUOU4zdFIzUGJjWWVVZlB3My1YWFkzZjE0TXQyMFVxUTQwdw?oc=5",
+   "published": "2026-12-07T10:05:18+00:00",
    "tags": [
     "South Africa"
    ],
@@ -1101,15 +992,19 @@
    "cves": []
   },
   {
-   "title": "Cyberattacks hit global companies from factory floors to IPO",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5",
-   "published": "2026-12-07T10:06:22+00:00",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-07T04:34:17-05:00",
    "tags": [
-    "South Africa"
+    "Advisory"
    ],
-   "vendors": [],
-   "cves": []
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-139934"
+   ]
   },
   {
    "title": "Cyberattack rocks South Africa\u2019s ports as Transnet declares force majeure",
@@ -1121,134 +1016,29 @@
    ],
    "vendors": [],
    "cves": []
-  },
-  {
-   "title": "Cyberattack on Transnet prompts force majeure declaration, disrupting major ports",
-   "source": "Joburg ETC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS3ZOUU5aZDBxTEptUlZGdnlEV1I2TzFPMWs3ajBBNFlIdDhidXBSYlBRR1NwVlVGYmxYb3hHY2tXMWFrNW1uLURJNmpDYU9LWEtmN1V6dE94a3dKQWRiODhKODJXYzdxbzNGWWFFOXBBb1NESHFfdWE0ZkprcU81NzFkVDFNQzZVWmtuMkUyR25oV3hYYjdZaU1ndk1XeVMyNl9FX2hEWkM5WmZteV94U2d3?oc=5",
-   "published": "2026-12-07T09:00:16+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Transnet force majeure: Cyber threat disrupts operations at South Africa's ports",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ud0xULXFORVJPOUtDc0Q1b09GRXlIcXZwV1MzM19PVy1vZ0pLQ0FXVGZXY2xlS1A2WGZhcVBld0dhdkQyZzJiNWRfWVZ5b1Y0ek5ic2JhTHhsbmM?oc=5",
-   "published": "2026-12-07T08:37:10+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Transnet restarting Durban port operations after cyberattack",
-   "source": "Polity.org.za",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1JOdjlZQ1h6R0hqdkl4WTYwdGVPS3k5b0YzdlUyS20xbDBfRlF5czU5U1JFNUNtSVNWLTFqcWZGdGxlLXVESWo3QXdxRDFWS2QybXBZWXE4SlNRSTBGeEhMQzl0WWJONHowNTdtNWgxSkVuQTlpMlR3NmJIRHJBUkd4czZvM0g1QUpRRm5ON3RuZjRrUW00eG15UDFJaGdUd05mWnhvR1Y?oc=5",
-   "published": "2026-12-07T08:09:00+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "South Africa\u2019s Transnet begins restoring port operations after cyberattack",
-   "source": "Africanews",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOclFXQ0ZqeTFxSGpncUxZRnVUSFNSMHNkdEVlT3ZIVmVkWWJmcmVOdEd2ZXlHdVJHYldOVVlmSGRyUF82TkktLU44ZW5hMi1qVmJxVllvcm1ZLVpLM2YzQXRYYmdBWmNfcEJnd2VCaGd2UG9jN0hSTVAteklFdHFsSmRoWFM5am1sQlBBVWhVc1QyN1NwVUU3cFN1MDNZRnB2eGFwQW9rZjBrYnQyWEpPUkJ30gG3AUFVX3lxTE5HYVRRUWdrc010bHpraDFYU3p1WEQ1MEVHSmNQQUMtckFtZHNLUW56c1JvenV6b3J1dm9OREJBQ09ReWRrczVnMjFxSGRKU19oMVdJM1ZFNmdwby1tejNHMHV0VENiR2xDQ2haUmtmX0lsVDhWTkp1TXNPbVBlVy0wV2VGXzlIT1c4ckVZYzZtU29EQWxGR3RhcG9lSmxLMWRLaHBvU1Uzd3BQY1pqVFNwMUprLVhaQQ?oc=5",
-   "published": "2026-12-07T07:37:33+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Cyberattack strikes South African ports; Transnet declares force majeure",
-   "source": "Cape Town ETC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa25XQ1FQQVRMYlBza2IzSU4yM0htb1hQdHpOVWI0VDdZMVduSnJfRG82Zlp3OVBnYS1SczV3NjhWUUNjeS1mSUdMODJZeG13RDROZWZhTGJ4QmN3RE5zeDV2WFhMUm5Zb1pjSjc1dTJLVTVLRV94Zi1BNGpkbjNKQ2I0M1NYQUlQbDFWcUQtY1BfbE9oVDQ4TnAxN0NKTUlvOFFKZWFCZmE?oc=5",
-   "published": "2026-12-07T07:00:23+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Shoprite faces data protection sanctions four years after cyberattack",
-   "source": "Techpoint Africa",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uZEd4MkNsVklaZ2xyZW9yYWI1VndwN21YcVJzYzFZcjJNcS1FMFJYT25SYVlVZjlCanpMaHV6OHcza05BXy1nYWR0UXdyTTJqOHVGMnUzWklha0FVdTVxSWdnTGVTQQ?oc=5",
-   "published": "2026-12-07T07:00:00+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Transnet cyber attack underscores Kaspersky warning on South Africa's cyber readiness",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlBkeDZJSVgycllUS0d4MDlqTmQ4bXdpLVJiT1p2ZUtpV2FNTFg1S0JKYUVWemRZRGNFMWdPYUg5OGFFMjluNFA5QmdHM3BqaW4zc0V4V2JSMVFtN2FOSWd1ZTFLbDFaLUMxSnl4MVNGdTJKV1ZPMHpERUdFY1IxUE4xZ3dSN3dqVDNJeHhYSGloaHRTUnFiSEhMT09TNFl0VDBkWERqNERNZ2tTNmVhU2JtQXlVcHRtV0FSc1B2b1puU28?oc=5",
-   "published": "2026-12-07T06:26:25+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Transnet Declares Force Majeure After Cyberattack",
-   "source": "Dawan Africa",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEM0YlluS05XcTBic0V3NGdWVUZvTW5JWC1PS2RyVGU3dEsxS0RhemRwZ1NXaEQwOEZSNl9mZ3JuQUhvbU9lYWd5aVhCa0REX19aQ2xXSzBObElXVHpfT1dKeTJsZzVudm05RTV2bUYtNEQ3SFpkRjdpdmd3ZDhKdDhLVkNaUQ?oc=5",
-   "published": "2026-12-07T05:40:49+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Transnet: Malware shuts down 5 port stations in South Africa",
-   "source": "SecNews.gr",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55WTF6eE1YMVdyVG9GQnU4X2Z1SWJod0ctMVktQnoxMDJXbkF4M2FIeHpuQW41XzRvQXBoMkFkTmp5RFcwc3V0RDA3QTZBdmVuYWlYSERweEYzY2YxNUtLckQ5cWJoMnVjSm94MlR4ejlZeVg1dHc?oc=5",
-   "published": "2026-12-07T02:48:54+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
   }
  ],
  "ai": {
-  "headline": "CISA warns Azure API Management vulnerability is actively exploited, adding urgency for immediate patching.",
+  "headline": "Microsoft Exchange zero\u2011day actively exploited, CISA urges immediate mitigation",
   "patch_first": [
    {
+    "cve": "CVE-2026-145693",
+    "why": "Exchange server XSS flaw actively exploited; apply CISA mitigation guidance now"
+   },
+   {
     "cve": "CVE-2026-139934",
-    "why": "Azure API Management flaw is on CISA KEV and actively exploited; patch immediately."
-   },
-   {
-    "cve": "CVE-2026-61500",
-    "why": "Rejetto HFS uses weak PRNG, listed in KEV as actively exploited; update now."
-   },
-   {
-    "cve": "CVE-2026-80325",
-    "why": "PingIDM incorrect permission assignment is KEV\u2011listed and being exploited; apply fix promptly."
+    "why": "Azure API Management auth bypass seen in attacks; patch or block until fix released"
    }
   ],
   "threats": [
-   "CISA alerts that Microsoft Azure API Management is under active exploitation, demanding urgent remediation.",
-   "Microsoft Exchange zero\u2011day (CVE\u20112026\u2011145693) is being weaponized with no patch available yet.",
-   "Transnet reports a cybersecurity breach disrupting five ports, triggering a force\u2011majeure declaration."
+   "Exchange zero\u2011day (CVE\u20112026\u2011145693) is being used to compromise email accounts worldwide, per multiple advisories",
+   "CISA reports active exploitation of Azure API Management auth flaw (CVE\u20112026\u2011139934) in the wild",
+   "Hackers leveraged NVIDIA driver vulnerabilities to breach NHN Cloud hypervisor, highlighting supply\u2011chain risk"
   ],
-  "sa_angle": [
-   "Transnet breach highlights critical infrastructure vulnerability in South Africa."
-  ],
-  "exec_note": "Prioritize patching Azure, Rejetto HFS, and PingIDM vulnerabilities and review Transnet incident response.",
+  "sa_angle": [],
+  "exec_note": "Prioritize applying CISA\u2011recommended mitigations for Exchange and Azure vulnerabilities to protect critical services.",
   "fact_check_removed": 0
  },
  "errors": [],
- "digest_html": "\ud83d\udee1 <b>Cyber Watch \u00b7 Mon 07 Dec 2026</b>\n<b>CISA warns Azure API Management vulnerability is actively exploited, adding urgency for immediate patching.</b>\n\n<b>\ud83d\udd27 Patch first</b>\n1. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) \u00b7 on KEV \u00b7 EPSS 3%\n   Azure API Management flaw is on CISA KEV and actively exploited; patch immediately.\n2. <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) \u00b7 on KEV \u00b7 EPSS 55%\n   Rejetto HFS uses weak PRNG, listed in KEV as actively exploited; update now.\n3. <code>CVE-2026-80325</code> Ping Identity PingIDM \u00b7 on KEV \u00b7 EPSS 3%\n   PingIDM incorrect permission assignment is KEV\u2011listed and being exploited; apply fix promptly.\n\n<b>\ud83d\udea8 New on CISA KEV (7 days): 6</b>\n\u2022 <code>CVE-2026-61500</code> Rejetto HTTP File Server (HFS) \u00b7 added 30 Nov\n\u2022 <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) \u00b7 added 04 Dec \u2b50\n\u2022 <code>CVE-2026-80325</code> Ping Identity PingIDM \u00b7 added 04 Dec\n\u2022 <code>CVE-2026-80326</code> Ping Identity PingIDM \u00b7 added 04 Dec\n\u2022 <code>CVE-2026-125160</code> TYPO3 TYPO3 CMS \u00b7 added 30 Nov\n  \u2026and 1 more (/kev)\n\n<b>\ud83c\udd95 New critical CVEs (48h): 27</b>\n\u2022 <code>CVE-2026-144990</code> A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326.\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 3%\n\u2022 <code>CVE-2026-144994</code> A security flaw has been discovered in TOTOLINK CA1200-PoE\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 3%\n\u2022 <code>CVE-2026-145650</code> pnpm from 12.0.0 before 12.10.0 contains a path traversal\u2026 \u00b7 CVSS 10.0 \u00b7 EPSS 1%\n\n<b>\ud83d\udcf0 Threat picture</b>\n\u2022 CISA alerts that Microsoft Azure API Management is under active exploitation, demanding urgent remediation.\n\u2022 Microsoft Exchange zero\u2011day (CVE\u20112026\u2011145693) is being weaponized with no patch available yet.\n\u2022 Transnet reports a cybersecurity breach disrupting five ports, triggering a force\u2011majeure declaration.\n\n<b>\ud83d\udd17 Read</b>\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/\">CISA warns of actively exploited Microsoft Azure vulnerability</a> (BleepingComputer)\n\u2022 <a href=\"https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html\">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a> (The Hacker News)\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/\">Microsoft warns of Exchange Server zero-day exploited in attacks</a> (BleepingComputer)\n\u2022 <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> (SecurityWeek)\n\n<b>\ud83c\uddff\ud83c\udde6 South Africa</b>\n\u2022 Transnet breach highlights critical infrastructure vulnerability in South Africa.\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk1hQ21XeEQwMnJIeFk5MjVzMXZaZFFxUEppOXJ1QXA5ZW03c1RkVEZWbFd3M2xmVDVvTGtja1pZQnJFbEhQYlBUNTAyQkIxOGFJN2s2NW94SXNiekpSVkpCRXB2aGF6ckd6WV9lYXA3MHdfSXN6bmxnY0RrYjV5LTRadGNZMlVYN040OHRybkFHU18zUkQwcHNBeW0teXNEbU92Mzk0cVBCLTA?oc=5\">Transnet Cybersecurity Breach Disrupts Five Ports as Company Declares Force Majeure</a> (newsnote)\n\n<i>For leadership:</i> Prioritize patching Azure, Rejetto HFS, and PingIDM vulnerabilities and review Transnet incident response.\n\n<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.04, NVD, FIRST EPSS, security news. \u2b50 = on your vendor watchlist.</i>\nAsk me: /cve CVE-ID \u00b7 /vendor fortinet \u00b7 /kev \u00b7 /news, or any question."
+ "digest_html": "\ud83d\udee1 <b>Cyber Watch \u00b7 Tue 08 Dec 2026</b>\n<b>Microsoft Exchange zero\u2011day actively exploited, CISA urges immediate mitigation</b>\n\n<b>\ud83d\udd27 Patch first</b>\n1. <code>CVE-2026-145693</code> Microsoft Exchange Server \u00b7 on KEV \u00b7 EPSS 3%\n   Exchange server XSS flaw actively exploited; apply CISA mitigation guidance now\n2. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) \u00b7 on KEV \u00b7 EPSS 4%\n   Azure API Management auth bypass seen in attacks; patch or block until fix released\n\n<b>\ud83d\udea8 New on CISA KEV (7 days): 5</b>\n\u2022 <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) \u00b7 added 04 Dec \u2b50\n\u2022 <code>CVE-2026-145693</code> Microsoft Exchange Server \u00b7 added 07 Dec \u2b50\n\u2022 <code>CVE-2026-80325</code> Ping Identity PingIDM \u00b7 added 04 Dec\n\u2022 <code>CVE-2026-80326</code> Ping Identity PingIDM \u00b7 added 04 Dec\n\u2022 <code>CVE-2026-87887</code> Acronis Acronis Backup \u00b7 added 03 Dec\n\n<b>\ud83c\udd95 New critical CVEs (48h): 20</b>\n\u2022 <code>CVE-2026-145767</code> A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 2%\n\u2022 <code>CVE-2026-145769</code> A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 3%\n\u2022 <code>CVE-2026-145771</code> A security flaw has been discovered in Edimax BR-6288ACL up to 1.12.\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 3%\n\n<b>\ud83d\udcf0 Threat picture</b>\n\u2022 Exchange zero\u2011day (CVE\u20112026\u2011145693) is being used to compromise email accounts worldwide, per multiple advisories\n\u2022 CISA reports active exploitation of Azure API Management auth flaw (CVE\u20112026\u2011139934) in the wild\n\u2022 Hackers leveraged NVIDIA driver vulnerabilities to breach NHN Cloud hypervisor, highlighting supply\u2011chain risk\n\n<b>\ud83d\udd17 Read</b>\n\u2022 <a href=\"https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html\">CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts</a> (The Hacker News)\n\u2022 <a href=\"https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog\">CISA Adds One Known Exploited Vulnerability to Catalog</a> (CISA)\n\u2022 <a href=\"https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html\">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a> (The Hacker News)\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/\">When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</a> (BleepingComputer)\n\n<i>For leadership:</i> Prioritize applying CISA\u2011recommended mitigations for Exchange and Azure vulnerabilities to protect critical services.\n\n<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.07, NVD, FIRST EPSS, security news. \u2b50 = on your vendor watchlist.</i>\nAsk me: /cve CVE-ID \u00b7 /vendor fortinet \u00b7 /kev \u00b7 /news, or any question."
 }

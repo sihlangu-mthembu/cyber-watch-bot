@@ -1,0 +1,36 @@
+🛡 <b>Cyber Watch · Tue 08 Dec 2026</b>
+<b>Microsoft Exchange zero‑day actively exploited, CISA urges immediate mitigation</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-145693</code> Microsoft Exchange Server · on KEV · EPSS 3%
+   Exchange server XSS flaw actively exploited; apply CISA mitigation guidance now
+2. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · on KEV · EPSS 4%
+   Azure API Management auth bypass seen in attacks; patch or block until fix released
+
+<b>🚨 New on CISA KEV (7 days): 5</b>
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-145693</code> Microsoft Exchange Server · added 07 Dec ⭐
+• <code>CVE-2026-80325</code> Ping Identity PingIDM · added 04 Dec
+• <code>CVE-2026-80326</code> Ping Identity PingIDM · added 04 Dec
+• <code>CVE-2026-87887</code> Acronis Acronis Backup · added 03 Dec
+
+<b>🆕 New critical CVEs (48h): 20</b>
+• <code>CVE-2026-145767</code> A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-145769</code> A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-145771</code> A security flaw has been discovered in Edimax BR-6288ACL up to 1.12.… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• Exchange zero‑day (CVE‑2026‑145693) is being used to compromise email accounts worldwide, per multiple advisories
+• CISA reports active exploitation of Azure API Management auth flaw (CVE‑2026‑139934) in the wild
+• Hackers leveraged NVIDIA driver vulnerabilities to breach NHN Cloud hypervisor, highlighting supply‑chain risk
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html">CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts</a> (The Hacker News)
+• <a href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog">CISA Adds One Known Exploited Vulnerability to Catalog</a> (CISA)
+• <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/">When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</a> (BleepingComputer)
+
+<i>For leadership:</i> Prioritize applying CISA‑recommended mitigations for Exchange and Azure vulnerabilities to protect critical services.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.07, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
