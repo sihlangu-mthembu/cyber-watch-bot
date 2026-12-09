@@ -1,0 +1,39 @@
+🛡 <b>Cyber Watch · Wed 09 Dec 2026</b>
+<b>Microsoft patches 1,300 flaws but leaves Exchange zero‑day unpatched, exposing critical risk</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-80325</code> Ping Identity PingIDM · on KEV · EPSS 32%
+   PingIDM permission flaw with high EPSS; attackers can access critical resources
+2. <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · on KEV · EPSS 10%
+   Azure API Management auth bypass actively exploited per CISA KEV
+3. <code>CVE-2026-142748</code> Microsoft .NET Framework · on KEV · EPSS 9%
+   .NET Framework code injection on KEV list, remote code execution risk
+
+<b>🚨 New on CISA KEV (7 days): 9</b>
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-142748</code> Microsoft .NET Framework · added 09 Dec ⭐
+• <code>CVE-2026-145693</code> Microsoft Exchange Server · added 07 Dec ⭐
+• <code>CVE-2026-145717</code> F5 BIG-IP APM · added 09 Dec ⭐
+• <code>CVE-2026-144435</code> F5 AI Guardrails and Red Team · added 09 Dec ⭐
+  …and 4 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 23</b>
+• <code>CVE-2026-118158</code> Use after free in Microsoft Exchange Server allows an unauthorized… · CVSS 9.8 · EPSS 6%
+• <code>CVE-2026-128173</code> Heap-based buffer overflow in Microsoft Exchange Online allows an… · CVSS 9.8 · EPSS 5%
+• <code>CVE-2026-120171</code> A configuration issue in affected SAP Commerce Cloud deployments… · CVSS 10.0 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• NemesIIS zero‑click IIS flaw sees exploitation attempts within hours of disclosure
+• Chrome and Firefox updates flagged as exploited, indicating active weaponisation of browser bugs
+• Emperador ransomware deploys new SystemKiller tool to disable security controls
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> (SecurityWeek)
+• <a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html">Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</a> (The Hacker News)
+• <a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/">Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> (SecurityWeek)
+
+<i>For leadership:</i> Prioritise patching Exchange servers and monitor for IIS‑related activity while applying critical browser updates.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.09, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
