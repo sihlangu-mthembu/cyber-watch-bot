@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Thu 10 Dec 2026</b>
+<b>Fortinet flaw enables unauthenticated code execution, actively exploited</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-142748</code> Microsoft .NET Framework · on KEV · EPSS 99% · ransomware
+   Critical .NET Framework code injection, EPSS 0.991, ransomware known
+2. <code>CVE-2026-145717</code> F5 BIG-IP APM · on KEV · EPSS 4%
+   F5 BIG‑IP APM eval injection, EPSS 0.044, active exploitation
+3. <code>CVE-2026-131530</code> Cisco Secure Email Gateway · on KEV · EPSS 2%
+   Cisco Secure Email Gateway code eval flaw, EPSS 0.024, exploited
+
+<b>🚨 New on CISA KEV (7 days): 14</b>
+• <code>CVE-2026-142748</code> Microsoft .NET Framework · added 09 Dec ⚠️ ransomware ⭐
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-145693</code> Microsoft Exchange Server · added 07 Dec ⭐
+• <code>CVE-2026-145717</code> F5 BIG-IP APM · added 09 Dec ⭐
+• <code>CVE-2026-144435</code> F5 AI Guardrails and Red Team · added 09 Dec ⭐
+  …and 9 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 20</b>
+• <code>CVE-2026-147791</code> OpenL Studio before 7.0.0 contains an expression language injection… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-147792</code> OpenL Studio from 5.26.0 before 7.0.0 contains a code injection… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-149132</code> OmniRoute before v3.8.52 contains an OS command injection… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• Fortinet flaw allows unauthenticated code execution and is being actively exploited (The Hacker News).
+• Palo Alto Networks warns of exploited PAN‑OS SAML flaw that can disrupt firewalls (The Hacker News).
+• Cisco Secure Email Gateway zero‑day is exploited in the wild, granting full root access (BleepingComputer).
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html">Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html">Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/">Cisco warns of new Secure Email Gateway zero-day exploited in attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html">Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• South Africa faced 33.8 million cyber attacks, with ransomware and malware surging (IOL).
+• Shoprite’s 2022 data breach resurfaces as regulators intervene (Innovation Village).
+• <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5">South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports</a> (IOL)
+• <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNFVmdlNfLU90TF9QdFpKbFNMb0RFQ2VmX0JKdW1lOVhmRExGdFBfeWhsLS1FbzZ3U2I0MUNaZUN3ZWtUZDJ1SU5uQW9GdTF0REdlVXF4dERVamhGQjZBcjF0NGJvYzRlMlY3a3ptRXFrLVZOVVE?oc=5">Shoprite’s 2022 Data Breach Comes Back to Haunt It as Regulator Steps In.</a> (Innovation Village)
+
+<i>For leadership:</i> Prioritise patching .NET Framework, F5 BIG‑IP APM, and Cisco Secure Email Gateway immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.10, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
