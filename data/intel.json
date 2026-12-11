@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-10T21:58:47+02:00",
- "kev_version": "2026.12.10",
- "kev_count": 1824,
+ "generated": "2026-12-11T23:12:32+02:00",
+ "kev_version": "2026.12.11",
+ "kev_count": 1826,
  "kev_recent": [
   {
    "cve": "CVE-2026-142748",
@@ -15,6 +15,28 @@
    "priority": 90
   },
   {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can ex",
+   "priority": 66
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated",
+   "priority": 63
+  },
+  {
    "cve": "CVE-2026-139934",
    "vendor": "Microsoft",
    "product": "Azure API Management (APIM)",
@@ -26,26 +48,26 @@
    "priority": 62
   },
   {
-   "cve": "CVE-2026-145693",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "added": "2026-12-07",
-   "due": "2026-12-10",
-   "ransomware": false,
-   "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can ex",
-   "priority": 61
-  },
-  {
-   "cve": "CVE-2026-145717",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "cve": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
    "ransomware": false,
-   "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated",
-   "priority": 61
+   "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can",
+   "priority": 62
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected app",
+   "priority": 62
   },
   {
    "cve": "CVE-2026-144435",
@@ -59,14 +81,14 @@
    "priority": 61
   },
   {
-   "cve": "CVE-2026-131530",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
    "ransomware": false,
-   "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can",
+   "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
    "priority": 61
   },
   {
@@ -78,17 +100,6 @@
    "due": "2026-12-23",
    "ransomware": false,
    "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad",
-   "priority": 60
-  },
-  {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
    "priority": 60
   },
   {
@@ -114,15 +125,15 @@
    "priority": 58
   },
   {
-   "cve": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "added": "2026-12-03",
-   "due": "2026-12-17",
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
    "ransomware": false,
-   "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-   "priority": 51
+   "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Suc",
+   "priority": 53
   },
   {
    "cve": "CVE-2026-80326",
@@ -136,6 +147,17 @@
    "priority": 51
   },
   {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-11",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "priority": 51
+  },
+  {
    "cve": "CVE-2026-52910",
    "vendor": "Linux",
    "product": "Kernel",
@@ -145,67 +167,31 @@
    "ransomware": false,
    "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corrupt",
    "priority": 50
-  },
-  {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Suc",
-   "priority": 50
   }
  ],
  "critical": [
   {
-   "cve": "CVE-2026-147791",
-   "published": "2026-12-09",
+   "cve": "CVE-2026-28333",
+   "published": "2026-12-10",
    "status": "Received",
-   "desc": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and e",
+   "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
    "cvss": {
-    "score": 9.3,
+    "score": 9.9,
     "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-917"
+    "CWE-749"
    ],
    "refs": [
-    "https://codeant.ai/security-research/cve-2026-147791-openl-studio-el-injection-rce",
-    "https://github.com/openl-tablets/openl-tablets/commit/7ab8ab25706460189f1d740c62c0e1e8a0a8e344",
-    "https://github.com/openl-tablets/openl-tablets/releases/tag/7.0.0"
+    "https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/whd_2026-4_release_notes.htm",
+    "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28333"
    ],
    "in_kev": false,
-   "priority": 15
-  },
-  {
-   "cve": "CVE-2026-147792",
-   "published": "2026-12-09",
-   "status": "Received",
-   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the OpenL XlsBinder over each uploaded workbook, which evaluates Constants table cell values as Java exp",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-94"
-   ],
-   "refs": [
-    "https://codeant.ai/security-research/cve-2026-147792-openl-studio-excel-compare-rce",
-    "https://github.com/openl-tablets/openl-tablets/commit/f91329bd25dd6e20768716e79b16060f449d8f6d",
-    "https://github.com/openl-tablets/openl-tablets/releases/tag/7.0.0"
-   ],
-   "in_kev": false,
-   "priority": 15
+   "priority": 16
   },
   {
    "cve": "CVE-2026-149132",
@@ -232,10 +218,10 @@
    "priority": 15
   },
   {
-   "cve": "CVE-2026-129842",
+   "cve": "CVE-2026-80468",
    "published": "2026-12-10",
    "status": "Deferred",
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tan\u0131t\u0131m ve E\u011fitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01.",
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yaz\u0131l\u0131m e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
    "cvss": {
     "score": 9.8,
     "severity": "CRITICAL",
@@ -248,29 +234,57 @@
     "CWE-89"
    ],
    "refs": [
-    "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1729"
+    "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1735"
    ],
    "in_kev": false,
    "priority": 15
   },
   {
-   "cve": "CVE-2026-94303",
+   "cve": "CVE-2026-149307",
    "published": "2026-12-10",
-   "status": "Received",
-   "desc": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to install and execute attacker-controlled firmware. The reported FTP and HTTP upload paths accept factory-default administrati",
+   "status": "Deferred",
+   "desc": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could ",
    "cvss": {
-    "score": 9.8,
+    "score": 9.3,
     "severity": "CRITICAL",
-    "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-347"
+    "CWE-77",
+    "CWE-78"
    ],
    "refs": [
-    "https://www.certvde.com/en/advisories/VDE-2026-106/"
+    "https://github.com/Walnut1337/DIR868L_AG0_RCE/tree/main/poc",
+    "https://vuldb.com/cve/CVE-2026-149307",
+    "https://vuldb.com/submit/1111858"
+   ],
+   "in_kev": false,
+   "priority": 15
+  },
+  {
+   "cve": "CVE-2026-149309",
+   "published": "2026-12-10",
+   "status": "Deferred",
+   "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.",
+   "cvss": {
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "refs": [
+    "https://github.com/Walnut1337/DIR868L_MACF_RCE/tree/main/poc",
+    "https://vuldb.com/cve/CVE-2026-149309",
+    "https://vuldb.com/submit/1112032"
    ],
    "in_kev": false,
    "priority": 15
@@ -299,146 +313,27 @@
    "priority": 15
   },
   {
-   "cve": "CVE-2026-28333",
-   "published": "2026-12-10",
-   "status": "Received",
-   "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+   "cve": "CVE-2026-144346",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the p",
    "cvss": {
-    "score": 9.9,
+    "score": 9.8,
     "severity": "CRITICAL",
     "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-749"
+    "CWE-502"
    ],
    "refs": [
-    "https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/whd_2026-4_release_notes.htm",
-    "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28333"
+    "https://crocoblock.com/changelog/",
+    "https://www.wordfence.com/threat-intel/vulnerabilities/id/4380dda2-95c2-46df-b2cb-7d8ea93873f2?source=cve"
    ],
    "in_kev": false,
    "priority": 15
-  },
-  {
-   "cve": "CVE-2026-147356",
-   "published": "2026-12-08",
-   "status": "Deferred",
-   "desc": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based buffer overflow. The attack can be initiated remotely.",
-   "cvss": {
-    "score": 9.4,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-119",
-    "CWE-121"
-   ],
-   "refs": [
-    "https://vuldb.com/cve/CVE-2026-147356",
-    "https://vuldb.com/submit/1096789",
-    "https://vuldb.com/submit/1096793"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-132874",
-   "published": "2026-12-08",
-   "status": "Awaiting Analysis",
-   "desc": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue does not require user interaction. Scope is changed.",
-   "cvss": {
-    "score": 9.6,
-    "severity": "CRITICAL",
-    "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-918"
-   ],
-   "refs": [
-    "https://www.adobe.com/trust/security/products/aem-forms/apsb26-106.html"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-148486",
-   "published": "2026-12-09",
-   "status": "Received",
-   "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-1188"
-   ],
-   "refs": [
-    "https://www.twcert.org.tw/en/cp-139-11544-a7959-2.html",
-    "https://www.twcert.org.tw/tw/cp-132-11543-34842-1.html"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-131840",
-   "published": "2026-12-10",
-   "status": "Deferred",
-   "desc": "The ProfilePress \u2013 Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.18.1. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to permanent",
-   "cvss": {
-    "score": 9.1,
-    "severity": "CRITICAL",
-    "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-862"
-   ],
-   "refs": [
-    "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L220",
-    "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L442",
-    "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/ShortcodeParser/EditProfileTag.php#L12"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-149307",
-   "published": "2026-12-10",
-   "status": "Deferred",
-   "desc": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could ",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://github.com/Walnut1337/DIR868L_AG0_RCE/tree/main/poc",
-    "https://vuldb.com/cve/CVE-2026-149307",
-    "https://vuldb.com/submit/1111858"
-   ],
-   "in_kev": false,
-   "priority": 14
   },
   {
    "cve": "CVE-2026-149437",
@@ -465,112 +360,199 @@
    "priority": 14
   },
   {
-   "cve": "CVE-2026-149438",
+   "cve": "CVE-2026-139933",
    "published": "2026-12-10",
-   "status": "Deferred",
-   "desc": "SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privileges when the victim opens the document.",
-   "cvss": {
-    "score": 9.4,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-79"
-   ],
-   "refs": [
-    "https://github.com/siyuan-note/siyuan/commit/b136273db01bfd27493a9db5b15adb0856a527f9",
-    "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-wr57-qh52-42m4",
-    "https://www.vulncheck.com/advisories/siyuan-before-3.9.0-stored-xss-via-database-view-id-in-tab-header"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-149466",
-   "published": "2026-12-10",
-   "status": "Deferred",
-   "desc": "Grav from 2.0.0 before 2.2.35 contains an authorization bypass vulnerability that allows page editors to overwrite or strip permissions from pages through front-end Flex pages forms. Attackers can resubmit stale form flash storage keys to overwrite protected pages, or post an empty template to rename default.md and remove inherited permission rules.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-863"
-   ],
-   "refs": [
-    "https://github.com/getgrav/grav/security/advisories/GHSA-q3hm-3pg3-x54r",
-    "https://www.vulncheck.com/advisories/grav-2.0.0-before-2.2.35-page-permission-bypass-via-flex-pages-forms"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-149308",
-   "published": "2026-12-10",
-   "status": "Deferred",
-   "desc": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://github.com/Walnut1337/DIR868L_SSDPST_RCE/tree/main/poc",
-    "https://vuldb.com/cve/CVE-2026-149308",
-    "https://vuldb.com/submit/1111958"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-149309",
-   "published": "2026-12-10",
-   "status": "Deferred",
-   "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.",
-   "cvss": {
-    "score": 9.3,
-    "severity": "CRITICAL",
-    "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-   },
-   "vendor": "",
-   "product": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "refs": [
-    "https://github.com/Walnut1337/DIR868L_MACF_RCE/tree/main/poc",
-    "https://vuldb.com/cve/CVE-2026-149309",
-    "https://vuldb.com/submit/1112032"
-   ],
-   "in_kev": false,
-   "priority": 14
-  },
-  {
-   "cve": "CVE-2026-28334",
-   "published": "2026-12-10",
-   "status": "Received",
-   "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication with admin privileges is required.",
+   "status": "Awaiting Analysis",
+   "desc": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
    "cvss": {
     "score": 9.1,
     "severity": "CRITICAL",
     "version": "3.1",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-347"
+   ],
+   "refs": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-149991",
+   "published": "2026-12-11",
+   "status": "Awaiting Analysis",
+   "desc": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped IPv6 addresses that fail string comparison against IPv4 block entries, letting SecurityMiddleware forward requests to dow",
+   "cvss": {
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-697"
+   ],
+   "refs": [
+    "https://github.com/ThreeMammals/Ocelot/blob/25.0.3/src/Configuration/Creator/SecurityOptionsCreator.cs#L8-L16",
+    "https://github.com/ThreeMammals/Ocelot/blob/25.0.3/src/Security/IPSecurityPolicy.cs#L9-L28",
+    "https://github.com/ThreeMammals/Ocelot/security/advisories/GHSA-q34q-29jm-3r62"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-121840",
+   "published": "2026-12-11",
+   "status": "Awaiting Analysis",
+   "desc": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favor of public access rules. An unauthenticated attacker could exploit this to bypass security protections and access restr",
+   "cvss": {
+    "score": 9.1,
+    "severity": "CRITICAL",
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-862"
+   ],
+   "refs": [
+    "https://access.redhat.com/security/cve/CVE-2026-121840",
+    "https://bugzilla.redhat.com/show_bug.cgi?id=2566746"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150314",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys or image Env to point at a setuid id-mapping helper they own, or export a bash shell function, to ga",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-426"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-hw96-p258-g4jg",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-privilege-escalation-via-environment-variables-in-container-start-helper"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150315",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus from 6.0.0 before 6.0.8 contains a configuration injection vulnerability that allows restricted clients to inject liblxc directives by placing line breaks in instance configuration keys or values. Attackers can embed line feeds or carriage returns in linux.sysctl.*, environment.*, or limits.kernel.* entries to add hooks that run as unconfined root on the host at container start.",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-74"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-58vc-fxv9-grp7",
+    "https://www.vulncheck.com/advisories/incus-6.0.0-before-6.0.8-liblxc-configuration-injection-via-line-breaks"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150319",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to mount attacker-built filesystems over any host path by importing a filesystem stream declared as block content. Attackers can set a chosen mount point that ZFS mounts as root persistently, overlaying SSH keys, sudo or cron files, or placing setuid-root binaries to gain root on the host.",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-15"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-992p-fqxp-43w6",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-host-path-mount-via-optimized-zfs-import"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150320",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, then use file pull or push to access host disks and take over the host.",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-250"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-host-device-access-via-file-transfer-api"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150336",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains a file API and SFTP helper that enters an instance's root filesystem before the C library finishes initializing, so locale and name service modules are loaded from instance-controlled files by a root process on the host. A project-restricted client can push a crafted shared object into a container or custom volume and list a directory to run code as root on the host; wi",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-426"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-28m6-7v43-rr8m",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-container-escape-via-file-api-helper-and-syscall-interception"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150338",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a container from a crafted image, even in restricted projects, or race profile renames to store raw.lxc and run commands as root on the host.",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
@@ -578,190 +560,353 @@
     "CWE-94"
    ],
    "refs": [
-    "https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/whd_2026-4_release_notes.htm",
-    "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28334"
+    "https://github.com/lxc/incus/security/advisories/GHSA-mmh3-jfjc-6vc2",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-container-configuration-injection-and-project-restriction-bypass"
    ],
    "in_kev": false,
    "priority": 14
   },
   {
-   "cve": "CVE-2026-147360",
-   "published": "2026-12-08",
+   "cve": "CVE-2026-150339",
+   "published": "2026-12-11",
    "status": "Deferred",
-   "desc": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+   "desc": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the host because disk, unix and TPM device paths may contain '..', root-run QEMU tools follow guessed disk formats and QCOW2 backing files, and raw.idmap can bypass ID restrictions. Attackers, including local incus-user users, can mount host directories, read host files or Ceph RBD images, and gain host root.",
    "cvss": {
-    "score": 8.6,
-    "severity": "HIGH",
+    "score": 9.4,
+    "severity": "CRITICAL",
     "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-119",
-    "CWE-121"
+    "CWE-22"
    ],
    "refs": [
-    "https://vuldb.com/cve/CVE-2026-147360",
-    "https://vuldb.com/submit/1096799",
-    "https://vuldb.com/vuln/452106"
+    "https://github.com/lxc/incus/security/advisories/GHSA-4375-qwr5-8vjj",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-restricted-project-escape-via-disk-devices-and-vm-disks"
    ],
    "in_kev": false,
-   "priority": 13
+   "priority": 14
   },
   {
-   "cve": "CVE-2026-148954",
-   "published": "2026-12-10",
+   "cve": "CVE-2026-150340",
+   "published": "2026-12-11",
    "status": "Deferred",
-   "desc": "A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be launched remotely. The exploit is publicly available and might be used.",
+   "desc": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes and migration. Attackers can swap directories for symlinks during volume walks, abuse unvalidated image fingerprints or snapshot names, or race unpacks to fully compromise the host and i",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-22"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-42x8-664j-84w8",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-host-file-read-and-write-via-storage-volumes"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150342",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity headers to obtain root-equivalent control of every project and instance.",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-9m5m-cr24-m367",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-privilege-escalation-via-tls-certificate-trust-handling"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150346",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or migration source volume configuration to read host files on block-backed pools.",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-88"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-cm79-v2v8-5grh",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-restricted-project-bypass-via-root-volume-block-create-options"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150350",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes. Attackers in projects with features.storage.volumes disabled can bypass project restrictions, including block.create_options passed to the filesystem formatter running as root on block storag",
+   "cvss": {
+    "score": 9.4,
+    "severity": "CRITICAL",
+    "version": "4.0",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+   },
+   "vendor": "",
+   "product": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "refs": [
+    "https://github.com/lxc/incus/security/advisories/GHSA-hm9p-jjr8-3jp8",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-authorization-bypass-via-instance-backup-import-custom-volumes"
+   ],
+   "in_kev": false,
+   "priority": 14
+  },
+  {
+   "cve": "CVE-2026-150330",
+   "published": "2026-12-11",
+   "status": "Deferred",
+   "desc": "Incus before 7.7.0 contains improper restriction checks on NICs, networks, zones and ACLs that allow restricted project clients and instance root users to manipulate host interfaces and other projects' networks. Attackers can set a crafted NIC host_name to inject host nftables rules or delete host interfaces, attach host interfaces to OVN networks, inject DNS zone records, and hijack other tenants",
    "cvss": {
     "score": 8.5,
     "severity": "HIGH",
     "version": "4.0",
-    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
    },
    "vendor": "",
    "product": "",
    "cwe": [
-    "CWE-345"
+    "CWE-863"
    ],
    "refs": [
-    "https://github.com/longqx223/firmware-update-advisories/blob/main/D-Link-DIR-816-A1/2026-11-17-D-Link-DIR-816-A1-unsigned-firmware-update-advisory-EN.pdf",
-    "https://vuldb.com/cve/CVE-2026-148954",
-    "https://vuldb.com/submit/1102184"
+    "https://github.com/lxc/incus/security/advisories/GHSA-fg2p-r659-c4q8",
+    "https://www.vulncheck.com/advisories/incus-before-7.7.0-restricted-project-network-isolation-bypass-via-nic-host-name"
    ],
    "in_kev": false,
    "priority": 13
   }
  ],
  "epss": {
-  "CVE-2026-94303": {
-   "epss": 0.00412,
-   "percentile": 0.37466,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-87887": {
-   "epss": 0.04833,
-   "percentile": 0.92333,
-   "date": "2026-12-10"
+  "CVE-2026-80468": {
+   "epss": 0.00726,
+   "percentile": 0.55874,
+   "date": "2026-12-11"
   },
   "CVE-2026-80326": {
    "epss": 0.02527,
-   "percentile": 0.85587,
-   "date": "2026-12-10"
+   "percentile": 0.8567,
+   "date": "2026-12-11"
   },
   "CVE-2026-80325": {
    "epss": 0.32436,
-   "percentile": 0.98394,
-   "date": "2026-12-10"
+   "percentile": 0.98427,
+   "date": "2026-12-11"
   },
   "CVE-2026-52910": {
-   "epss": 0.00407,
-   "percentile": 0.37046,
-   "date": "2026-12-10"
+   "epss": 0.0036,
+   "percentile": 0.31764,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-28333": {
+   "epss": 0.02303,
+   "percentile": 0.84169,
+   "date": "2026-12-11"
   },
   "CVE-2026-23871": {
-   "epss": 0.01474,
-   "percentile": 0.74997,
-   "date": "2026-12-10"
+   "epss": 0.01586,
+   "percentile": 0.76825,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-149991": {
+   "epss": 0.01074,
+   "percentile": 0.66503,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-149437": {
+   "epss": 0.00437,
+   "percentile": 0.39729,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-149309": {
+   "epss": 0.02566,
+   "percentile": 0.85908,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-149307": {
+   "epss": 0.03322,
+   "percentile": 0.89206,
+   "date": "2026-12-11"
   },
   "CVE-2026-149132": {
    "epss": 0.02525,
-   "percentile": 0.85569,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-148954": {
-   "epss": 0.00456,
-   "percentile": 0.41309,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-148486": {
-   "epss": 0.00689,
-   "percentile": 0.54393,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-147792": {
-   "epss": 0.02201,
-   "percentile": 0.83333,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-147791": {
-   "epss": 0.02034,
-   "percentile": 0.81954,
-   "date": "2026-12-10"
+   "percentile": 0.85651,
+   "date": "2026-12-11"
   },
   "CVE-2026-147577": {
-   "epss": 0.00991,
-   "percentile": 0.64033,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-147360": {
-   "epss": 0.00836,
-   "percentile": 0.59314,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-147356": {
-   "epss": 0.00836,
-   "percentile": 0.59313,
-   "date": "2026-12-10"
+   "epss": 0.04002,
+   "percentile": 0.91046,
+   "date": "2026-12-11"
   },
   "CVE-2026-145717": {
-   "epss": 0.04357,
-   "percentile": 0.91608,
-   "date": "2026-12-10"
+   "epss": 0.1246,
+   "percentile": 0.96446,
+   "date": "2026-12-11"
   },
   "CVE-2026-145693": {
-   "epss": 0.03058,
-   "percentile": 0.88163,
-   "date": "2026-12-10"
+   "epss": 0.23785,
+   "percentile": 0.97943,
+   "date": "2026-12-11"
   },
   "CVE-2026-144435": {
    "epss": 0.0249,
-   "percentile": 0.85346,
-   "date": "2026-12-10"
+   "percentile": 0.85427,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-144346": {
+   "epss": 0.01449,
+   "percentile": 0.74647,
+   "date": "2026-12-11"
   },
   "CVE-2026-142748": {
-   "epss": 0.99064,
-   "percentile": 0.99933,
-   "date": "2026-12-10"
+   "epss": 0.9999,
+   "percentile": 0.99987,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-140097": {
+   "epss": 0.0233,
+   "percentile": 0.84358,
+   "date": "2026-12-11"
   },
   "CVE-2026-139934": {
    "epss": 0.09728,
-   "percentile": 0.95702,
-   "date": "2026-12-10"
+   "percentile": 0.95765,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-139933": {
+   "epss": 0.00877,
+   "percentile": 0.6069,
+   "date": "2026-12-11"
   },
   "CVE-2026-136858": {
-   "epss": 0.01662,
-   "percentile": 0.77767,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-132874": {
-   "epss": 0.01025,
-   "percentile": 0.65047,
-   "date": "2026-12-10"
-  },
-  "CVE-2026-131840": {
-   "epss": 0.00662,
-   "percentile": 0.53265,
-   "date": "2026-12-10"
+   "epss": 0.10789,
+   "percentile": 0.96078,
+   "date": "2026-12-11"
   },
   "CVE-2026-131530": {
-   "epss": 0.02379,
-   "percentile": 0.84616,
-   "date": "2026-12-10"
+   "epss": 0.09974,
+   "percentile": 0.95845,
+   "date": "2026-12-11"
   },
-  "CVE-2026-129842": {
-   "epss": 0.00404,
-   "percentile": 0.36702,
-   "date": "2026-12-10"
+  "CVE-2026-127238": {
+   "epss": 0.01377,
+   "percentile": 0.73407,
+   "date": "2026-12-11"
+  },
+  "CVE-2026-105519": {
+   "epss": 0.09476,
+   "percentile": 0.95683,
+   "date": "2026-12-11"
   },
   "CVE-2026-0342": {
-   "epss": 0.00426,
-   "percentile": 0.38758,
-   "date": "2026-12-10"
+   "epss": 0.01611,
+   "percentile": 0.77164,
+   "date": "2026-12-11"
   }
  },
  "news": [
+  {
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "published": "2026-12-11T14:49:37+05:30",
+   "tags": [
+    "Exploited",
+    "Advisory",
+    "Nation-state"
+   ],
+   "vendors": [
+    "Microsoft",
+    "Google"
+   ],
+   "cves": []
+  },
+  {
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "published": "2026-12-10T18:15:51-05:00",
+   "tags": [
+    "Ransomware",
+    "Breach"
+   ],
+   "vendors": [
+    "Fortinet"
+   ],
+   "cves": []
+  },
+  {
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "published": "2026-12-11T04:34:17-05:00",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [
+    "F5"
+   ],
+   "cves": []
+  },
+  {
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "published": "2026-12-11T10:33:54+05:30",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": [
+    "CVE-2026-105519"
+   ]
+  },
+  {
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "published": "2026-12-10T15:18:19-05:00",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": []
+  },
   {
    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
    "source": "The Hacker News",
@@ -795,94 +940,46 @@
    ]
   },
   {
-   "title": "South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5",
-   "published": "2026-12-10T11:55:27+00:00",
-   "tags": [
-    "Ransomware",
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "published": "2026-12-10T04:44:22-05:00",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-10T12:00:00+00:00",
    "tags": [
     "Exploited",
     "Advisory"
    ],
    "vendors": [
-    "Cisco"
-   ],
-   "cves": []
-  },
-  {
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "published": "2026-12-10T12:11:22+05:30",
-   "tags": [
-    "Exploited",
-    "Advisory"
-   ],
-   "vendors": [
-    "Ivanti"
-   ],
-   "cves": []
-  },
-  {
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "published": "2026-12-10T11:55:53+05:30",
-   "tags": [
-    "Exploited",
-    "Advisory"
-   ],
-   "vendors": [
-    "F5"
+    "Microsoft"
    ],
    "cves": [
-    "CVE-2026-144435"
+    "CVE-2026-0342",
+    "CVE-2026-105519",
+    "CVE-2026-136858",
+    "CVE-2026-147577"
    ]
   },
   {
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "published": "2026-12-10T11:50:08+05:30",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "published": "2026-12-10T12:00:00+00:00",
    "tags": [
     "Exploited",
     "Advisory"
    ],
    "vendors": [
-    "Cisco"
+    "Microsoft"
    ],
    "cves": [
-    "CVE-2026-131530"
+    "CVE-2026-105519",
+    "CVE-2026-142748"
    ]
   },
   {
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "published": "2026-12-10T14:39:59-05:00",
-   "tags": [
-    "Ransomware",
-    "Breach"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Shoprite\u2019s 2022 Data Breach Comes Back to Haunt It as Regulator Steps In.",
-   "source": "Innovation Village",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNFVmdlNfLU90TF9QdFpKbFNMb0RFQ2VmX0JKdW1lOVhmRExGdFBfeWhsLS1FbzZ3U2I0MUNaZUN3ZWtUZDJ1SU5uQW9GdTF0REdlVXF4dERVamhGQjZBcjF0NGJvYzRlMlY3a3ptRXFrLVZOVVE?oc=5",
-   "published": "2026-12-09T12:11:08+00:00",
+   "title": "IT professionals body in South Africa hit by data breach with ID numbers and email addresses exposed",
+   "source": "MyBroadband",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS0RWNTUydnM2ZU15cXFIRVA0Qm5DeGdGMGM5YTJNVXF2Z3lpbE1hMGt3bVpocThvT1kzVW1CR1Nid19PUHdEMmZQLTVaOUpqSUx6Z2NPZ01DX2ZYc3dQZnY5czVkT1Q4eUh2TjRxcjRmYlBlbGhMbVBsRmlZekZQNW1mOVZXdlB3NlJSaXlXNVNkQW5mMUVKZnNISmE4U2otb01aUzlzVFhmZ1dzbkRpTlRoNmtKSWgxeTZ4c3lQZ3J6N3lsUEZqcHV1cEVTMFRYamxnTnc0LVNXSDZyM0NyOVVsdnJiNE0?oc=5",
+   "published": "2026-12-11T16:43:04+00:00",
    "tags": [
     "Breach",
     "South Africa"
@@ -891,17 +988,114 @@
    "cves": []
   },
   {
-   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-   "published": "2026-12-10T14:28:05+00:00",
+   "title": "Passport data breach: Nigeria turns to AI after immigration systems hack",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQ1FfemRTNWFQME9KTEwwVGh5ZkZSLXZ1R3VLSXFhSHBTb1FZcGhIUHdiMmxvUVBXb2w0LXBRTDN4ajJHQzZFdWNaZFdjQ19NQ1dvUHU5UDJmSDg?oc=5",
+   "published": "2026-12-11T11:28:33+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Passport data breach: Nigerian flaw may have exposed Harry and Meghan, Bill Gates",
+   "source": "News24",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnltNzdiQ3lzaFdaYlJzZF9jMTNyZjhxSFQ3XzZLNEtXWU1FU2JiSzJyc19oMkE2OHRybWRLTWVXQ2lMQ0E5dG5va0QzbzVEUnZNQXFBeHhaUGpvU3FST0pFY21UVm5EUEtDTUdLUWZGN3liTHlkXzVaZHlNZXpLamhJN1hLVkVJY3RWa25pYXhBaWUxdmVBbGRDRWpheU9CSnpEYTJVd1pBeG5veHVsb1Q0Q1RHZFZ2RzJOcVV2LXQxUWtL?oc=5",
+   "published": "2026-12-11T11:10:46+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Nigeria Immigration Data Breach Exposes Passports of Harry, Meghan and Global Leaders",
+   "source": "ttybrandafrica",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1FFY1NhUXJDS200RnhSMnBqM1ZCQzh5ZFVXakJBM3otQkRManRwMGZFbWJHa2hJR2pwbElPSEl5MmtYNU9VTElwX09EbU1FeVN4ZTVQZGhDc09kMlIxeEdfZkN4RnFQaTFrY0t2RHRLb1JzSVZ4bjNMMVg4VU5iTnhpcFQzVXFfdWc?oc=5",
+   "published": "2026-12-11T08:39:15+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Bill Gates, Prince Harry and Other Global Figures Caught in Nigeria Passport Data Exposure",
+   "source": "ttybrandafrica",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWN2taWDFQdnBFcXJUb0tKT0o4d2JEeVRqU1FGMzVlQXRyRDl0dHV5UFNPMS1VdTc0SmRDYWd2TkEzdlVXYmNFdXFsS3J2OWlNdFRNeW12UnlxYmdOLXo3c3ZyMnBDcVA0Wl9SSTVUZ1VjQUJCd0Z4MkJwYmU?oc=5",
+   "published": "2026-12-11T08:18:35+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "World Leaders, Billionaires and Royals Caught in Major Immigration Data Breach Involving Nigeria and Ghana",
+   "source": "ttybrandafrica",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONUJvaTdaSG05ZmdJUkxTcDlEQ1Vkd0pocE5PcHRyLW1TZWtDb1N4bGF1Xy1lUGdmdG9qTTBDd1p2UWxYNmVwLUFHV1FHTHQwejRBdWpLM3JpNi1xVkNxUjlBVzhCSkVJQndOa0R3TDFVdzRSOFpGN1NHWWdwYzVwdGZvNFdJZw?oc=5",
+   "published": "2026-12-11T07:49:32+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Singapore\u2019s Changi Airport probes data breach of passport details for 1.7 million passengers",
+   "source": "News24",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUEFTUFNLQnpJalZzemRjeVRoMFlLUWFibGxyMXBCWFZFUEdTc29IN0RqSldkMGpMVlFUcV9rYmIzOVJaZHgyQWhOYUVYZlVaRy1tQUZwNUtpUEFUUUwyWS1EZGI5V2VZYmtkcHRWRWt5RzBXbmIwSl9JaG1DZUx2YlVhTHhJMThzNERiNVdOaFlqTTVCdGZGd1BrWlRwZ1Jfam51aHVxTXhUYkRFV0E5dFBiQl9zd3ZHSFdiWmE2TmxwYTV3M1hvMA?oc=5",
+   "published": "2026-12-10T15:43:18+00:00",
+   "tags": [
+    "Breach",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "Britain says Iran highly likely behind cyberattack on UK company",
+   "source": "TimesLIVE",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR29hM3ZneThqdnVCNUprOHpFYVljZUo2NHZVOVVGdEFhekRxTDlUWnB2cWxhYXkwYjZ0Qy1LRm5IWENmQkVnc1hRT3FSSEhSWGZfaHpUajYzNDZXOC1uZ1lHdmdKOFFVZkRIcXZrSTBsR28wT3ROYzQ1ZndRODBRSW9NcmIyZWlhZTBHdGFiM1ZTMG1ZS0VIU3REVW96OVlTdmxzNjItblU4X2dGSkNKbk5WVHQ1M1IyR2c?oc=5",
+   "published": "2026-12-10T09:45:00+00:00",
+   "tags": [
+    "Nation-state",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "published": "2026-12-11T17:30:03+05:30",
+   "tags": [
+    "Breach"
+   ],
+   "vendors": [
+    "Microsoft"
+   ],
+   "cves": []
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-11T12:00:00+00:00",
    "tags": [
     "Exploited",
     "Advisory"
    ],
    "vendors": [],
    "cves": [
-    "CVE-2026-52910"
+    "CVE-2026-140097"
    ]
   },
   {
@@ -919,6 +1113,18 @@
    ]
   },
   {
+   "title": "Transnet cyberattack disrupts South Africa's five container terminals",
+   "source": "Logistics Update Africa",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkJmVU8wOUgwN2diYzc0SzZHOHBGNmp5Mm40cm9jbXAta1NVWkI3RHJWcUNFdFFFZERVeDN4ejJRaGlRYmRHWFk4cTBnV2ljeWREOGMtS2F1bW93cGtRWWRlbHNueEViUVRQdUpGQUR6MVZXby1ibTE2RG1PY0hsQmhTTFdzUmtJZDhSNkpnTExsajZOaWoyMk9MZTFIc3pfeVdKSDVjSU5yd0NCNzVRV0pPdVJiOXE5YktlOHN5UDhiMGxBNnc?oc=5",
+   "published": "2026-12-10T13:05:48+00:00",
+   "tags": [
+    "Advisory",
+    "South Africa"
+   ],
+   "vendors": [],
+   "cves": []
+  },
+  {
    "title": "Systerel S2OPC",
    "source": "CISA",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
@@ -933,9 +1139,9 @@
    ]
   },
   {
-   "title": "Sungrow Logger1000A",
+   "title": "Sunhillo Sureline",
    "source": "CISA",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
    "published": "2026-12-10T12:00:00+00:00",
    "tags": [
     "Exploited",
@@ -943,10 +1149,28 @@
    ],
    "vendors": [],
    "cves": [
-    "CVE-2026-125935",
-    "CVE-2026-125936",
-    "CVE-2026-125937",
-    "CVE-2026-125938"
+    "CVE-2021-36380",
+    "CVE-2026-105819",
+    "CVE-2026-112350",
+    "CVE-2026-112351",
+    "CVE-2026-112352",
+    "CVE-2026-119676",
+    "CVE-2026-91031"
+   ]
+  },
+  {
+   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "published": "2026-12-10T12:00:00+00:00",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": [
+    "CVE-2026-129747",
+    "CVE-2026-134908"
    ]
   },
   {
@@ -964,6 +1188,23 @@
     "CVE-2026-126928",
     "CVE-2026-126929",
     "CVE-2026-126930"
+   ]
+  },
+  {
+   "title": "Sungrow Logger1000A",
+   "source": "CISA",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+   "published": "2026-12-10T12:00:00+00:00",
+   "tags": [
+    "Exploited",
+    "Advisory"
+   ],
+   "vendors": [],
+   "cves": [
+    "CVE-2026-125935",
+    "CVE-2026-125936",
+    "CVE-2026-125937",
+    "CVE-2026-125938"
    ]
   },
   {
@@ -998,231 +1239,58 @@
    ]
   },
   {
-   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "source": "CISA",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "published": "2026-12-10T12:00:00+00:00",
-   "tags": [
-    "Exploited",
-    "Advisory"
-   ],
-   "vendors": [],
-   "cves": [
-    "CVE-2026-129747",
-    "CVE-2026-134908"
-   ]
-  },
-  {
-   "title": "Sunhillo Sureline",
-   "source": "CISA",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "published": "2026-12-10T12:00:00+00:00",
-   "tags": [
-    "Exploited",
-    "Advisory"
-   ],
-   "vendors": [],
-   "cves": [
-    "CVE-2021-36380",
-    "CVE-2026-105819",
-    "CVE-2026-112350",
-    "CVE-2026-112351",
-    "CVE-2026-112352",
-    "CVE-2026-119676",
-    "CVE-2026-91031"
-   ]
-  },
-  {
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "published": "2026-12-09T22:58:54+05:30",
-   "tags": [
-    "Nation-state"
-   ],
-   "vendors": [
-    "Check Point"
-   ],
-   "cves": []
-  },
-  {
-   "title": "Transnet restores port operations to 70% capacity after cyberattack",
-   "source": "Logistics Update Africa",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN25kWldGbE4tRWY2cnpYVXBWRUVzVk94V3ByckxaY2NYelU5QkduZnVYUk1GQTI0SUlROXRkQ1ZXcE0yc1kwNFpZb1h0aWpYU0NZS0w3SWpIa1dSVnlNQ0FPVy1yMDdwbnRfX3Mzdy1xTXFfTGNfVFpXUlpUSzVYTDRfT1V0ZGVNLWJCLVAzY1MwS0RPQW9nekhOZ2pnejI2bVJkUHNuNEJKVlF0T0RnX2xWdGtHRU0?oc=5",
-   "published": "2026-12-09T12:10:22+00:00",
-   "tags": [
-    "Advisory",
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "source": "CISA",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "published": "2026-12-09T12:00:00+00:00",
-   "tags": [
-    "Exploited",
-    "Advisory"
-   ],
-   "vendors": [],
-   "cves": [
-    "CVE-2026-131530",
-    "CVE-2026-142748",
-    "CVE-2026-144435",
-    "CVE-2026-145717",
-    "CVE-2026-23871",
-    "CVE-2026-52910"
-   ]
-  },
-  {
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "source": "The Hacker News",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "published": "2026-12-09T16:56:24+05:30",
-   "tags": [
-    "Exploited",
-    "Advisory"
-   ],
-   "vendors": [],
-   "cves": [
-    "CVE-2026-142748"
-   ]
-  },
-  {
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
    "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "published": "2026-12-10T12:14:11-05:00",
+   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "published": "2026-12-11T12:09:20-05:00",
    "tags": [
-    "Advisory"
-   ],
-   "vendors": [
-    "Fortinet"
-   ],
-   "cves": [
-    "CVE-2026-147577"
-   ]
-  },
-  {
-   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-   "published": "2026-12-10T15:31:31+00:00",
-   "tags": [
-    "Exploited"
+    "Ransomware"
    ],
    "vendors": [],
    "cves": []
   },
   {
-   "title": "Transport Minister Commends Transnet's Response to Port Cyberattack as Five Terminals Restored",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGkwdzJpbUdtRlp3VDdFZnpBLUppZEZzSHNmVU5KOVRYdlM4UGd4eXJvaE5mU1ZFRmFFUXpkTjNjOVBxVEVHbklvbk9WbTZZU1hpd0VOMUpvZ2VJemVZRjFtQVN0Q3JhbzVyVmVzRUVyUjFaV2swa2g4aThLLXpTMjRGZ3ZVd1otc081RVNDUEtJRWZvTUYyOEpMVFIyY0x2LVFRYw?oc=5",
-   "published": "2026-12-10T14:26:00+00:00",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "source": "The Hacker News",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-11T22:11:37+05:30",
    "tags": [
-    "South Africa"
+    "Breach",
+    "Advisory"
    ],
    "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-   "source": "CISA",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-   "published": "2026-12-10T12:00:00+00:00",
-   "tags": [
-    "Advisory"
-   ],
-   "vendors": [
-    "Microsoft"
-   ],
    "cves": [
-    "CVE-2026-142748"
+    "CVE-2026-140097"
    ]
-  },
-  {
-   "title": "South African insurance company allegedly hit by cyberattack",
-   "source": "MyBroadband",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0htT1h4QVc0dWl1bzhUMVk4dzVac3Y3dG1wTmhUOXhjQk5OM1NRZi1uRUl2d3NiZzNqd0FaVzdiT29hQ1VZTWlKRjRXaC1Mal9CSm1RMVFQTXJSS2FiTWFhdUUtVGJJcDc0X0NMTlhLN1BhZTdpSnRfV1RpMzdhby1TUFIyaS1aVjd6VFJFRENkT0hhNldjTWtaaExXS2d3QmNnVl8ybFA1MjRsekd2ajZn?oc=5",
-   "published": "2026-12-10T11:47:28+00:00",
-   "tags": [
-    "South Africa"
-   ],
-   "vendors": [],
-   "cves": []
-  },
-  {
-   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-   "published": "2026-12-10T11:32:54+00:00",
-   "tags": [
-    "Advisory"
-   ],
-   "vendors": [
-    "Fortinet"
-   ],
-   "cves": [
-    "CVE-2026-147577"
-   ]
-  },
-  {
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "source": "BleepingComputer",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "published": "2026-12-10T05:52:26-05:00",
-   "tags": [
-    "Advisory"
-   ],
-   "vendors": [
-    "Microsoft"
-   ],
-   "cves": []
-  },
-  {
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "source": "SecurityWeek",
-   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-   "published": "2026-12-10T10:47:11+00:00",
-   "tags": [
-    "Advisory"
-   ],
-   "vendors": [
-    "F5"
-   ],
-   "cves": []
   }
  ],
  "ai": {
-  "headline": "Fortinet flaw enables unauthenticated code execution, actively exploited",
+  "headline": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
   "patch_first": [
    {
     "cve": "CVE-2026-142748",
-    "why": "Critical .NET Framework code injection, EPSS 0.991, ransomware known"
+    "why": "Microsoft .NET Framework code injection actively exploited; ransomware linked, highest EPSS (1.0)."
    },
    {
-    "cve": "CVE-2026-145717",
-    "why": "F5 BIG\u2011IP APM eval injection, EPSS 0.044, active exploitation"
+    "cve": "CVE-2026-145693",
+    "why": "Microsoft Exchange Server XSS vulnerability added to KEV, active exploitation risk."
    },
    {
-    "cve": "CVE-2026-131530",
-    "why": "Cisco Secure Email Gateway code eval flaw, EPSS 0.024, exploited"
+    "cve": "CVE-2026-105519",
+    "why": "Windows path equivalence flaw in KEV, could enable bypass of security controls."
    }
   ],
   "threats": [
-   "Fortinet flaw allows unauthenticated code execution and is being actively exploited (The Hacker News).",
-   "Palo Alto Networks warns of exploited PAN\u2011OS SAML flaw that can disrupt firewalls (The Hacker News).",
-   "Cisco Secure Email Gateway zero\u2011day is exploited in the wild, granting full root access (BleepingComputer)."
+   "SharePoint 0\u2011Day exploited two months before patch, indicating nation\u2011state activity.",
+   "Critical Fortinet flaw enables unauthenticated code execution, actively exploited in the wild.",
+   "Palo Alto PAN\u2011OS SAML flaw exploited, can disrupt firewall authentication services."
   ],
   "sa_angle": [
-   "South Africa faced 33.8\u202fmillion cyber attacks, with ransomware and malware surging (IOL).",
-   "Shoprite\u2019s 2022 data breach resurfaces as regulators intervene (Innovation Village)."
+   "Data breach of South African IT professionals exposed ID numbers and email addresses."
   ],
-  "exec_note": "Prioritise patching .NET Framework, F5 BIG\u2011IP APM, and Cisco Secure Email Gateway immediately.",
+  "exec_note": "Prioritize patching the listed KEV vulnerabilities and review breach exposure controls immediately.",
   "fact_check_removed": 0
  },
  "errors": [],
- "digest_html": "\ud83d\udee1 <b>Cyber Watch \u00b7 Thu 10 Dec 2026</b>\n<b>Fortinet flaw enables unauthenticated code execution, actively exploited</b>\n\n<b>\ud83d\udd27 Patch first</b>\n1. <code>CVE-2026-142748</code> Microsoft .NET Framework \u00b7 on KEV \u00b7 EPSS 99% \u00b7 ransomware\n   Critical .NET Framework code injection, EPSS 0.991, ransomware known\n2. <code>CVE-2026-145717</code> F5 BIG-IP APM \u00b7 on KEV \u00b7 EPSS 4%\n   F5 BIG\u2011IP APM eval injection, EPSS 0.044, active exploitation\n3. <code>CVE-2026-131530</code> Cisco Secure Email Gateway \u00b7 on KEV \u00b7 EPSS 2%\n   Cisco Secure Email Gateway code eval flaw, EPSS 0.024, exploited\n\n<b>\ud83d\udea8 New on CISA KEV (7 days): 14</b>\n\u2022 <code>CVE-2026-142748</code> Microsoft .NET Framework \u00b7 added 09 Dec \u26a0\ufe0f ransomware \u2b50\n\u2022 <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) \u00b7 added 04 Dec \u2b50\n\u2022 <code>CVE-2026-145693</code> Microsoft Exchange Server \u00b7 added 07 Dec \u2b50\n\u2022 <code>CVE-2026-145717</code> F5 BIG-IP APM \u00b7 added 09 Dec \u2b50\n\u2022 <code>CVE-2026-144435</code> F5 AI Guardrails and Red Team \u00b7 added 09 Dec \u2b50\n  \u2026and 9 more (/kev)\n\n<b>\ud83c\udd95 New critical CVEs (48h): 20</b>\n\u2022 <code>CVE-2026-147791</code> OpenL Studio before 7.0.0 contains an expression language injection\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 2%\n\u2022 <code>CVE-2026-147792</code> OpenL Studio from 5.26.0 before 7.0.0 contains a code injection\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 2%\n\u2022 <code>CVE-2026-149132</code> OmniRoute before v3.8.52 contains an OS command injection\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 3%\n\n<b>\ud83d\udcf0 Threat picture</b>\n\u2022 Fortinet flaw allows unauthenticated code execution and is being actively exploited (The Hacker News).\n\u2022 Palo Alto Networks warns of exploited PAN\u2011OS SAML flaw that can disrupt firewalls (The Hacker News).\n\u2022 Cisco Secure Email Gateway zero\u2011day is exploited in the wild, granting full root access (BleepingComputer).\n\n<b>\ud83d\udd17 Read</b>\n\u2022 <a href=\"https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html\">Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</a> (The Hacker News)\n\u2022 <a href=\"https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html\">Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</a> (The Hacker News)\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/\">Cisco warns of new Secure Email Gateway zero-day exploited in attacks</a> (BleepingComputer)\n\u2022 <a href=\"https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html\">Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</a> (The Hacker News)\n\n<b>\ud83c\uddff\ud83c\udde6 South Africa</b>\n\u2022 South Africa faced 33.8\u202fmillion cyber attacks, with ransomware and malware surging (IOL).\n\u2022 Shoprite\u2019s 2022 data breach resurfaces as regulators intervene (Innovation Village).\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5\">South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports</a> (IOL)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNFVmdlNfLU90TF9QdFpKbFNMb0RFQ2VmX0JKdW1lOVhmRExGdFBfeWhsLS1FbzZ3U2I0MUNaZUN3ZWtUZDJ1SU5uQW9GdTF0REdlVXF4dERVamhGQjZBcjF0NGJvYzRlMlY3a3ptRXFrLVZOVVE?oc=5\">Shoprite\u2019s 2022 Data Breach Comes Back to Haunt It as Regulator Steps In.</a> (Innovation Village)\n\n<i>For leadership:</i> Prioritise patching .NET Framework, F5 BIG\u2011IP APM, and Cisco Secure Email Gateway immediately.\n\n<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.10, NVD, FIRST EPSS, security news. \u2b50 = on your vendor watchlist.</i>\nAsk me: /cve CVE-ID \u00b7 /vendor fortinet \u00b7 /kev \u00b7 /news, or any question."
+ "digest_html": "\ud83d\udee1 <b>Cyber Watch \u00b7 Fri 11 Dec 2026</b>\n<b>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</b>\n\n<b>\ud83d\udd27 Patch first</b>\n1. <code>CVE-2026-142748</code> Microsoft .NET Framework \u00b7 on KEV \u00b7 EPSS 100% \u00b7 ransomware\n   Microsoft .NET Framework code injection actively exploited; ransomware linked, highest EPSS (1.0).\n2. <code>CVE-2026-145693</code> Microsoft Exchange Server \u00b7 on KEV \u00b7 EPSS 24%\n   Microsoft Exchange Server XSS vulnerability added to KEV, active exploitation risk.\n3. <code>CVE-2026-105519</code> Microsoft Windows \u00b7 on KEV \u00b7 EPSS 9%\n   Windows path equivalence flaw in KEV, could enable bypass of security controls.\n\n<b>\ud83d\udea8 New on CISA KEV (7 days): 15</b>\n\u2022 <code>CVE-2026-142748</code> Microsoft .NET Framework \u00b7 added 09 Dec \u26a0\ufe0f ransomware \u2b50\n\u2022 <code>CVE-2026-145693</code> Microsoft Exchange Server \u00b7 added 07 Dec \u2b50\n\u2022 <code>CVE-2026-145717</code> F5 BIG-IP APM \u00b7 added 09 Dec \u2b50\n\u2022 <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) \u00b7 added 04 Dec \u2b50\n\u2022 <code>CVE-2026-131530</code> Cisco Secure Email Gateway \u00b7 added 09 Dec \u2b50\n  \u2026and 10 more (/kev)\n\n<b>\ud83c\udd95 New critical CVEs (48h): 23</b>\n\u2022 <code>CVE-2026-28333</code> SolarWinds Web Help Desk was found to be affected by a remote code\u2026 \u00b7 CVSS 9.9 \u00b7 EPSS 2%\n\u2022 <code>CVE-2026-149132</code> OmniRoute before v3.8.52 contains an OS command injection\u2026 \u00b7 CVSS 9.3 \u00b7 EPSS 3%\n\u2022 <code>CVE-2026-80468</code> Improper neutralization of special elements used in an SQL command\u2026 \u00b7 CVSS 9.8 \u00b7 EPSS <1%\n\n<b>\ud83d\udcf0 Threat picture</b>\n\u2022 SharePoint 0\u2011Day exploited two months before patch, indicating nation\u2011state activity.\n\u2022 Critical Fortinet flaw enables unauthenticated code execution, actively exploited in the wild.\n\u2022 Palo Alto PAN\u2011OS SAML flaw exploited, can disrupt firewall authentication services.\n\n<b>\ud83d\udd17 Read</b>\n\u2022 <a href=\"https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html\">SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</a> (The Hacker News)\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/\">Exposed ransomware server reveals 238 compromised FortiGate firewalls</a> (BleepingComputer)\n\u2022 <a href=\"https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/\">F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</a> (BleepingComputer)\n\u2022 <a href=\"https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html\">Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</a> (The Hacker News)\n\n<b>\ud83c\uddff\ud83c\udde6 South Africa</b>\n\u2022 Data breach of South African IT professionals exposed ID numbers and email addresses.\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS0RWNTUydnM2ZU15cXFIRVA0Qm5DeGdGMGM5YTJNVXF2Z3lpbE1hMGt3bVpocThvT1kzVW1CR1Nid19PUHdEMmZQLTVaOUpqSUx6Z2NPZ01DX2ZYc3dQZnY5czVkT1Q4eUh2TjRxcjRmYlBlbGhMbVBsRmlZekZQNW1mOVZXdlB3NlJSaXlXNVNkQW5mMUVKZnNISmE4U2otb01aUzlzVFhmZ1dzbkRpTlRoNmtKSWgxeTZ4c3lQZ3J6N3lsUEZqcHV1cEVTMFRYamxnTnc0LVNXSDZyM0NyOVVsdnJiNE0?oc=5\">IT professionals body in South Africa hit by data breach with ID numbers and email addresses exposed</a> (MyBroadband)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQ1FfemRTNWFQME9KTEwwVGh5ZkZSLXZ1R3VLSXFhSHBTb1FZcGhIUHdiMmxvUVBXb2w0LXBRTDN4ajJHQzZFdWNaZFdjQ19NQ1dvUHU5UDJmSDg?oc=5\">Passport data breach: Nigeria turns to AI after immigration systems hack</a> (BBC)\n\u2022 <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnltNzdiQ3lzaFdaYlJzZF9jMTNyZjhxSFQ3XzZLNEtXWU1FU2JiSzJyc19oMkE2OHRybWRLTWVXQ2lMQ0E5dG5va0QzbzVEUnZNQXFBeHhaUGpvU3FST0pFY21UVm5EUEtDTUdLUWZGN3liTHlkXzVaZHlNZXpLamhJN1hLVkVJY3RWa25pYXhBaWUxdmVBbGRDRWpheU9CSnpEYTJVd1pBeG5veHVsb1Q0Q1RHZFZ2RzJOcVV2LXQxUWtL?oc=5\">Passport data breach: Nigerian flaw may have exposed Harry and Meghan, Bill Gates</a> (News24)\n\n<i>For leadership:</i> Prioritize patching the listed KEV vulnerabilities and review breach exposure controls immediately.\n\n<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.11, NVD, FIRST EPSS, security news. \u2b50 = on your vendor watchlist.</i>\nAsk me: /cve CVE-ID \u00b7 /vendor fortinet \u00b7 /kev \u00b7 /news, or any question."
 }

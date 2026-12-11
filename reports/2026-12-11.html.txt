@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Fri 11 Dec 2026</b>
+<b>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-142748</code> Microsoft .NET Framework · on KEV · EPSS 100% · ransomware
+   Microsoft .NET Framework code injection actively exploited; ransomware linked, highest EPSS (1.0).
+2. <code>CVE-2026-145693</code> Microsoft Exchange Server · on KEV · EPSS 24%
+   Microsoft Exchange Server XSS vulnerability added to KEV, active exploitation risk.
+3. <code>CVE-2026-105519</code> Microsoft Windows · on KEV · EPSS 9%
+   Windows path equivalence flaw in KEV, could enable bypass of security controls.
+
+<b>🚨 New on CISA KEV (7 days): 15</b>
+• <code>CVE-2026-142748</code> Microsoft .NET Framework · added 09 Dec ⚠️ ransomware ⭐
+• <code>CVE-2026-145693</code> Microsoft Exchange Server · added 07 Dec ⭐
+• <code>CVE-2026-145717</code> F5 BIG-IP APM · added 09 Dec ⭐
+• <code>CVE-2026-139934</code> Microsoft Azure API Management (APIM) · added 04 Dec ⭐
+• <code>CVE-2026-131530</code> Cisco Secure Email Gateway · added 09 Dec ⭐
+  …and 10 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 23</b>
+• <code>CVE-2026-28333</code> SolarWinds Web Help Desk was found to be affected by a remote code… · CVSS 9.9 · EPSS 2%
+• <code>CVE-2026-149132</code> OmniRoute before v3.8.52 contains an OS command injection… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-80468</code> Improper neutralization of special elements used in an SQL command… · CVSS 9.8 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• SharePoint 0‑Day exploited two months before patch, indicating nation‑state activity.
+• Critical Fortinet flaw enables unauthenticated code execution, actively exploited in the wild.
+• Palo Alto PAN‑OS SAML flaw exploited, can disrupt firewall authentication services.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html">SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/">Exposed ransomware server reveals 238 compromised FortiGate firewalls</a> (BleepingComputer)
+• <a href="https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/">F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html">Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Data breach of South African IT professionals exposed ID numbers and email addresses.
+• <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS0RWNTUydnM2ZU15cXFIRVA0Qm5DeGdGMGM5YTJNVXF2Z3lpbE1hMGt3bVpocThvT1kzVW1CR1Nid19PUHdEMmZQLTVaOUpqSUx6Z2NPZ01DX2ZYc3dQZnY5czVkT1Q4eUh2TjRxcjRmYlBlbGhMbVBsRmlZekZQNW1mOVZXdlB3NlJSaXlXNVNkQW5mMUVKZnNISmE4U2otb01aUzlzVFhmZ1dzbkRpTlRoNmtKSWgxeTZ4c3lQZ3J6N3lsUEZqcHV1cEVTMFRYamxnTnc0LVNXSDZyM0NyOVVsdnJiNE0?oc=5">IT professionals body in South Africa hit by data breach with ID numbers and email addresses exposed</a> (MyBroadband)
+• <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQ1FfemRTNWFQME9KTEwwVGh5ZkZSLXZ1R3VLSXFhSHBTb1FZcGhIUHdiMmxvUVBXb2w0LXBRTDN4ajJHQzZFdWNaZFdjQ19NQ1dvUHU5UDJmSDg?oc=5">Passport data breach: Nigeria turns to AI after immigration systems hack</a> (BBC)
+• <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnltNzdiQ3lzaFdaYlJzZF9jMTNyZjhxSFQ3XzZLNEtXWU1FU2JiSzJyc19oMkE2OHRybWRLTWVXQ2lMQ0E5dG5va0QzbzVEUnZNQXFBeHhaUGpvU3FST0pFY21UVm5EUEtDTUdLUWZGN3liTHlkXzVaZHlNZXpLamhJN1hLVkVJY3RWa25pYXhBaWUxdmVBbGRDRWpheU9CSnpEYTJVd1pBeG5veHVsb1Q0Q1RHZFZ2RzJOcVV2LXQxUWtL?oc=5">Passport data breach: Nigerian flaw may have exposed Harry and Meghan, Bill Gates</a> (News24)
+
+<i>For leadership:</i> Prioritize patching the listed KEV vulnerabilities and review breach exposure controls immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.11, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
