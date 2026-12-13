@@ -1,0 +1,47 @@
+🛡 <b>Cyber Watch · Sun 13 Dec 2026</b>
+<b>Ransomware now a board‑level priority for South African businesses</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-142748</code> Microsoft .NET Framework · on KEV · EPSS 100% · ransomware
+   Microsoft .NET Framework code injection actively exploited; linked to ransomware attacks
+2. <code>CVE-2026-105519</code> Microsoft Windows · on KEV · EPSS 55%
+   Windows path‑equivalence flaw actively exploited; high EPSS indicates significant risk
+3. <code>CVE-2026-145693</code> Microsoft Exchange Server · on KEV · EPSS 24%
+   Exchange Server XSS vulnerability on KEV list; could be leveraged for phishing
+
+<b>🚨 New on CISA KEV (7 days): 12</b>
+• <code>CVE-2026-142748</code> Microsoft .NET Framework · added 09 Dec ⚠️ ransomware ⭐
+• <code>CVE-2026-105519</code> Microsoft Windows · added 10 Dec ⭐
+• <code>CVE-2026-145693</code> Microsoft Exchange Server · added 07 Dec ⭐
+• <code>CVE-2026-145717</code> F5 BIG-IP APM · added 09 Dec ⭐
+• <code>CVE-2026-131530</code> Cisco Secure Email Gateway · added 09 Dec ⭐
+  …and 7 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 22</b>
+• <code>CVE-2025-8387</code> The Zombify plugin for WordPress is vulnerable to arbitrary file… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-130877</code> A flaw was found in external-secrets-operator. This issue allows… · CVSS 9.9 · EPSS <1%
+• <code>CVE-2026-150428</code> A vulnerability has been found in ADSLR HV MB4P up to 20261112. The… · CVSS 9.4 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• Ransomware is being highlighted as a top concern for South African executives, reflecting rising attack frequency.
+• School networks face increased breach risk, exposing students and staff to scams and data theft.
+• Pick n Pay halted operations after a customer data breach, underscoring supply‑chain exposure.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html">Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html">NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html">China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">EVE Online data breach exposes players' real-world identities</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• Pick n Pay data breach forces immediate response and customer notification in South Africa.
+• Deloitte breach highlights growing cyber risk for South African enterprises.
+• Kenya Airways reports contained cyberattack, warning of potential regional spill‑over.
+• <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUo2Z243ZUw0RXJnbVJiNDF3MGhXenVyOVhaeGNvejI3QVJGdEZlaU96VDBEX0xHOEtjamIxam5tbGQ4Q2FMNzNQVjlGbXFfbFVuNmtPUjlsVHBIaEVIS1Q1cWIxN28xU1RIeVJ3dl9EY3RHeEtrVjBfbHdYVzI1LWM5TVFORmFvRnBZYlJkZ21wa29KSHJ5QW41ajhDeDlFWkJOdW5YRXdIbENYMTl4WWZyS0d6RnVhV3c?oc=5">Why ransomware has become a board-level priority for South African businesses</a> (IOL)
+• <a href="https://news.google.com/rss/articles/CBMipwJBVV95cUxOejlKeU5oT0QwMlo5djZqYW1hcnB1U1ExS3hodGlTMWJpcEtqSnhHU1BZQ3VTb0d0YWt2eDh1SnNfWUlManczYkVPaERmTHFkakIyZGRFUmt6eG1zSzlwME5FZGlJaHdoNU9rX2NhUlBkN1VzdXRpYmhEa2xFUldMamRfUDd3bUNHbFRYTC1uamVDNkFSUXMtMXFqNEhkYjhpeXprNzQ0LWhmVXYxTnhDY2l2YVduRnFoWUMtREFOallDNGpXM2k1S1NjaWtqMGdQQ0FMLW5XMmN1ekJfbGxhVzZhVFhSNUFUeWxRdmxUMHpmY1hjNFVhaWk3REh2QzJVazNWQlN2QzNEM0l2V0lQZ0RnakRjUURQRnN4YzJWSlRscXBRZ2FJ?oc=5">What the d6 breach reveals about school cybersecurity and scam risks</a> (Daily Maverick)
+• <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzNwcDBxdkQ4bXlCemhsZ1ZCZW9xX3NXOWx6UXZZU0pfS1luNTBybkVYYVNQbDlHVGVVOUtGZmNBdGtSV0VoX3YyZVdwcWxJSlA0VWxNdHpaTUMzUTZpV1VOWFFhOFYwRVBvaDJhSEVZOEZIUnpNU21Ba0VyMlpZWE9hU0RWd0lZLUhodHA4dE4?oc=5">Pick n Pay pauses ASAP! after customer data breach</a> (Cape Town ETC)
+
+<i>For leadership:</i> Prioritize patching .NET, Windows, and Exchange servers while reviewing ransomware response plans.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.11, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
