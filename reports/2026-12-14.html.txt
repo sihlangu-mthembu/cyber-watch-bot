@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Mon 14 Dec 2026</b>
+<b>International law enforcement dismantles Akira ransomware gang, impacting global operations</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-142748</code> Microsoft .NET Framework · on KEV · EPSS 100% · ransomware
+   Microsoft .NET Framework code injection actively exploited (CISA KEV) with highest EPSS
+2. <code>CVE-2026-105519</code> Microsoft Windows · on KEV · EPSS 55%
+   Windows path equivalence flaw on CISA KEV, high EPSS suggests active abuse
+3. <code>CVE-2026-145693</code> Microsoft Exchange Server · on KEV · EPSS 24%
+   Exchange Server XSS on CISA KEV, potential web‑based attacks
+
+<b>🚨 New on CISA KEV (7 days): 12</b>
+• <code>CVE-2026-142748</code> Microsoft .NET Framework · added 09 Dec ⚠️ ransomware ⭐
+• <code>CVE-2026-105519</code> Microsoft Windows · added 10 Dec ⭐
+• <code>CVE-2026-145693</code> Microsoft Exchange Server · added 07 Dec ⭐
+• <code>CVE-2026-145717</code> F5 BIG-IP APM · added 09 Dec ⭐
+• <code>CVE-2026-131530</code> Cisco Secure Email Gateway · added 09 Dec ⭐
+  …and 7 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 16</b>
+• <code>CVE-2026-151073</code> D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os… · CVSS 9.3 · EPSS 10%
+• <code>CVE-2026-151681</code> Source review identified potential unauthorized operator installation… · CVSS 9.9 · EPSS <1%
+• <code>CVE-2026-150454</code> A vulnerability has been found in NASA Core Flight System up to… · CVSS 9.3 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Microsoft IIS 0‑Day highlighted in recent recap, indicating active exploitation of web server flaws
+• Pick n Pay online services remain offline after a data breach affecting customer data
+• Russia‑linked actors reportedly targeted UK energy infrastructure, showing nation‑state focus beyond South Africa
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html">⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html">Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/">Official Windows Mailbird installer compromised to push malware</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• Sasol issued a statement confirming a ransomware attack on its systems
+• Pick n Pay suffered a customer data breach, forcing its online services offline
+• <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zdjYtaDFodWNUTlZ3Zl84bk9rUUZVaWNaeUVELUNKQmhMQWhEYmVlMmhoVkFYQV9uOTJzRUVDYUwxd1BnbHpHbTAtRkN3c1VaSnVfMS1CaUJXSmt2X3c?oc=5">International law enforcement maneuver takes down Akira ransomware gang</a> (The Record from Recorded Future News)
+• <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxORWY2TV9SaTR3QWFNTEhlMkhEb3hiTjJhQ1NkaU1VVXJ4LWlRNGNzNVlKd1hhZHkxRVBqZlctSGJ4cE9tc1Joc1lzamUzUnRfOVFrbHhvUkpMTlJwTjY2V19MYUtIcDk1Y1Bsb3k2NGFOb1JNMjBMcy11M0xwUERwQjZLMG9MLXdSdlNtWHJubHVpNU83U3lN?oc=5">Sasol issues ransomware attack statement</a> (MyBroadband)
+• <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUo2Z243ZUw0RXJnbVJiNDF3MGhXenVyOVhaeGNvejI3QVJGdEZlaU96VDBEX0xHOEtjamIxam5tbGQ4Q2FMNzNQVjlGbXFfbFVuNmtPUjlsVHBIaEVIS1Q1cWIxN28xU1RIeVJ3dl9EY3RHeEtrVjBfbHdYVzI1LWM5TVFORmFvRnBZYlJkZ21wa29KSHJ5QW41ajhDeDlFWkJOdW5YRXdIbENYMTl4WWZyS0d6RnVhV3c?oc=5">Why ransomware has become a board-level priority for South African businesses</a> (IOL)
+
+<i>For leadership:</i> Prioritize patching .NET, Windows, and Exchange vulnerabilities and review incident response plans for ransomware and data breaches.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.11, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
