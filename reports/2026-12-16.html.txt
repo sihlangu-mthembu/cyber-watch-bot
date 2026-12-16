@@ -1,45 +1,46 @@
 🛡 <b>Cyber Watch · Wed 16 Dec 2026</b>
-<b>CISA adds two exploited vulnerabilities to catalog amid rising ransomware activity</b>
+<b>CISA adds exploited VMware vCenter and ONLYOFFICE flaws, urging immediate patching</b>
 
 <b>🔧 Patch first</b>
 1. <code>CVE-2026-142748</code> Microsoft .NET Framework · on KEV · EPSS 100% · ransomware
-   Code injection in .NET Framework; ransomware known; EPSS 1.0; patch immediately
-2. <code>CVE-2026-105519</code> Microsoft Windows · on KEV · EPSS 88%
-   Path equivalence flaw in Windows; high EPSS 0.879; patch promptly
-3. <code>CVE-2026-136858</code> JetBrains TeamCity · on KEV · EPSS 68%
-   TeamCity auth bypass via user‑controlled key; EPSS 0.685; apply update
+   Active exploitation, ransomware link, critical .NET code injection; patch before 12 Dec.
+2. <code>CVE-2026-105519</code> Microsoft Windows · on KEV · EPSS 96%
+   Active exploitation, path equivalence flaw in Windows; patch before 13 Dec.
+3. <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · on KEV · EPSS 85%
+   Active exploitation, VMware vCenter auth bypass; patch before 18 Dec.
 
 <b>🚨 New on CISA KEV (7 days): 13</b>
 • <code>CVE-2026-142748</code> Microsoft .NET Framework · added 09 Dec ⚠️ ransomware ⭐
 • <code>CVE-2026-105519</code> Microsoft Windows · added 10 Dec ⭐
-• <code>CVE-2026-136858</code> JetBrains TeamCity · added 10 Dec
 • <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
-• <code>CVE-2026-145717</code> F5 BIG-IP APM · added 09 Dec ⭐
+• <code>CVE-2026-136858</code> JetBrains TeamCity · added 10 Dec
+• <code>CVE-2026-140097</code> Vite Vite · added 11 Dec
   …and 8 more (/kev)
 
-<b>🆕 New critical CVEs (48h): 41</b>
-• <code>CVE-2026-151104</code> A security vulnerability has been detected in Fanvil i16S up to… · CVSS 9.3 · EPSS 2%
-• <code>CVE-2026-151156</code> A security vulnerability has been detected in Ruijie ReyeeOS 2.248.… · CVSS 9.3 · EPSS 2%
+<b>🆕 New critical CVEs (48h): 39</b>
 • <code>CVE-2026-151302</code> A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-152160</code> A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-152161</code> A vulnerability was found in Netis NC63 3.0.0.3327. This affects the… · CVSS 9.3 · EPSS 2%
 
 <b>📰 Threat picture</b>
-• FBI raid disrupts one of the world’s largest ransomware groups, reducing immediate threat landscape.
-• Self‑spreading worm exploits a critical ASP.NET RCE flaw to infect Microsoft IIS servers worldwide.
-• Apple iOS 27.3 reintroduces iCloud Private Relay bug, exposing real IP addresses to observers.
+• Ransomware gang disrupted by FBI raid, highlighting heightened law‑enforcement pressure on attackers.
+• NemesIIS self‑spreading malware automates exploitation, targeting IIS servers worldwide.
+• Apple iOS 27.3 reintroduces iCloud Private Relay bug exposing real IP addresses.
 
 <b>🔗 Read</b>
 • <a href="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a> (CISA)
+• <a href="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html">CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</a> (The Hacker News)
 • <a href="https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/">Hackers automate NemesIIS exploitation with self-spreading malware</a> (BleepingComputer)
-• <a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/">Trend Micro discloses data breach after NemesIIS attacks</a> (BleepingComputer)
-• <a href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html">Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/">CISA: Ransomware gangs now exploiting VMware auth bypass flaw</a> (BleepingComputer)
 
 <b>🇿🇦 South Africa</b>
-• Pick n Pay confirms data breach, shutting down its app and website; customers’ data may be exposed.
+• Pick n Pay confirms data breach, shutting down app and website immediately.
+• FBI raid on one of the world’s largest ransomware groups impacts operations linked to South Africa.
 • <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNUXBsbk1XeE1MVFExYmZXQVFNcFdzd2VHaHZCZmk4cnRlcm8yY01MVGJVYmgyd0ZQMFh4Y2pFNXdhUlJBUFBNMUMxQkdXSm4wVGx2ZFp4OC1rOXVuX3NWVVFjRUN5MXk2VGw5cEZhc1BWOGltdndHbWFqdzBRSVBKQ2dNYUhtM2o3ak42RUl4MEFjUWdZOTNOZlRvNVd4Zw?oc=5">One of world's largest ransomware groups raided by FBI</a> (Inshorts)
-• <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zdjYtaDFodWNUTlZ3Zl84bk9rUUZVaWNaeUVELUNKQmhMQWhEYmVlMmhoVkFYQV9uOTJzRUVDYUwxd1BnbHpHbTAtRkN3c1VaSnVfMS1CaUJXSmt2X3c?oc=5">International law enforcement maneuver takes down Akira ransomware gang</a> (The Record from Recorded Future News)
+• <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTBXNHoxckdjLUtCZkxjR0dpQzB5blhhcjFaQTY1SjYydWtqbThYd3ZlVjVrdzVYNFh5Ymp0dGV2djE2WncwVS1JVzA4c3dsdUxwWnJKcFlybVdXNHZMcWJ3aHB1U1MzVm0wZW5vaFpySHhkQmM2OUJYWmpTcnZQYlJYeTlwOFROSkVDOEotRUNydGpaMHdZY29PRmZ4QzJhM3hVZjNoOGbSAa4BQVVfeXFMT0czcGxNem1lSEdPeVIzQTRYRGtzSzdXMmdWdEFYcGtNRHhaVHk2UlJ5aHNhU0xvQy1HdWllNjdmeU42TzROZllQU1ZGME5Mcl9tSHlWYXYtRzdkaTA4R2NtZkJMSjJDNHp4a1ZZdHlySFBnSDVMaVBqUjV1djJoUnJuNl9nOGItMExkMHA2am05bXRyWWg5dUZ4Zl9mM3NPZHhOZUYtNFhPMm1faEp3?oc=5">UK accuses Russia of cyberattack on energy: Are they on the rise?</a> (Al Jazeera)
 • <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPc0QxR2VFck56QXdsZ1dXUkRkU0VENXB0Z0Vfbmltb1FkYnkyaWZ5Mm1QZnptbDgtaXB1MUtlYkNPRmYtcU1adUttQTNuNm9qRDJhbXlTa3FGWUx6TENWNnNXT1hBQ0MxLW9JMFNKS3VLYnMwbVFfd2RPcXd4enhhelhuYy15eEV1Ykw4NVF3amNQdl9mLXdoQlR3Z1B2ekJGUC1SZE9nT1NjMmYzMkNPSA?oc=5">Pick n Pay confirms data breach, shuts down asap! app and website</a> (The Citizen)
 
-<i>For leadership:</i> Prioritize applying patches for the listed critical KEV vulnerabilities and review any recent breach notifications.
+<i>For leadership:</i> Prioritize patching the listed KEV vulnerabilities and review incident response plans for recent SA breaches.
 
 <i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.15, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
 Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
