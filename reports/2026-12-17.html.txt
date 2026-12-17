@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Thu 17 Dec 2026</b>
+<b>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2025-29927</code> Vercel Next.js · on KEV · EPSS 99%
+   Vercel Next.js auth bypass, EPSS 0.992 – patch immediately
+2. <code>CVE-2025-4123</code> Grafana Grafana · on KEV · EPSS 97%
+   Grafana XSS/open redirect, EPSS 0.974 – apply update now
+3. <code>CVE-2026-105519</code> Microsoft Windows · on KEV · EPSS 96%
+   Windows path equivalence flaw, EPSS 0.958 – critical for endpoints
+
+<b>🚨 New on CISA KEV (7 days): 29</b>
+• <code>CVE-2026-105519</code> Microsoft Windows · added 10 Dec ⭐
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+  …and 24 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 28</b>
+• <code>CVE-2026-152160</code> A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-152163</code> A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-152164</code> A security flaw has been discovered in D-Link AQUILA PRO AI M60… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• Cisco ASA/FTD firewall flaw actively exploited in attacks, high‑severity CVSS 10.0
+• VMware vCenter auth bypass being used by ransomware gangs
+• Drupal JSON:API critical flaw actively exploited, can expose restricted data
+
+<b>🔗 Read</b>
+• <a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA Adds 22 Known Exploited Vulnerabilities to Catalog</a> (CISA)
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html">Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• PSG Financial Services reported a client data breach affecting South African customers
+• <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQVU9scTlFVi1FSjJTWXowa3loZ2MxcEFfc21meEQwRWdSbVlrRWpjMWdoNkVaOFF1d3Y1N2czUWREWVJsd3Q4Qmp6M1NjSzd3OWZ5X0hReUhjX0U3VVhnQXhEUjJ2MXM4aE90U0RWMEZzaVVYSGZtWk40TW50Sm1YV2FiQWNTTVNsb3FRbDRQVS1CZk1yeUdUUVNibzlldG1RTVUzcXhnYjZ4ZWUtblpMdjduSHUyQzlzc0N1ZtIBuAFBVV95cUxOM1hHamcyY1FsYl9jSGNWLVd1Q3ppekVuQW54NndqT2NNeTJScDI5RHY3NlB6QkZJdU1pZ0N2bHI4VVFtcDkxc3ZCM1ZHSmZDSVI4cmVBSzZuS2hlQzE0dm1KeFgxeWxDRFhZaXdlNS1SSGpwa0lKSmtWZ2tBNUo4SVlvb0huYkdpbXV0S3V6cVByYU9QckxaMTFTNjlpSXVKT0liYkdNWnU4eVFiRU5pM0x1ZWJ0SUxp?oc=5">South Africa's PSG Financial Services sounds the alarm after client data breach</a> (The News International)
+• <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTBXNHoxckdjLUtCZkxjR0dpQzB5blhhcjFaQTY1SjYydWtqbThYd3ZlVjVrdzVYNFh5Ymp0dGV2djE2WncwVS1JVzA4c3dsdUxwWnJKcFlybVdXNHZMcWJ3aHB1U1MzVm0wZW5vaFpySHhkQmM2OUJYWmpTcnZQYlJYeTlwOFROSkVDOEotRUNydGpaMHdZY29PRmZ4QzJhM3hVZjNoOGbSAa4BQVVfeXFMT0czcGxNem1lSEdPeVIzQTRYRGtzSzdXMmdWdEFYcGtNRHhaVHk2UlJ5aHNhU0xvQy1HdWllNjdmeU42TzROZllQU1ZGME5Mcl9tSHlWYXYtRzdkaTA4R2NtZkJMSjJDNHp4a1ZZdHlySFBnSDVMaVBqUjV1djJoUnJuNl9nOGItMExkMHA2am05bXRyWWg5dUZ4Zl9mM3NPZHhOZUYtNFhPMm1faEp3?oc=5">UK accuses Russia of cyberattack on energy: Are they on the rise?</a> (Al Jazeera)
+• <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9rdVBLRVY0SU5sUTM4U0JmWTctV0tKY1p6LXJvVW85SWU1X3JIZzk1MkFUS21lUm5QdXhHN0ptQjJWQVB2eXNTMXVUZTFST2wyamtzQzVORlFVczE5VHlPVVJ3blVidjdoVkVyZGswQlI?oc=5">Nigeria's immigration breach exposed Africa's cyber gap. Can homegrown security firms close it</a> (Techpoint Africa)
+
+<i>For leadership:</i> Prioritize patching the listed high‑risk vulnerabilities and review any recent alerts on FortiWeb and firewall devices.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.16, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
