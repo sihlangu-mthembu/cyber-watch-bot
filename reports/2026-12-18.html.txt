@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Fri 18 Dec 2026</b>
+<b>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · on KEV · EPSS 100%
+   Zyxel firewalls allow improper authentication; attackers can gain admin access.
+2. <code>CVE-2025-29927</code> Vercel Next.js · on KEV · EPSS 99%
+   Vercel Next.js suffers improper authorization, enabling unauthorized actions.
+3. <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · on KEV · EPSS 86%
+   Broadcom VMware vCenter Server improper authentication lets attackers control virtual infrastructure.
+
+<b>🚨 New on CISA KEV (7 days): 28</b>
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+• <code>CVE-2025-4123</code> Grafana Grafana · added 16 Dec
+  …and 23 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 25</b>
+• <code>CVE-2026-151754</code> barracuda email security gateway 300 firmware · CVSS 9.2 · EPSS 1%
+• <code>CVE-2026-153349</code> A security vulnerability has been detected in Tenda AC6 15.03.05.16.… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-153405</code> A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• NemesIIS ransomware campaign moves from reconnaissance to active encryption, targeting Windows IIS servers.
+• SonicWall reports suspected exploitation attempts against critical SMA 1000 devices, urging immediate mitigation.
+• Microsoft confirms in‑the‑wild exploitation of IIS2Bleed, allowing remote code execution on vulnerable IIS servers.
+
+<b>🔗 Read</b>
+• <a href="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/">NemesIIS exploitation: From reconnaissance to ransomware</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</a> (The Hacker News)
+• <a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01">OFFIS DCMTK</a> (CISA)
+• <a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> (SecurityWeek)
+
+<b>🇿🇦 South Africa</b>
+• Transnet ports recovered from a cyber breach that disrupted operations, highlighting supply‑chain risk.
+• PSG Financial Services suffered a client data breach exposing personal information of South African customers.
+• <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPQTJfQ2xibV93bVMxeHRsTkYxTThPSThHQVdNMkwxNS1Oempfdjd1TlViLU9wYnlaRzladFgtVjVfeGVicGF1YThqR0Q2R09pbjVKNy1hOWRRaWFSbkl0YkFwclVES3NNLUI1b0psZC1uRndQdGJzb0lhemN5SWphT2pyZGZVNFJhMGhsWkp2b1lhYThBV1ZXZ1RXRkU4YWdoNzBSQ2pTQ0FmMXZuMm9tWThxM1RDYWpkdDNjUkVROA?oc=5">Transnet lifts force majeure at ports as it recovers from cyber breach</a> (News24)
+• <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGUDlFLTNYTXZTai00UlZLY2kybjk1N1F5MnVrdnhoOWtXd2ZMdFhhNmdpdUVrOUFlVkl2N2tNTy1KQzJmWnExLWI3RzRzTFJIWml4akJ3ZG0wT0k4dW80?oc=5">PSG data breach: client information accessed</a> (DNE Africa)
+• <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1YMXBoUnVjNjllQ3M4b0ItS2YwQ2xJMTdraHZXc1g1QVh4STlyS1pvdVVkNmhmdGFPMDRDckJzQ0hiQWhnSU05blVvYUlsTkJWems1N0s0TGwzWWkwbmNmU09DOHVzZjJ1UVJrNHNvUklFZjRrb1hsLXlGVl9GZw?oc=5">PSG restores websites, confirms client data breach.</a> (fullview.co.za)
+
+<i>For leadership:</i> Prioritize patching the listed critical vulnerabilities and review any recent alerts affecting your network infrastructure.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.17, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
