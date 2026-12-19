@@ -1,0 +1,47 @@
+🛡 <b>Cyber Watch · Sat 19 Dec 2026</b>
+<b>Deloitte breach impacts 390k; South African ID numbers sold online for R18</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · on KEV · EPSS 100%
+   Improper authentication in Zyxel firewalls, EPSS 0.998, active exploitation
+2. <code>CVE-2025-29927</code> Vercel Next.js · on KEV · EPSS 99%
+   Improper authorization in Vercel Next.js, EPSS 0.995, active exploitation
+3. <code>CVE-2025-4123</code> Grafana Grafana · on KEV · EPSS 99%
+   Grafana XSS/Open Redirect, EPSS 0.987, active exploitation
+
+<b>🚨 New on CISA KEV (7 days): 37</b>
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+• <code>CVE-2025-4123</code> Grafana Grafana · added 16 Dec
+  …and 32 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 18</b>
+• <code>CVE-2026-133146</code> pingidentity pingam · CVSS 9.5 · EPSS <1%
+• <code>CVE-2026-125148</code> Authentication bypass by spoofing in Microsoft Purview allows an… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-128891</code> IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 -… · CVSS 9.8 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• SonicWall reports suspected exploitation of critical SMA 1000 flaw, urging immediate mitigation
+• Hackers are exploiting two Acronis backup plugin vulnerabilities targeting Linux hosting servers
+• Barracuda ESG zero‑day attacks observed, with active exploitation reported
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</a> (SecurityWeek)
+• <a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html">Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Data breach: South African ID numbers being sold online for R18
+• Coinbase drops AU10TIX after a breach affecting South African customers
+• Sportsmans Warehouse customers hit by Yotpo data breach in South Africa
+• <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNcE9GMEEyUVFzSUdNM2gydHFtOWFwZXVWeWlQTWo2bXAyWE5rcmtGLU8yd0tISGVtVC1IWU9SOVp3N0dONmpsNGFLb3VOd3ZKd2VaSnlyUkxuQmNuUXNKVlFQQk5mWG5OVGdNQmZXZERJaU9yQkgteVBaaGVRdWNUbGczU3oyU2tLTUNZQkZQWmpETHRlaXlv?oc=5">Coinbase Drops Identity Vendor AU10TIX After Customer Data Breach</a> (PrimeXBT)
+• <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPNWE1SVNhcm9VTDE3Z202X0ZwcUJHV3lCcjE4OWRfdm5TSXozX2w0YllIeUxpdUlublFlekhFTkd6U1diOXhkRmQ2akFJY1lwMVBhcWgxalowaDV0enhsZ2F2RXRWeUlkZDhkb2VkTU50NkFrU2oyT1dlcm5CUWdmRUFwbC1WdEpSRDIwNHg1ZWx3UjU0bG0zQWRuNElEeS1Y?oc=5">Data breach: Your ID number is being sold online for R18</a> (The South African)
+• <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE12b3prb2oyTU9YQTM5M1BSZXhCS01qX2xBN2JzOXY1NmFGNWl3NlFLZ2pJeFlvWHFZX194SUh2MWxpVW13M0MxM2FXVzZYdXB3RXlOZjA3ZG1UcE9kUldxb2V4MkFRMjIwZnREVk9UZWtkY2FJbVdGbUlQV3Q?oc=5">Sportsmans Warehouse customers caught in Yotpo data breach</a> (TechCentral)
+
+<i>For leadership:</i> Prioritize patching the listed high‑risk vulnerabilities and review any third‑party vendor access immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.18, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
