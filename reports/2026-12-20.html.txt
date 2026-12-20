@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Sun 20 Dec 2026</b>
+<b>Top ransomware gang steals Old Mutual customer data, impacting South African financial sector</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · on KEV · EPSS 100%
+   Improper authentication allows attackers to bypass login on Zyxel firewalls, risking network compromise.
+2. <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · on KEV · EPSS 86%
+   Improper authentication on Broadcom VMware vCenter enables remote code execution and full control of virtual infrastructure.
+3. <code>CVE-2026-145705</code> Microsoft Windows · on KEV · EPSS 81%
+   Out-of-bounds read in Windows could lead to denial of service or potential code execution.
+
+<b>🚨 New on CISA KEV (7 days): 37</b>
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2026-142383</code> Fortinet FortiWeb · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+  …and 32 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 8</b>
+• <code>CVE-2026-128891</code> IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 -… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-155912</code> LinkPi ENC1 firmware builds 20260731 through 20260930 contain an… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-155295</code> A security vulnerability has been detected in TOTOLINK X6000R… · CVSS 9.3 · EPSS 1%
+
+<b>📰 Threat picture</b>
+• Ransomware gang exfiltrated Old Mutual customer data, exposing personal and financial information of South African clients.
+• PSG Financial Services breach revealed access to investment client data, raising concerns for South African wealth managers.
+• Pick n Pay’s online shop suffered a breach affecting 34 customers, prompting temporary service disruption.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html">Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/">Konami breach impacts up to 2.24 million accounts dating back to 2003</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Ransomware gang stole Old Mutual customer data.
+• PSG Financial Services breach exposed South African investment client information.
+• <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXJnOFktTFBFSGhKQzFkcVlZTTlvcG41MEVOTWlEcTZWVFR1M29QNWpUUHJuR0NtMm84bkdfWVlTdzYyb0gxSDdXdm9VempvcTA3M3JFN09YdEF5T295VWRkTGY2VFpDZHR3T0hnYThPWTFCVXhFTS1KLS1MNkVfYUV5cjhnczh0MUI0SlBPdmxqakR3MDdRd1V3Z09nV01JY2xrTVpSb0ZDck8ycktGMG1nRXY2dnc3cDJ0TXRB?oc=5">One of the world’s top ransomware gangs stole Old Mutual customer data</a> (MyBroadband)
+• <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXo4WW00eDkxTDRlSjlUOGlSTFhOQjdIbHVNQVlJRXRkaVhsNFhKekducUltMllaWEZEZk4yOTl0Y25CMzlRZVJOaktZcnJBV2xwMGtTUWJCb01xVmhsajhjdXBEMWs1VTV6cGRwamdGY09IQ2xRQUpWcEphTnNfblhydTU1R3pDNHhSeDN2cTVFVEhWZkE?oc=5">PSG Financial Services Data Breach: Some South African Investment Clients’ Data Accessed</a> (openclassactions.com)
+• <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEVsRVMyZTY2R0dMZHRrbEg2VGw4ZXpjOFRaT1JmdVNRNFR5NV9fUDdvbHRJR0otelJLMk9paHZrYU1oUFhSeW5odVZfeVhJNVVGRWEya01HMGdNRDlJWnVhVE42VzJQajhvak1tME1UNExjNF80cHBDTm83RlRrdkJqVGRyQnk1NzZyRFUzNEZhd1hyLUxkYkRHeWlKZ2g4VkVpMS16TGkxSVJCZVZnMmR2bE9RZjVZM3dDN3FR?oc=5">Pick n Pay restores online shopping after data breach affecting 34 customers</a> (IOL)
+
+<i>For leadership:</i> Review and update your organization’s incident response plan and ensure critical patches are applied immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.18, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
