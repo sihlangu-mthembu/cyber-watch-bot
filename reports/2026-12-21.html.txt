@@ -1,0 +1,47 @@
+🛡 <b>Cyber Watch · Mon 21 Dec 2026</b>
+<b>Pick n Pay data breach affects 34 customers, causing 6‑day outage</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · on KEV · EPSS 100%
+   Improper authentication in Zyxel firewalls, EPSS 0.998, active exploitation
+2. <code>CVE-2025-29927</code> Vercel Next.js · on KEV · EPSS 100%
+   Improper authorization in Vercel Next.js, EPSS 0.997, active exploitation
+3. <code>CVE-2025-4123</code> Grafana Grafana · on KEV · EPSS 99%
+   XSS/Open Redirect in Grafana, EPSS 0.988, active exploitation
+
+<b>🚨 New on CISA KEV (7 days): 37</b>
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2026-142383</code> Fortinet FortiWeb · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+  …and 32 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 43</b>
+• <code>CVE-2026-108370</code> IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-127465</code> Vulnerability in the OpenGrok product of Oracle Open Source Projects.… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-155980</code> A vulnerability was determined in TRENDnet TEW-921DAP… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• British Tax Agency breach exposed 8.5 million records, highlighting government data risk
+• Canada AI cyberattack compromised 125,000 Global Affairs files, showing nation‑state targeting of AI assets
+• Russian‑backed attacks on U.S. energy sector led to hacker sentencing, underscoring supply‑chain threats
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/">British Tax Agency Data Breach Impacts 8.5 Million</a> (SecurityWeek)
+• <a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">Hacker sentenced for Russian-backed attacks on U.S. energy sector</a> (BleepingComputer)
+• <a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> (SecurityWeek)
+• <a href="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/">European railway operator Eurostar discloses data breach</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• Sportsman’s Warehouse breach underscores retail vulnerability in South Africa
+• Pick n Pay outage after breach affecting 34 customers shows impact on local retailers
+• PSG Financial Services breach exposed South African investment client data
+• <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmszZUd5bWVKc1RzZnBlU0J2VnRvMjBUek1SR0ZLaGFKaWlvS1ZYVE5wR3Z4TnZPQW1aRVpKbUdZLWR5azlXclNJaVM5OWk1QTlFTHZ5cUIwTlN3SmxfRS05MEpxQzBERVJoVUhTY01hZUx2N3R2Sy1nSTNPcWhDZVVrbW84anJoclR5MkV2cFBTNlhJMUtlaVlqeUtpS3JLS0IydHhDdVE0ZVBYaVNGb3RiV1Y5VzY1WUJxM2JkemVmLW1xTHE4UVQ5UW1GQQ?oc=5">Sportsman’s Warehouse data breach highlights cybersecurity risks for retailers</a> (IOL)
+• <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2h3OHVKMlZjU1ZaVjJVTTJRdk1ZUFE5VUVWVFk2UkRMcENWMWNDajRDWXc3LThkTDBEcGxQbTdwRnpaV2VEUjZCbmpkT1FaMXBJY21POW1lYmxXbVV2UndiaXNwX2RoT2luNEVDdGtuTXRKOEN4TmRYcm1ZR29mdGduUzVWNFh1M25TV19DTXo4TExPa29nOHJtS2llbzl6NDZwQncxcDRzZnhJSnU2c1U1T0ZXSWJkbUhsQTdrSHA?oc=5">Canada AI Cyberattack: 125,000 Global Affairs Files Compromised</a> (ClashReport)
+• <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnNfVVRvRVVSLVFHRFpNeVVuM1pOanRncXBXZkZIVGNDM0E2YlRidUtaM1Y4MFhSY2IxY3VTQ0FDZ3RPRDE5RDVzUjkyZm1vdm4zV1hwZ0tVMTJhT3N6SEphZTNiNVhmZlVOOEpHZFAxUnJCSmVNc2pfbWp6RzBRWUJIQXhTVGRPb1dyeA?oc=5">Pick n Pay Data Breach: 34 Customers, 6-Day Outage</a> (shattered.io)
+
+<i>For leadership:</i> Review and apply patches for the listed critical vulnerabilities immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.18, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
