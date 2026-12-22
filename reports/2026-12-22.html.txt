@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Tue 22 Dec 2026</b>
+<b>Apple patches iOS zero‑day exploited in targeted attacks, raising global threat level</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · on KEV · EPSS 100%
+   Improper authentication in Zyxel firewalls can allow attackers remote access
+2. <code>CVE-2025-29927</code> Vercel Next.js · on KEV · EPSS 100%
+   Improper authorization in Vercel Next.js may let attackers bypass access controls
+3. <code>CVE-2025-4123</code> Grafana Grafana · on KEV · EPSS 99%
+   Grafana XSS and open‑redirect flaws could be leveraged for phishing or session hijacking
+
+<b>🚨 New on CISA KEV (7 days): 37</b>
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-123903</code> Broadcom VMware vCenter Server · added 15 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2026-142383</code> Fortinet FortiWeb · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+  …and 32 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 54</b>
+• <code>CVE-2026-155989</code> A vulnerability was identified in Linksys MR6350… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-156256</code> A vulnerability was detected in Linksys Velop LN1100… · CVSS 9.3 · EPSS 4%
+• <code>CVE-2026-147724</code> The Bricksforge plugin for WordPress is vulnerable to Unauthenticated… · CVSS 9.8 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Ransomware gangs are disrupting global logistics, with South African supply chains flagged as high‑risk targets.
+• Pick n Pay suffered a customer data breach, exposing personal information of shoppers.
+• Microsoft‑linked Ivanti credential abuse suggests AI‑assisted attacks are increasing in sophistication.
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/">Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</a> (SecurityWeek)
+• <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/">Apple patches MobileBackup zero-day flaw exploited in attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Ransomware attacks are escalating against South African logistics firms, threatening operational continuity.
+• Pick n Pay’s data breach highlights the need for stronger retail cybersecurity posture.
+• <a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRVpjQzFaUW9qZzZLamloa2hGbE9XcExJZWxHWHZwZG5Ud1E5MnJQalFZVnNtalJSN1YzUkUxUmFkRmtCcFhELTl6SWlsZUNLTU11OTlhaGs5dlpSOFZubGpxTUFtVzZoMzkwOWxSNWFpS0k0TTY4eWZHVjNieFpNQk9xYTB5Zno4QzBVdDFTa0tucDYxRTdpWEtfQ3VYSks1cG43NzZYcWlFM09OTGJDQXI5a3p0OERtSi1odnhoS3FKazNud0xQenBCTzRtNXRqU215cWVnbjdxSTlld2EyQ1VEcWtyMXdNRUxN0gH4AUFVX3lxTE5LSGIwQm16YXptdGp4MzVmdnBSZFUzdmk3czJQTW5UVGN5enN0cWxpb01HVExJWWd4Z1Iwamc5Wm5ZSzJnel9LYzk4d2dVZUJ6anMxYnNENDBrM3VKaFJJTkJSZnU1blZ5OGdWeFhCLXVIZ2NnRkxmQWZqajhFTHFQbzliWXlNTXhfb1YyRU9QUmlCWGNRbWltN2FpQXFORUE1M2JOdmhxdExkc2ZFdlRlOFlzUWwtUGxyZ2FuRjhudkNEZ2dPQlVyckhTU1hudS1SMXRJeThYanBZVHVVUnhhVlBEYzFqZGM2SE1yMkpYODBScEpUVDZK?oc=5">Cyberattacks Disrupt Global Logistics Operations in 2026 as Ransomware Threats Escalate</a> (Transport and Logistics ME)
+• <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUo2Z243ZUw0RXJnbVJiNDF3MGhXenVyOVhaeGNvejI3QVJGdEZlaU96VDBEX0xHOEtjamIxam5tbGQ4Q2FMNzNQVjlGbXFfbFVuNmtPUjlsVHBIaEVIS1Q1cWIxN28xU1RIeVJ3dl9EY3RHeEtrVjBfbHdYVzI1LWM5TVFORmFvRnBZYlJkZ21wa29KSHJ5QW41ajhDeDlFWkJOdW5YRXdIbENYMTl4WWZyS0d6RnVhV3c?oc=5">Why ransomware has become a board-level priority for South African businesses</a> (IOL)
+• <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTJ1aXVyWkxxRDRqa0xnRlVsNVZ1TGF3TmE3NWFCMXZ0VzNiSUVoYWN2alYyenpIUTJJSi1mcGUzSzkwMFhhcUNzTjc1OHgxRUZlWm9GYmhuMzRwcFM2MElnTTdYVnZHX0VGVFFSeU9tVnJfOUNmOVl0WmxQZzlSem5MTkZxVEJGMGhUSkZrYzVkV3N0cjVlM2NFdw?oc=5">Pick n Pay takes asap! offline after customer data breach</a> (IOL)
+
+<i>For leadership:</i> Prioritize patching critical vulnerabilities and review incident response plans for ransomware and data‑breach scenarios.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.18, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
