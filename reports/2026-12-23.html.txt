@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Wed 23 Dec 2026</b>
+<b>CISA adds multiple actively exploited vulnerabilities to KEV catalog, urging immediate patching</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · on KEV · EPSS 100%
+   Improper authentication in Zyxel firewalls; high EPSS indicates likely active exploitation
+2. <code>CVE-2025-29927</code> Vercel Next.js · on KEV · EPSS 100%
+   Improper authorization in Vercel Next.js; critical risk for web applications
+3. <code>CVE-2025-4123</code> Grafana Grafana · on KEV · EPSS 99%
+   Cross‑site scripting and open redirect in Grafana; easy to weaponize
+
+<b>🚨 New on CISA KEV (7 days): 37</b>
+• <code>CVE-2022-0342</code> Zyxel Multiple Firewalls · added 16 Dec ⭐
+• <code>CVE-2026-145705</code> Microsoft Windows · added 16 Dec ⭐
+• <code>CVE-2026-142383</code> Fortinet FortiWeb · added 16 Dec ⭐
+• <code>CVE-2025-29927</code> Vercel Next.js · added 16 Dec
+• <code>CVE-2025-4123</code> Grafana Grafana · added 16 Dec
+  …and 32 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 39</b>
+• <code>CVE-2026-156256</code> A vulnerability was detected in Linksys Velop LN1100… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-156354</code> A flaw has been found in D-Link DCS-933L 1.14.11. This affects the… · CVSS 9.3 · EPSS 4%
+• <code>CVE-2026-156546</code> A flaw was found in the OpenStack meta-operator. The operator… · CVSS 9.9 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Global Secret Group ransomware campaign continues, targeting organisations and leaking data publicly
+• Apple patches iPhone zero‑day vulnerability after reports of targeted exploitation
+• ServiceNow warns its AI Platform zero‑day is being actively exploited in the wild
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</a> (The Hacker News)
+• <a href="https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a> (CISA)
+• <a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/">Apple patches MobileBackup zero-day flaw exploited in attacks</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• The Citizen warns of a major festive cyber‑attack campaign targeting South African organisations
+• <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEI3YzlabFY2VmVWbGxJdzAtNVBEdXU0WGRTSjRvZ1l6MGE5X3JDaE5KYnZyZHA3ZWhyVTRlLXEwYnZQQWtpa1RTYzQ1ZHlTSUN4NjFfVmFUNkJNZUc3RUlIWVhseFUwNkZjQWgwaXNXQ1U3UEFEWTdmYnJaeFlzOFRJRnFubXNE?oc=5">Global Secret Group Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1wRk1ZSkZ6WXlia3k5alZwN0Q2T0xFbW1faXl5Q2RVdm9GTGdKUk9aWWtxR2JOZlR3M3pyb1BHcERSWWZkTzhpMl9zS0J6aTlwM1N5d2o1TTZXT2pjYXYtc0hza0lLZXFJRU9wOUhycw?oc=5">Queensland Health Confirms Data Breach Affecting 29000 People</a> (www.suaralandak.co.id)
+• <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQVllpdU1lZFlSaXdBYmZ1SVpaZlU2aWQzSTJXdnRtWmtGX2dBU3lKOHdoRW91ZEF4S1kybUV0bTMtcTdGa2NnNnRfbmhNN1Nhdmc4Zm5NdHZGZDMwY2V1Y2QzUVdDaUlRREtOX0ZtSEM3SkhxU1JtY2lpazVQSm9SRDVfQldFLUpzMWpwNV9JSXlGOHJBTUp1Vkpn?oc=5">Data breach in holidays? SA warned of major festive cyberattack</a> (The Citizen)
+
+<i>For leadership:</i> Prioritise patching the listed high‑risk vulnerabilities and review any recent alerts affecting South African assets.
+
+<i>AI summary fact-checked against the data (1 unsupported line(s) removed). Sources: CISA KEV v2026.12.22, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
