@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Thu 24 Dec 2026</b>
+<b>ServiceNow AI Platform zero‑day exploited in attacks, highlighting urgent need for immediate patching</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-125615</code> Six Apart Movable Type · on KEV · EPSS 26%
+   Active exploitation; OS command injection could allow remote code execution
+2. <code>CVE-2026-151754</code> Barracuda Networks Email Security Gateway (ESG) · on KEV · EPSS 3%
+   Exploited command injection in email gateway could compromise mail flow
+3. <code>CVE-2026-146868</code> Mitel MiCollab and MiVoice · on KEV · EPSS 2%
+   File upload allows dangerous types, leading to possible malware execution
+
+<b>🚨 New on CISA KEV (7 days): 19</b>
+• <code>CVE-2026-145459</code> Apple iOS and iPadOS · added 22 Dec ⭐
+• <code>CVE-2026-125615</code> Six Apart Movable Type · added 23 Dec
+• <code>CVE-2026-151754</code> Barracuda Networks Email Security Gateway (ESG) · added 17 Dec
+• <code>CVE-2026-133146</code> Ping Identity PingAM · added 17 Dec
+• <code>CVE-2026-152079</code> Acronis Acronis Backup · added 18 Dec
+  …and 14 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 39</b>
+• <code>CVE-2026-156354</code> A flaw has been found in D-Link DCS-933L 1.14.11. This affects the… · CVSS 9.3 · EPSS 4%
+• <code>CVE-2026-158251</code> Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS… · CVSS 9.4 · EPSS 2%
+• <code>CVE-2026-158298</code> ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command… · CVSS 9.3 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• InfraTrust warns exploited network device flaws and AI‑powered attacks, urging rapid mitigation
+• Global Secret Group ransomware targets South African entities, increasing breach risk
+• Attackers exploit three critical Trellix HX flaws, including a CVSS 10.0 command execution issue
+
+<b>🔗 Read</b>
+• <a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">InfraTrust warns of exploited network device flaws, AI-powered attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html">Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• South Africa faced over 33.8 million cyber attacks, with ransomware and malware surging
+• Global Secret Group ransomware group linked to victims in South Africa
+• <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEI3YzlabFY2VmVWbGxJdzAtNVBEdXU0WGRTSjRvZ1l6MGE5X3JDaE5KYnZyZHA3ZWhyVTRlLXEwYnZQQWtpa1RTYzQ1ZHlTSUN4NjFfVmFUNkJNZUc3RUlIWVhseFUwNkZjQWgwaXNXQ1U3UEFEWTdmYnJaeFlzOFRJRnFubXNE?oc=5">Global Secret Group Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVlJTSi1CclZ3Zl94QXFSVDdrZ2M3bjVkREpOVlY5QVBEZzVOVTFEY3VYaURxSHNDelkzMnMwRzVhQkNkMm9VcG9ybHZPcVlpLWNqc0Y5TlZQdGRad21HSmNtNHBtS1hvVWcxU2M4Sll1NUVia3E1cm5rTTRoX3NhanBtQ2VkYktQNlVESVBXalNmVTZxbWZTWjBfMjRXdXlJVDFHRWFuTDZnVUlsMmxDd3M0YUY0SGJrSEVld0YzaVRjbkMzYWlRMmtBUnVIcGdTMFRmVVRGYUo?oc=5">South Africa hit by over 33.8 million cyber attacks as ransomware and malware surge, Kaspersky reports</a> (IOL)
+• <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT1ROd0czSTI0eFhzY1BvUDlzM0xWMFg1UFJiUVg5X3lKbHZRRFFzNmFEVnBCRFAzUkNkNGN1cUF3YkNZbUlWamY1X0pFR0JLeWhqUzZJZV8za1hSQ3pCaGVWbnJqMGFZLW1aZmJBQUZpaXBFR2x2UkE2d0xjLXR0MVBBREhXM2IzZzR6aFRoZXdmMXJPQUJEbjR6Tm1pRnktX2R3anE2V0l3LTBvZ2hIamhDdXNFejExOXU5UHNzNlBqaGYzNkhmV2pjaU9NS1oxUzRDR2RVSXNDSDVraldPV0xFSzg0U1JXNjFvV3ZkanVhYTg5RnfSAfsBQVVfeXFMUDlsX1hNbjZBaGxmbFlZQjNlc1d5eUJwZUJhSUFUcXhQbjk4YWRveW9fTWY3R3pSX1h2U2JmVWpGeVhoTXB3RGl0bDlxU0FLVENxcW0yUzc3MXMzWmw2Zmt3UUNHSTNweU14NlNET0pDOEIzektrWmFGazBndkJNOUloUTVhU2NVcEdBUmxVYlFPeHU2ZHdHTnJ5R01rZUYxY1BnRjkzalFsRWVfdVNtVm0tbkZLUnZmQmFsc0FKZnMzV2I2MU1LdzNnblhZMWEtM1owalpUdjMwTHNHVkNHSGxNLS1oS3FVVm85NzhQOWFFbG5Lc0JCcnBxNFE?oc=5">South Korea power firm data breach leaks multiple confidential military documents</a> (The Times of India)
+
+<i>For leadership:</i> Apply critical patches now and verify that network devices are hardened against known exploited vulnerabilities.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.23, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
