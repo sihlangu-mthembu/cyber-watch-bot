@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Fri 25 Dec 2026</b>
+<b>Pick n Pay cyber hack exposes South African customer data</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-125615</code> Six Apart Movable Type · on KEV · EPSS 75%
+   Critical OS command injection in Six Apart Movable Type; exploit active on CISA KEV
+2. <code>CVE-2026-146888</code> Mitel MiCollab · on KEV · EPSS 4%
+   Mitel MiCollab OS command injection; active exploitation, due 2026-12-21
+3. <code>CVE-2026-146859</code> Mitel MiCollab · on KEV · EPSS 3%
+   Mitel MiCollab OS command injection; active exploitation, due 2026-12-21
+
+<b>🚨 New on CISA KEV (7 days): 16</b>
+• <code>CVE-2026-125615</code> Six Apart Movable Type · added 23 Dec
+• <code>CVE-2026-145459</code> Apple iOS and iPadOS · added 22 Dec ⭐
+• <code>CVE-2026-152079</code> Acronis Acronis Backup · added 18 Dec
+• <code>CVE-2026-146888</code> Mitel MiCollab · added 18 Dec
+• <code>CVE-2026-146868</code> Mitel MiCollab and MiVoice · added 18 Dec
+  …and 11 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 25</b>
+• <code>CVE-2026-155818</code> Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-159152</code> facileManager before 6.0.11 contains a missing authentication… · CVSS 10.0 · EPSS <1%
+• <code>CVE-2026-159443</code> facileManager before 6.0.11 contains an sql injection vulnerability… · CVSS 10.0 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• PaperCut NG/MF servers face active exploitation of multiple unpatched flaws, targeting internet‑facing instances.
+• Quantum CatDV zero‑days are being used to create admin accounts and write files on vulnerable servers.
+• Trellix HX suffers three critical flaws, including a CVSS 10.0 command‑execution bug actively exploited.
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> (SecurityWeek)
+• <a href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html">PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</a> (BleepingComputer)
+• <a href="https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html">Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Pick n Pay breach compromises South African consumer data; immediate notification and remediation required.
+• Global Secret Group ransomware activity linked to South African victims, demanding ransom and data leakage.
+• <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEI3YzlabFY2VmVWbGxJdzAtNVBEdXU0WGRTSjRvZ1l6MGE5X3JDaE5KYnZyZHA3ZWhyVTRlLXEwYnZQQWtpa1RTYzQ1ZHlTSUN4NjFfVmFUNkJNZUc3RUlIWVhseFUwNkZjQWgwaXNXQ1U3UEFEWTdmYnJaeFlzOFRJRnFubXNE?oc=5">Global Secret Group Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmVBUEF4RkM1Sm5pWnFwenBhMDFJai1udkhIcEpaZUw2QWJGczFUSHdHdjk0S3E0cWdEWUpwdmpfYnVxZzRiaFd5MUpKY2lVZGc5REZFb2sxd3dBdTNRWVVUeTdoVDBpY2ZQTXM4a09FeEI2NzRvaEZXOGR3RzhhNlM3VFcyV0diWi1RMU5CNWl3V1VDdkxmOWdZSVVWQU1JRDN2UkhoVmhYaTIyM1JV?oc=5">Pick n Pay cyber hack: What customers need to know about the data breach</a> (Bona Magazine)
+• <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT1ROd0czSTI0eFhzY1BvUDlzM0xWMFg1UFJiUVg5X3lKbHZRRFFzNmFEVnBCRFAzUkNkNGN1cUF3YkNZbUlWamY1X0pFR0JLeWhqUzZJZV8za1hSQ3pCaGVWbnJqMGFZLW1aZmJBQUZpaXBFR2x2UkE2d0xjLXR0MVBBREhXM2IzZzR6aFRoZXdmMXJPQUJEbjR6Tm1pRnktX2R3anE2V0l3LTBvZ2hIamhDdXNFejExOXU5UHNzNlBqaGYzNkhmV2pjaU9NS1oxUzRDR2RVSXNDSDVraldPV0xFSzg0U1JXNjFvV3ZkanVhYTg5RnfSAfsBQVVfeXFMUDlsX1hNbjZBaGxmbFlZQjNlc1d5eUJwZUJhSUFUcXhQbjk4YWRveW9fTWY3R3pSX1h2U2JmVWpGeVhoTXB3RGl0bDlxU0FLVENxcW0yUzc3MXMzWmw2Zmt3UUNHSTNweU14NlNET0pDOEIzektrWmFGazBndkJNOUloUTVhU2NVcEdBUmxVYlFPeHU2ZHdHTnJ5R01rZUYxY1BnRjkzalFsRWVfdVNtVm0tbkZLUnZmQmFsc0FKZnMzV2I2MU1LdzNnblhZMWEtM1owalpUdjMwTHNHVkNHSGxNLS1oS3FVVm85NzhQOWFFbG5Lc0JCcnBxNFE?oc=5">South Korea power firm data breach leaks multiple confidential military documents</a> (The Times of India)
+
+<i>For leadership:</i> Prioritize patching the listed critical CVEs and notify affected South African customers of the Pick n Pay breach.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.23, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
