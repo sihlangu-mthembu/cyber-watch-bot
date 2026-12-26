@@ -1,0 +1,44 @@
+🛡 <b>Cyber Watch · Sat 26 Dec 2026</b>
+<b>Pick n Pay data breach exposes customer info, prompting urgent security review.</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-125615</code> Six Apart Movable Type · on KEV · EPSS 82%
+   OS command injection in Movable Type could allow remote code execution; patch immediately.
+2. <code>CVE-2026-138442</code> ServiceNow ServiceNow AI Platform · on KEV · EPSS 3%
+   Unsafe reflection in ServiceNow AI Platform may lead to code execution; apply update.
+3. <code>CVE-2026-156441</code> Quantum CatDV · on KEV · EPSS 2%
+   Missing authentication in Quantum CatDV server enables critical function abuse; remediate now.
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-125615</code> Six Apart Movable Type · added 23 Dec
+• <code>CVE-2026-145459</code> Apple iOS and iPadOS · added 22 Dec ⭐
+• <code>CVE-2026-138442</code> ServiceNow ServiceNow AI Platform · added 22 Dec
+• <code>CVE-2026-156442</code> Quantum CatDV · added 23 Dec
+• <code>CVE-2026-156441</code> Quantum CatDV · added 23 Dec
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 10</b>
+• <code>CVE-2020-37295</code> node-git-lib through 1.6.0 contains an OS command injection… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-159443</code> facileManager before 6.0.11 contains an sql injection vulnerability… · CVSS 10.0 · EPSS <1%
+• <code>CVE-2026-159640</code> Dokploy 0.28.0 before 0.31.0 contains an OS command injection and… · CVSS 9.4 · EPSS 3%
+
+<b>📰 Threat picture</b>
+• iOS certificate flaw could let nearby attackers force AirDrop PDFs without user interaction, increasing device‑to‑device risk.
+• Lazarus group deployed rewritten BLINDINGCAN tool to decrypt Chrome and Edge passwords, indicating heightened credential‑theft campaigns.
+• Google uncovered a year‑old Anacron backdoor in Debian, Ubuntu and Kali packages, highlighting supply‑chain threats.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html">iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</a> (BleepingComputer)
+• <a href="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> (SecurityWeek)
+
+<b>🇿🇦 South Africa</b>
+• Pick n Pay cyber hack compromises South African customer data, requiring breach response and notification.
+• <a href="https://news.google.com/rss/articles/CBMilAJBVV95cUxOdHQ0eFNHeFBLekNOajlWb0xzY2ItQjZlcS1LbVJMNzREQkZMdUFOMTdtaVZHOVk1WDN4aUlTQmo1OGNhYjFPcTY1MjJfUnQzSDVJMGFLSjRRd211a3lieGNYRklfUGRGRks5enZkczVsdlhlMWJoekw5RHhxZUY5WldFUzNUYWVDWmVYRmFwSnlpM2taUUtvUUh1X1loLUp5ZExtLVZpZE5VOWlFYUFPZnVzVEF0b1J1MG1hQ3AzZ3hCTHNlaUVaSExjbEVmaC1KZE1GQ2s2ZU9EVWNveFQzUS0xX1NmVGs4VHhURUh4eW9tTU5EaE45X3U5LUF0andRZURVVHE5Zk1HODMwQllKWDFXNEo?oc=5">WORLD IN BRIEF: South Africa lightning deaths, Trump backs tighter China chip curbs, Canadians stockpile cash over cyberattack fears and other stories</a> (Business News Nigeria)
+• <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmVBUEF4RkM1Sm5pWnFwenBhMDFJai1udkhIcEpaZUw2QWJGczFUSHdHdjk0S3E0cWdEWUpwdmpfYnVxZzRiaFd5MUpKY2lVZGc5REZFb2sxd3dBdTNRWVVUeTdoVDBpY2ZQTXM4a09FeEI2NzRvaEZXOGR3RzhhNlM3VFcyV0diWi1RMU5CNWl3V1VDdkxmOWdZSVVWQU1JRDN2UkhoVmhYaTIyM1JV?oc=5">Pick n Pay cyber hack: What customers need to know about the data breach</a> (Bona Magazine)
+
+<i>For leadership:</i> Review and apply patches for the listed critical vulnerabilities and initiate a breach response for the Pick n Pay incident.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.23, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
