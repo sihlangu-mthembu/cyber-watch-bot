@@ -1,0 +1,41 @@
+🛡 <b>Cyber Watch · Sun 27 Dec 2026</b>
+<b>Ransomware hits solar portal, LockBit 3.0 suspected</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-125615</code> Six Apart Movable Type · on KEV · EPSS 82%
+   Six Apart Movable Type OS command injection actively exploited (CISA KEV)
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-125615</code> Six Apart Movable Type · added 23 Dec
+• <code>CVE-2026-145459</code> Apple iOS and iPadOS · added 22 Dec ⭐
+• <code>CVE-2026-138442</code> ServiceNow ServiceNow AI Platform · added 22 Dec
+• <code>CVE-2026-156442</code> Quantum CatDV · added 23 Dec
+• <code>CVE-2026-156441</code> Quantum CatDV · added 23 Dec
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 12</b>
+• <code>CVE-2026-160131</code> @smenikdov/libreoffice-convert before 1.0.6 contains an OS command… · CVSS 9.3 · EPSS 2%
+• <code>CVE-2026-160191</code> Use of hard-coded cryptographic key vulnerability in PruvaSoft… · CVSS 9.8 · EPSS <1%
+• <code>CVE-2026-160086</code> authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an… · CVSS 9.3 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• AI hackers breached payment systems at over 50 Chinese institutions, exposing financial data.
+• Nexi breach leaked card data from ~42,000 transactions, including CVVs.
+• Coinbase confirmed a post‑Christmas exploit that led to $80 million crypto theft.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/">Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</a> (BleepingComputer)
+• <a href="https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/">Kali Linux 2026.4 released with 5 new tools, GNOME 51</a> (BleepingComputer)
+• <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• BESCOM reports ransomware attack on its solar portal, with LockBit 3.0 suspected.
+• AI hackers breach payment systems, a story flagged with South Africa relevance.
+• <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOZmVadGJGUlBMNVExU0tTalFNQThzb0w1ZksySVlNUWNGM3FweTBZb2prZWV4S2x1N3JmbUtXZXZvd242Wk0zNEs5Y3dHZEV2X1dkTWlicXBxMUJFdWUtTUVFNUF4bTY1cUtWUGJKT2NQV3hYZjBpd0kzSkZTRzhUSm52ZU1vY0hxalJqcjVCU2tXS2JLZ0JiaUFTLUQ3Y0lEZlI1T2NxbEEyYXMyTi02YjlFS0REZWNGRm9BMTV6MDVXMXdL?oc=5">BESCOM reports ransomware attack on solar portal, LockBit 3.0 malware suspected</a> (The Hawk)
+• <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9HRlpUaDh3OHFLTWZWNXo1MEJteklTTTZxMWgxd0VGWWt3LVpyckkwVGEyQnAxSkwtU2g2QWNzVUNRMWs0cmNIbHZseUZadDRzaFFkUWlIN0YwTmdZU0ZzNUl1dE0xa2xBUkJUbGRpaw?oc=5">AI Hackers Breach Payment Systems at Over 50 Chinese Institutions</a> (cwibc.co.id)
+
+<i>For leadership:</i> Prioritize patching Six Apart Movable Type and review ransomware response plans immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.23, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
