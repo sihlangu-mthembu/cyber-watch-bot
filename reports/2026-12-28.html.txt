@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Mon 28 Dec 2026</b>
+<b>Transnet breach raises alarm over security of SA's critical infrastructure</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-125615</code> Six Apart Movable Type · on KEV · EPSS 82%
+   OS command injection in Six Apart Movable Type; high EPSS indicates strong exploitation likelihood
+2. <code>CVE-2026-138442</code> ServiceNow ServiceNow AI Platform · on KEV · EPSS 3%
+   Unsafe reflection in ServiceNow AI Platform; could allow remote code execution
+3. <code>CVE-2026-156441</code> Quantum CatDV · on KEV · EPSS 2%
+   Missing authentication in Quantum CatDV Server; enables unauthenticated privileged actions
+
+<b>🚨 New on CISA KEV (7 days): 6</b>
+• <code>CVE-2026-125615</code> Six Apart Movable Type · added 23 Dec
+• <code>CVE-2026-145459</code> Apple iOS and iPadOS · added 22 Dec ⭐
+• <code>CVE-2026-138442</code> ServiceNow ServiceNow AI Platform · added 22 Dec
+• <code>CVE-2026-156442</code> Quantum CatDV · added 23 Dec
+• <code>CVE-2026-156441</code> Quantum CatDV · added 23 Dec
+  …and 1 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 27</b>
+• <code>CVE-2026-160415</code> Volumio before 4.264 contains an OS command injection vulnerability… · CVSS 9.3 · EPSS 5%
+• <code>CVE-2026-160317</code> A vulnerability was detected in Tektronix Series DPO up to… · CVSS 10.0 · EPSS <1%
+• <code>CVE-2026-160651</code> sshpiper before 1.6.4 contains an authentication bypass vulnerability… · CVSS 10.0 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• Samsung Electronics under probe after contractor-linked data breach, highlighting supply‑chain risks.
+• Vodafone UK confirms breach affecting under 25,000 customers, exposing personal data.
+• AI‑powered attacks compromised over 50 Chinese payment firms, showing emerging nation‑state tactics.
+
+<b>🔗 Read</b>
+• <a href="https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/">Mistral AI Discloses Security Breach Affecting Vibe Users</a> (SecurityWeek)
+• <a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">Blackboard Breach Triggers Global Learning Platform Outage</a> (SecurityWeek)
+• <a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> (SecurityWeek)
+
+<b>🇿🇦 South Africa</b>
+• Transnet breach underscores vulnerabilities in South Africa’s critical infrastructure.
+• Vodafone UK breach impacts South African customers, raising data‑privacy concerns.
+• <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOVlpUOGptU3lXMy1tSkZlQ2tBbE1QMzdQemtpdWlIbEJJZXJidmhFTFFia3AwTGdkQ1hKNDFNWlpMQm11bVRYUVJHRm1ab1RhbXZ1c0xiSWlTN0V5anNfTDlxV2toWlJzT3BRUV9YeWMtVnBWVEhxcGJKeDk5czE4emhzSFZQZWdka0RtdE05Mmt3OUlSekZETi1DVy10NjVTWDBKXzJ1Vnh3R0NFTzNfcldfaDJjMGvSAVpBVV95cUxNeTd5c0U5WWl3cW5tU196S3A4TmdaeHFTa0MxR0tScEMxZDUtbnl2aE5PVkc0TEJXdkh2TjE1MEZDZk1ETUN1cVlEVktJMmJyeVlzMGhxU2NGcGc?oc=5">South Korea probes Samsung Electronics over contractor-linked data breach</a> (MLex)
+• <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0pKVnhHdEljZGxFek90WEVJYzdady1vS2xlUXlfMUZyOGdoYkpKbThSX0FVWkNiTnItSmtNeDdBbEFmdDBXSU9aZ29yMF9xQVNVTkVPVDNhUUJ3X1RCekxFQWNhVnVIUUV3eTBQRUV6Z3Z0azJ6Z3dLNXQ3RFNweURucXFlM3E3R1VjdlIyUVYxNVpldVZZdDIzUGFGc3lXNXdTSzZWUHZOQjEtVlE?oc=5">Vodafone UK confirms data breach, exposing the info of fewer than 25,000 customers</a> (Neowin)
+• <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFdBSlZkYVB6aGNpMEp2bmxaRTFYVHphaXM3NzVtckl1c01FZ2lFYzVBUm1NNTEtX0dVWGk1cnlIR1pFWS0zYm1sdk1MLUh4LW8zTTBuZ0NWVVFzY29MbGZ1SFk5NExmUHN3OV9SLXQ3WXNJSVZPZ1dzc1pqS0kwWUhHYzRxbmxSVHVhcUkwcDI5OGd1aFR2VU9oMlM1djQtdHhLMFlCU0VVcFZ4dGlZaw?oc=5">Vodafone data breach: were bank details exposed, and what has the company said?</a> (Around Prague)
+
+<i>For leadership:</i> Prioritize patching the listed high‑risk vulnerabilities and review breach response plans for local incidents.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.23, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
