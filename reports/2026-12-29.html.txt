@@ -1,0 +1,46 @@
+🛡 <b>Cyber Watch · Tue 29 Dec 2026</b>
+<b>CISA warns active exploitation of SonicWall, Movable Type, and Rocket Software flaws—urgent patching needed</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-125615</code> Six Apart Movable Type · on KEV · EPSS 82%
+   OS command injection in Six Apart Movable Type; high EPSS (0.825) indicates strong exploitation likelihood
+2. <code>CVE-2026-152654</code> SonicWall SMA1000 Appliances · on KEV · EPSS 2%
+   Authentication bypass in SonicWall SMA1000 appliances; active exploitation confirmed by CISA
+3. <code>CVE-2026-139968</code> Six Apart Movable Type · on KEV · EPSS 2%
+   Code injection in Six Apart Movable Type; added to KEV list, requires immediate mitigation
+
+<b>🚨 New on CISA KEV (7 days): 9</b>
+• <code>CVE-2026-125615</code> Six Apart Movable Type · added 23 Dec
+• <code>CVE-2026-145459</code> Apple iOS and iPadOS · added 22 Dec ⭐
+• <code>CVE-2026-152654</code> SonicWall SMA1000 Appliances · added 28 Dec ⭐
+• <code>CVE-2026-138442</code> ServiceNow ServiceNow AI Platform · added 22 Dec
+• <code>CVE-2026-156442</code> Quantum CatDV · added 23 Dec
+  …and 4 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 11</b>
+• <code>CVE-2026-160180</code> A security vulnerability has been detected in Linksys E5600 1.1.0.26.… · CVSS 9.3 · EPSS 1%
+• <code>CVE-2026-160954</code> SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in… · CVSS 9.3 · EPSS <1%
+• <code>CVE-2026-160777</code> HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9,… · CVSS 9.3 · EPSS <1%
+
+<b>📰 Threat picture</b>
+• N0N ransomware group targeting South African entities, with leak sites and IOCs published; monitor for ransom demands and data exfiltration
+• Pick n Pay offline after a customer data breach affecting thousands; attackers likely exploited web‑application flaws
+• CISA alerts that SonicWall, Movable Type, and Rocket Software vulnerabilities are being actively exploited in the wild
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html">CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws</a> (The Hacker News)
+• <a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA Adds Three Known Exploited Vulnerabilities to Catalog</a> (CISA)
+• <a href="https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html">⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</a> (The Hacker News)
+• <a href="https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/">Citrix discloses breach, urges customers to rotate credentials</a> (BleepingComputer)
+
+<b>🇿🇦 South Africa</b>
+• N0N ransomware group linked to South African victims; watch for ransom notes and compromised credentials
+• Pick n Pay suffered a breach exposing customer data; incident underscores need for stronger data protection
+• <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5">N0N Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1FdlZESjdqTW5MN0pWNWNyUEFBbFZKVnJEU3Blb3hsU0tYbFJPUTNBMGdXdEkzaVdKYUZvRDdtTkNmQzJqZnBwTF9MeWlQRnpwNHFmcWJ1dldONGI1RVNIMHBhek9oaG9mdFpqb2JyclUzZ05C?oc=5">Kazu Ransomware Group: Victims, Leak Site, TTPs &amp; IOCs</a> (SOCRadar)
+• <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTJ1aXVyWkxxRDRqa0xnRlVsNVZ1TGF3TmE3NWFCMXZ0VzNiSUVoYWN2alYyenpIUTJJSi1mcGUzSzkwMFhhcUNzTjc1OHgxRUZlWm9GYmhuMzRwcFM2MElnTTdYVnZHX0VGVFFSeU9tVnJfOUNmOVl0WmxQZzlSem5MTkZxVEJGMGhUSkZrYzVkV3N0cjVlM2NFdw?oc=5">Pick n Pay takes asap! offline after customer data breach</a> (IOL)
+
+<i>For leadership:</i> Prioritize patching the listed KEV vulnerabilities and review recent breach reports to strengthen defenses immediately.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.28, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
