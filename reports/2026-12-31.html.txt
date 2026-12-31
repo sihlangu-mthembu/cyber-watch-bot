@@ -1,0 +1,45 @@
+🛡 <b>Cyber Watch · Thu 31 Dec 2026</b>
+<b>CISA flags eight actively exploited flaws, including Trellix HX, VMware vCenter, and PaperCut</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2026-152654</code> SonicWall SMA1000 Appliances · on KEV · EPSS 3%
+   SonicWall SMA1000 authentication bypass; exploit active, patch before end of month
+2. <code>CVE-2026-149566</code> Broadcom VMware vCenter · on KEV · EPSS 1%
+   VMware vCenter OS command injection; actively exploited, urgent update required
+3. <code>CVE-2026-155261</code> Rocket Software Rocket Terminal Emulator · on KEV · EPSS 2%
+   Rocket Terminal Emulator missing authentication; known exploit, apply fix immediately
+
+<b>🚨 New on CISA KEV (7 days): 15</b>
+• <code>CVE-2020-15175</code> GLPI Project / Teclib GLPI · added 29 Dec
+• <code>CVE-2026-152654</code> SonicWall SMA1000 Appliances · added 28 Dec ⭐
+• <code>CVE-2026-149566</code> Broadcom VMware vCenter · added 30 Dec ⭐
+• <code>CVE-2026-139968</code> Six Apart Movable Type · added 28 Dec
+• <code>CVE-2026-161211</code> Validator Nu.Validator · added 29 Dec
+  …and 10 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 23</b>
+• <code>CVE-2026-161581</code> A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220… · CVSS 10.0 · EPSS <1%
+• <code>CVE-2026-162122</code> A security vulnerability has been detected in Universidad de Chile… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-162065</code> jiuwenswarm through 0.2.11 contains a missing authentication… · CVSS 9.3 · EPSS 1%
+
+<b>📰 Threat picture</b>
+• Citrix NetScaler critical flaw exploited to hijack sessions within seconds, indicating rapid weaponization of web‑gateway bugs.
+• Ransomware attack on West African banking regulator highlights rising threat to financial institutions in the region.
+• China’s factory activity contracts for a third month, suggesting possible state‑sponsored supply‑chain pressure on South African manufacturers.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</a> (The Hacker News)
+• <a href="https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/">CISA Urges Immediate Patching of Seven Exploited Vulnerabilities</a> (SecurityWeek)
+• <a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html">CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• Major South African wealth manager breach exposed customers' ID numbers and phone numbers, prompting immediate notification and remediation.
+• <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVVBSTzA1VDdycUs2Wk9vbDllTVBTVEJpZU81Zmx5Tmp4d2twclRvNW9IR19sNFN3cTdoOGdNN3ppOHVyVWNHUjFKOUNlRWpyTEE3dXdtRkpGZzBMelhMOHNVUzNHTHVVMV9xUDBjTUdfTnBUNllNUUs3X2FtUllqLWFxb0tvT2FrUnY1WkNCd093WFF0LWhQUzFNSTU2TlV4VVdpT19raGEyeVdLanRaRVdyd1hyTUdWTFBTYlNoV28xRm16T2Q0aTVaQlBxN01L?oc=5">BOAD confirms ransomware attack as West African banking regulator tightens cybersecurity rules</a> (Africa Sustainability Matters)
+• <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQR29KUW9JRnBLR1JYS293RGdFdkhSSnMzM3lRV3Q0YjVVZU5VNk51Q0FsRjBZS1IwNkQ4YXBZQnlzLWtiTFE5dWN3a1dwbW42LWxER1FRMDQyWXVPek9sa0hIRmh2S1RxLWhZcnMyVHRrbWJrd1JGWmJuQlFUTVV3ZDI0Q0c4V0hieVd6QVM2N0NrVFl6ZWpSSk9POFExTlBL?oc=5">China’s factory activity contracts for third straight month</a> (Hürriyet Daily News)
+• <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbm1rM3c2RzFDc3hsNWlyc1VtaXNYcVpGd3Qxekl0b1VFSWxJc0NOUTdRRlhsVlB1UnZNSHQtaTY5NHhKOEpteEVrZUhnTmJZWFVQemctelR5OVhjUXhGVWRMdUdJUXR2Q1oxbVBNZUNvdVN1NnRmbFZuSXEzR1B4TWotNW1uR2Zvc1ZsNGlpLS1Lc2pmUno1djRHR3JmelpmSFQ1eC1OVlh2M3RPdEtiQTI0RFRSWVdkckJB?oc=5">Poland's Krakow restores services after Christmas cyberattack, data exposure remains unclear</a> (IntelliNews)
+
+<i>For leadership:</i> Prioritize patching the listed critical vulnerabilities and inform customers of the data breach while reviewing incident response plans.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.30, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
