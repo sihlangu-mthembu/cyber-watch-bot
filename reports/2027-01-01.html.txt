@@ -1,0 +1,42 @@
+🛡 <b>Cyber Watch · Fri 01 Jan 2027</b>
+<b>CISA flags eight actively exploited flaws affecting Trellix HX, VMware vCenter, and PaperCut</b>
+
+<b>🔧 Patch first</b>
+1. <code>CVE-2020-15175</code> GLPI Project / Teclib GLPI · on KEV · EPSS 70%
+   Allows external parties to access GLPI files, leading to data exposure.
+2. <code>CVE-2026-152654</code> SonicWall SMA1000 Appliances · on KEV · EPSS 7%
+   Bypasses authentication on SonicWall SMA1000 appliances via alternate path, enabling unauthorized access.
+3. <code>CVE-2026-149566</code> Broadcom VMware vCenter · on KEV · EPSS 2%
+   Enables OS command injection in VMware vCenter, allowing remote code execution.
+
+<b>🚨 New on CISA KEV (7 days): 16</b>
+• <code>CVE-2020-15175</code> GLPI Project / Teclib GLPI · added 29 Dec
+• <code>CVE-2026-152654</code> SonicWall SMA1000 Appliances · added 28 Dec ⭐
+• <code>CVE-2026-149566</code> Broadcom VMware vCenter · added 30 Dec ⭐
+• <code>CVE-2026-139968</code> Six Apart Movable Type · added 28 Dec
+• <code>CVE-2026-161211</code> Validator Nu.Validator · added 29 Dec
+  …and 11 more (/kev)
+
+<b>🆕 New critical CVEs (48h): 30</b>
+• <code>CVE-2026-162577</code> Youtube-dl-REST through commit… · CVSS 9.3 · EPSS 3%
+• <code>CVE-2026-162739</code> A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2.… · CVSS 9.3 · EPSS 4%
+• <code>CVE-2026-162740</code> A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7.… · CVSS 9.3 · EPSS 4%
+
+<b>📰 Threat picture</b>
+• CISA reports eight actively exploited flaws in Trellix HX, VMware vCenter, and PaperCut, urging immediate remediation.
+• ZeroTier disclosed a breach linked to a suspected zero‑day, advising users to rebuild their networks.
+• Datadog’s stock fell after a reported data breach, heightening cybersecurity concerns.
+
+<b>🔗 Read</b>
+• <a href="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</a> (The Hacker News)
+• <a href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html">ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</a> (The Hacker News)
+• <a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</a> (The Hacker News)
+• <a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html">Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</a> (The Hacker News)
+
+<b>🇿🇦 South Africa</b>
+• <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0doWE9rTmxBZVZrb25icG5rT3N5RzZ0XzZxWFNBYnZEaWlWdkNFTFk5dVBlbHdaalVmWEJzZjFMQnk5ZnNhS0QtYjNtTlBvdWxscy12bTA1Um1ub2JkZVFTNVZKQk1mRk05WXI5RVlGM3daS1JNUi1SUi1oUlh6VjdaRmF1a2o5YlMxdFdERmJoblpVandnUG1TbkxwVXpRRnhlalJoX3drREp1NVo5UmkyZw?oc=5">Datadog stock falls after reported data breach as cybersecurity fears grow</a> (Invezz)
+
+<i>For leadership:</i> Ensure your IT team patches the listed critical vulnerabilities immediately and reviews any related breach alerts.
+
+<i>AI summary fact-checked against the data. Sources: CISA KEV v2026.12.31, NVD, FIRST EPSS, security news. ⭐ = on your vendor watchlist.</i>
+Ask me: /cve CVE-ID · /vendor fortinet · /kev · /news, or any question.
